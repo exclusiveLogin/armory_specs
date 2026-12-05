@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500">
+  <defs>
+    <linearGradient id="bgDI" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="500" rx="14" fill="url(#bgDI)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Диффузионное вдавливание требования, оценка рисков и многосредовой запуск
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Модель в любой момент вдавливает гранулы новой задачи или фикса между договорами и мгновенно выявляет риски
+  </text>
+
+  <!-- Left: Triggers + Environments -->
+  <rect x="28" y="84" width="262" height="170" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="112" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ТОЧКА ЗАПУСКА (В ЛЮБОЙ МОМЕНТ)
+  </text>
+  <text x="48" y="136" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Планирование новой фичи
+  </text>
+  <text x="48" y="156" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Точечное исправление (fix)
+  </text>
+  <text x="48" y="176" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Прямой промпт модели на сверку
+  </text>
+  <text x="48" y="196" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Предикатный гейт до коммита
+  </text>
+  <text x="48" y="232" fill="#7dd3fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Модель сама запускает свои гранулы
+  </text>
+
+  <rect x="28" y="270" width="262" height="148" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="48" y="298" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    СРЕДЫ ДИФФУЗИИ
+  </text>
+  <rect x="48" y="314" width="222" height="24" rx="5" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="159" y="330" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Local Dev (быстрый срез)</text>
+  <rect x="48" y="344" width="222" height="24" rx="5" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="159" y="360" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Docker / Full Stack</text>
+  <rect x="48" y="374" width="222" height="24" rx="5" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="159" y="390" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">CI / CD Pipeline</text>
+
+  <!-- Arrow Left -> Center -->
+  <line x1="290" y1="220" x2="326" y2="220" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="322,215 332,220 322,225" fill="#38bdf8"/>
+
+  <!-- Center: Intrusion into Matrix -->
+  <rect x="334" y="84" width="356" height="334" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="354" y="112" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ДИФФУЗИОННОЕ ВДАВЛИВАНИЕ
+  </text>
+  <text x="354" y="132" fill="#e5e7eb" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    Новое требование проникает в матрицу договоров
+  </text>
+
+  <!-- Intrusion wedge -->
+  <rect x="354" y="148" width="316" height="44" rx="6" fill="#422006" stroke="#f59e0b"/>
+  <text x="512" y="168" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Новое требование / Фикс [PROBE]</text>
+  <text x="512" y="183" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Вдавливается в карту полурешёток покрытия</text>
+
+  <!-- Three probe targets -->
+  <line x1="512" y1="192" x2="512" y2="210" stroke="#f59e0b" stroke-width="1.8"/>
+  <polygon points="507,206 517,206 512,216" fill="#f59e0b"/>
+
+  <rect x="354" y="218" width="316" height="54" rx="6" fill="#312e81" stroke="#818cf8"/>
+  <text x="368" y="239" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Зондирование Канона (Скелета)</text>
+  <text x="368" y="257" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Задет защищённый инвариант? -> Нужен Spec Approval</text>
+
+  <rect x="354" y="282" width="316" height="54" rx="6" fill="#292524" stroke="#f59e0b"/>
+  <text x="368" y="303" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Зондирование смежных контрактов</text>
+  <text x="368" y="321" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Полное поглощение гранул -> Затенение (Blast)</text>
+
+  <rect x="354" y="346" width="316" height="54" rx="6" fill="#4c0519" stroke="#f43f5e"/>
+  <text x="368" y="367" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Проверка полурешётки на конфликты</text>
+  <text x="368" y="385" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Частичное перекрытие без грани -> Блок диффузии</text>
+
+  <!-- Arrow Center -> Right -->
+  <line x1="690" y1="250" x2="726" y2="250" stroke="#10b981" stroke-width="2"/>
+  <polygon points="722,245 732,250 722,255" fill="#10b981"/>
+
+  <!-- Right: Risk Matrix & Regression output -->
+  <rect x="734" y="84" width="278" height="334" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
+  <text x="754" y="112" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    МАТРИЦА РИСКОВ И ОТКЛИКА
+  </text>
+
+  <rect x="754" y="132" width="238" height="60" rx="7" fill="#0d2e26" stroke="#34d399"/>
+  <text x="768" y="153" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Риск по Канону</text>
+  <text x="768" y="171" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Перечень затронутых опор</text>
+  <text x="768" y="185" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Требуется апрув изменения спеки</text>
+
+  <rect x="754" y="202" width="238" height="58" rx="7" fill="#0d2e26" stroke="#34d399"/>
+  <text x="768" y="223" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Импакт и объём работ</text>
+  <text x="768" y="241" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Затенённые гранулы + красные</text>
+  <text x="768" y="254" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">узлы новой задачи / фикса</text>
+
+  <rect x="754" y="270" width="238" height="58" rx="7" fill="#0d2e26" stroke="#34d399"/>
+  <text x="768" y="291" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Мгновенная регрессия</text>
+  <text x="768" y="309" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Модель сама ловит падение</text>
+  <text x="768" y="322" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">без ожидания внешнего стенда</text>
+
+  <rect x="754" y="340" width="238" height="62" rx="7" fill="#064e3b" stroke="#10b981"/>
+  <text x="768" y="362" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Прямой выход в работу:</text>
+  <text x="768" y="380" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Только конфликт и failures.json</text>
+  <text x="768" y="394" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">идут в контекст реализации</text>
+
+  <!-- Bottom note -->
+  <rect x="28" y="434" width="984" height="44" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="520" y="461" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Разница с простым поиском перекрытий: требование не просто сравнивается со списком — оно проникает в граф и сразу рассчитывает риски под конкретную среду.
+  </text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500">
+  <defs>
+    <linearGradient id="bgCS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="canonCore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="500" rx="14" fill="url(#bgCS)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Несущий Канон (структурный каркас) и Адаптивная оболочка продукта
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Канон — это исполняемая матрица требований с иммунитетом к переписыванию, а не архив текстовых ADR
+  </text>
+
+  <!-- Left: Anti-pattern (docs/ dump) -->
+  <rect x="28" y="86" width="268" height="384" rx="12" fill="#18121a" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="48" y="114" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ХРАНИЛИЩЕ DOCS + ADR
+  </text>
+  <text x="48" y="134" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    Пассивная документация без связи
+  </text>
+
+  <rect x="48" y="152" width="228" height="44" rx="6" fill="#2a1620" stroke="#fb7185" stroke-opacity="0.4"/>
+  <text x="162" y="171" text-anchor="middle" fill="#ffe4e6" font-family="ui-monospace, Consolas, monospace" font-size="11">ADR-001 .. ADR-042</text>
+  <text x="162" y="187" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Оторваны от тестов и тулинга</text>
+
+  <rect x="48" y="208" width="228" height="44" rx="6" fill="#2a1620" stroke="#fb7185" stroke-opacity="0.4"/>
+  <text x="162" y="227" text-anchor="middle" fill="#ffe4e6" font-family="ui-monospace, Consolas, monospace" font-size="11">specs/*.md (проза)</text>
+  <text x="162" y="243" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Не различает ядро и временное</text>
+
+  <rect x="48" y="264" width="228" height="72" rx="6" fill="#4c0519" stroke="#f43f5e" stroke-opacity="0.6"/>
+  <text x="62" y="286" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Следствие для разработки:</text>
+  <text x="62" y="304" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Любой тест можно молча изменить</text>
+  <text x="62" y="320" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">ради сходимости новой задачи.</text>
+
+  <rect x="48" y="352" width="228" height="96" rx="8" fill="#1f1219" stroke="#fb7185" stroke-opacity="0.35"/>
+  <text x="62" y="376" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Нет карты полурешёток:</text>
+  <text x="62" y="396" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Неизвестно, какое требование</text>
+  <text x="62" y="412" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">перекрывает старое и где</text>
+  <text x="62" y="428" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">находится несущий инвариант.</text>
+
+  <!-- Right: Canon Skeleton + Adaptive Tissue -->
+  <rect x="320" y="86" width="692" height="384" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="340" y="114" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    АРХИТЕКТУРА ЗНАНИЯ ARMORY: КАРКАС + ОБОЛОЧКА
+  </text>
+
+  <!-- Inner Core: Structural Canon -->
+  <rect x="340" y="132" width="386" height="318" rx="10" fill="url(#canonCore)" stroke="#818cf8" stroke-width="1.8"/>
+  <text x="360" y="158" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    НЕСУЩИЙ КАНОН (СТРУКТУРНЫЙ СКЕЛЕТ)
+  </text>
+  <text x="360" y="177" fill="#a5b4fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    Матрица требований с аппаратной защитой инвариантов
+  </text>
+
+  <!-- Requirement Matrix rows -->
+  <rect x="360" y="194" width="346" height="44" rx="6" fill="#1e293b" stroke="#6366f1"/>
+  <text x="374" y="213" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">Требование R_i</text>
+  <text x="492" y="213" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">↔ Исполняемые гранулы тестов</text>
+  <text x="374" y="229" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Описывает точное ожидание и условия контракта</text>
+
+  <rect x="360" y="248" width="346" height="44" rx="6" fill="#1e293b" stroke="#6366f1"/>
+  <text x="374" y="267" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">Тулинг codemode</text>
+  <text x="492" y="267" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">↔ Карта полурешёток покрытия</text>
+  <text x="374" y="283" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Показывает, кто кого перекрывает без чтения доков</text>
+
+  <rect x="360" y="306" width="346" height="124" rx="8" fill="#312e81" stroke="#a5b4fc" stroke-width="1.5"/>
+  <text x="376" y="330" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ИММУНИТЕТ КАНОНА [PROTECTED]
+  </text>
+  <text x="376" y="352" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Тесты каркаса ЗАПРЕЩЕНО корректировать ради
+  </text>
+  <text x="386" y="368" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+      сходимости новой дельты или фикса.
+  </text>
+  <text x="376" y="390" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Изменение допустимо ТОЛЬКО через явный
+  </text>
+  <text x="386" y="406" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">
+      Spec Amendment (Approve изменения спеки).
+  </text>
+
+  <!-- Outer Shell: Adaptive Feature Tissue -->
+  <rect x="746" y="132" width="246" height="206" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
+  <text x="764" y="158" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    АДАПТИВНАЯ ОБОЛОЧКА
+  </text>
+  <text x="764" y="176" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Функциональность дельт и тасок
+  </text>
+
+  <rect x="764" y="192" width="210" height="58" rx="6" fill="#0d2e26" stroke="#34d399"/>
+  <text x="776" y="212" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Гибкая эволюция</text>
+  <text x="776" y="228" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Локальные гранулы можно</text>
+  <text x="776" y="242" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">адаптировать под сходимость</text>
+
+  <rect x="764" y="262" width="210" height="58" rx="6" fill="#0d2e26" stroke="#34d399"/>
+  <text x="776" y="282" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Диффузионное сжатие</text>
+  <text x="776" y="298" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Наращивается на каркас,</text>
+  <text x="776" y="312" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">не ломая его несущих опор</text>
+
+  <!-- Crystallization box + arrow -->
+  <rect x="746" y="354" width="246" height="96" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="764" y="380" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    КРИСТАЛЛИЗАЦИЯ В КАНОН
+  </text>
+  <text x="764" y="400" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Когда функция утверждена как
+  </text>
+  <text x="764" y="416" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    опора системы — её гранулы
+  </text>
+  <text x="764" y="432" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
+    входят в скелет и защищаются.
+  </text>
+
+  <!-- Arrow from Adaptive / Crystallization into Canon -->
+  <line x1="746" y1="402" x2="732" y2="402" stroke="#38bdf8" stroke-width="2.2"/>
+  <polygon points="736,396 726,402 736,408" fill="#38bdf8"/>
+</svg>
