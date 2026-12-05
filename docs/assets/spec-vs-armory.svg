@@ -12,7 +12,7 @@
     Отличие от текстовых спецификаций (OpenSpec / Spec Kit)
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Перенос центра тяжести с интерпретации прозы на детерминированное исполнение гранул
+    Перенос опоры с пересказа текстовой прозы на точные запускаемые проверки
   </text>
 
   <!-- Row 1: Classic SDD -->
@@ -58,44 +58,44 @@
   <!-- Row 2: Armory Specs -->
   <rect x="28" y="264" width="984" height="168" rx="12" fill="#091f1b" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.5"/>
   <text x="48" y="290" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    ARMORY SPECS (исполняемый слой контрактов в .armory/)
+    ARMORY SPECS (исполняемый слой проверок в .armory/)
   </text>
 
   <rect x="48" y="308" width="170" height="68" rx="7" fill="#0d2e26" stroke="#34d399"/>
-  <text x="133" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Два оракула</text>
-  <text x="133" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Код (as-is) +</text>
-  <text x="133" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Человек (intent)</text>
+  <text x="133" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Раздельные роли</text>
+  <text x="133" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Факт кода +</text>
+  <text x="133" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Намерение человека</text>
 
   <line x1="220" y1="342" x2="244" y2="342" stroke="#34d399" stroke-width="1.8"/>
   <polygon points="240,337 250,342 240,347" fill="#34d399"/>
 
   <rect x="252" y="308" width="176" height="68" rx="7" fill="#0d2e26" stroke="#34d399"/>
-  <text x="340" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Слои + Диффузия</text>
-  <text x="340" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Полурешётка на графе</text>
-  <text x="340" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Blast Impact до кода</text>
+  <text x="340" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Оценка до кода</text>
+  <text x="340" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Наложение плана на базу</text>
+  <text x="340" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Задетые старые тесты</text>
 
   <line x1="430" y1="342" x2="454" y2="342" stroke="#34d399" stroke-width="1.8"/>
   <polygon points="450,337 460,342 450,347" fill="#34d399"/>
 
   <rect x="462" y="308" width="176" height="68" rx="7" fill="#0d2e26" stroke="#34d399"/>
-  <text x="550" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Context Diet</text>
-  <text x="550" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Мета + failures.json</text>
-  <text x="550" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">+ codemode (без доков)</text>
+  <text x="550" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Короткий контекст</text>
+  <text x="550" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">В окне — только цель</text>
+  <text x="550" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">и список падений</text>
 
   <line x1="640" y1="342" x2="664" y2="342" stroke="#34d399" stroke-width="1.8"/>
   <polygon points="660,337 670,342 660,347" fill="#34d399"/>
 
   <rect x="672" y="308" width="166" height="68" rx="7" fill="#0d2e26" stroke="#34d399"/>
-  <text x="755" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">4. Пайплайн среды</text>
+  <text x="755" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">4. Пайплайн команды</text>
   <text x="755" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Вызывается как есть</text>
-  <text x="755" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Обратная диффузия</text>
+  <text x="755" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Перенос в стабильные</text>
 
   <rect x="854" y="304" width="140" height="76" rx="8" fill="#064e3b" stroke="#10b981"/>
   <text x="924" y="328" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Результат:</text>
-  <text x="924" y="346" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Детерминизм</text>
+  <text x="924" y="346" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Повторяемость</text>
   <text x="924" y="361" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Минимум токенов</text>
 
   <text x="48" y="408" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Преимущество: работает поверх OpenSpec / Spec Kit / CI, переводя знание из текста в проверяемые гранулы и состояние state/.
+    Преимущество: работает поверх OpenSpec / Spec Kit / CI, переводя знание из текста в запускаемые проверки.
   </text>
 </svg>

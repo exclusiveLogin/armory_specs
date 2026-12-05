@@ -45,13 +45,13 @@
     Compliance × Determinism — на уровне архитектуры среды
   </text>
   <text x="558" y="156" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Знание о системе — исполняемые гранулы, а не проза
+    • Знание о системе — запускаемые проверки, а не проза
   </text>
   <text x="558" y="175" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Оракулы разделены: код (as-is) и человек (intent)
+    • Факты кода и намерения человека физически разделены
   </text>
   <text x="558" y="194" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Машина проверяет факты и держит модель на диете падений
+    • В контекст модели попадает только список реальных провалов
   </text>
 
   <!-- Trajectory header -->
@@ -119,7 +119,7 @@
     • Перенос дисциплины в любой репо
   </text>
   <text x="730" y="358" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • C4 + гранулы + слоёная диффузия
+    • Карта модулей + проверки + импакт
   </text>
   <text x="730" y="376" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
     • Работа поверх пайплайна команды
