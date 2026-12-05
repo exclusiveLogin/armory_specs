@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 136" width="960" height="136">
+  <defs>
+    <linearGradient id="bgP3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="136" rx="12" fill="url(#bgP3)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <rect x="18" y="18" width="286" height="100" rx="9" fill="#18121a" stroke="#f43f5e" stroke-opacity="0.5"/>
+  <text x="34" y="42" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ПРОБЛЕМА: СЛЕПАЯ ОЦЕНКА</text>
+  <text x="34" y="65" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Неясный объём работ до начала</text>
+  <text x="34" y="84" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">→ скрытые поломки вскрываются поздно</text>
+  <text x="34" y="102" fill="#fb7185" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Сюрпризы на ревью и в CI</text>
+
+  <line x1="312" y1="68" x2="348" y2="68" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="344,63 354,68 344,73" fill="#818cf8"/>
+
+  <rect x="358" y="18" width="336" height="100" rx="9" fill="#1e1b4b" stroke="#818cf8" stroke-opacity="0.7"/>
+  <text x="374" y="42" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ПРИНЦИП: СЛОИ ПОВЕРХ ОДНОГО КОДА</text>
+  <text x="374" y="65" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Проекция plan поверх нетронутого src/</text>
+  <text x="374" y="84" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">сразу отделяет новое от затенённого</text>
+  <text x="374" y="102" fill="#a5b4fc" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Старые тесты уходят в архив отката</text>
+
+  <line x1="702" y1="68" x2="738" y2="68" stroke="#10b981" stroke-width="2"/>
+  <polygon points="734,63 744,68 734,73" fill="#10b981"/>
+
+  <rect x="748" y="18" width="194" height="100" rx="9" fill="#062e24" stroke="#10b981" stroke-opacity="0.75"/>
+  <text x="764" y="42" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">РЕЗУЛЬТАТ</text>
+  <text x="764" y="65" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Точный Blast Impact</text>
+  <text x="764" y="84" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Видна цена задачи до</text>
+  <text x="764" y="102" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">первой правки кода</text>
+</svg>

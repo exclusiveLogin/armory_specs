@@ -13,10 +13,10 @@
   <rect width="1040" height="500" rx="14" fill="url(#bgCS)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Несущий Канон (структурный каркас) и Адаптивная оболочка продукта
+    Метафора Armor: Скелет (Канон) и Мясо (Адаптивные фичи)
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Канон — это исполняемая матрица требований с иммунитетом к переписыванию, а не архив текстовых ADR
+    Мясо нарастает на кости, а не наоборот: конфликт со скелетом правится нисходящим путём, конфликт на мясе — через void zone
   </text>
 
   <!-- Left: Anti-pattern (docs/ dump) -->
@@ -75,16 +75,16 @@
 
   <rect x="360" y="306" width="346" height="124" rx="8" fill="#312e81" stroke="#a5b4fc" stroke-width="1.5"/>
   <text x="376" y="330" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
-    ИММУНИТЕТ КАНОНА [PROTECTED]
+    БРОНЯ КОСТЕЙ [PROTECTED]
   </text>
   <text x="376" y="352" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Тесты каркаса ЗАПРЕЩЕНО корректировать ради
+    • Конфликт со скелетом = нарушение принципа.
   </text>
   <text x="386" y="368" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-      сходимости новой дельты или фикса.
+      Решается НИСХОДЯЩИМ путём (правим задачу).
   </text>
   <text x="376" y="390" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Изменение допустимо ТОЛЬКО через явный
+    • Смена самого скелета — ТОЛЬКО через явный
   </text>
   <text x="386" y="406" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">
       Spec Amendment (Approve изменения спеки).
@@ -93,21 +93,21 @@
   <!-- Outer Shell: Adaptive Feature Tissue -->
   <rect x="746" y="132" width="246" height="206" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
   <text x="764" y="158" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    АДАПТИВНАЯ ОБОЛОЧКА
+    МЯСО (АДАПТИВНАЯ ТКАНЬ)
   </text>
   <text x="764" y="176" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
-    Функциональность дельт и тасок
+    Фичи дельт поверх скелета (void zone)
   </text>
 
   <rect x="764" y="192" width="210" height="58" rx="6" fill="#0d2e26" stroke="#34d399"/>
-  <text x="776" y="212" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Гибкая эволюция</text>
-  <text x="776" y="228" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Локальные гранулы можно</text>
-  <text x="776" y="242" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">адаптировать под сходимость</text>
+  <text x="776" y="212" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Гибкое поглощение</text>
+  <text x="776" y="228" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Конфликт на мясе решается</text>
+  <text x="776" y="242" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">вопросом или перенарезкой</text>
 
   <rect x="764" y="262" width="210" height="58" rx="6" fill="#0d2e26" stroke="#34d399"/>
-  <text x="776" y="282" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Диффузионное сжатие</text>
-  <text x="776" y="298" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Наращивается на каркас,</text>
-  <text x="776" y="312" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">не ломая его несущих опор</text>
+  <text x="776" y="282" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Нарастает на кости</text>
+  <text x="776" y="298" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Подстраивается под Канон,</text>
+  <text x="776" y="312" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">не сдвигая несущих опор</text>
 
   <!-- Crystallization box + arrow -->
   <rect x="746" y="354" width="246" height="96" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
