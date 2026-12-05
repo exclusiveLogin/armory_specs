@@ -19,13 +19,13 @@
   <!-- Card 1 -->
   <rect x="28" y="84" width="482" height="148" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="48" y="114" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    01. ДЕКЛАРАТИВНЫЙ КОНТРАКТ В КОДЕ
+    01. АТОМАРНЫЕ ПРОВЕРКИ ВМЕСТО ПРОЗЫ
   </text>
   <text x="48" y="138" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • Атомарные гранулы (1 место контракта = 1 проверка) вместо прозы.
+    • Одно правило контракта = одна маленькая запускаемая проверка.
   </text>
   <text x="48" y="158" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • Две модели не трактуют текст по-разному — исполняют одну и ту же пробу.
+    • Две модели не трактуют текст по-разному — исполняют одну пробу.
   </text>
   <text x="48" y="184" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11">
     Гарантия: одинаковые вход и ожидаемый выход на каждом запуске
@@ -34,43 +34,43 @@
   <!-- Card 2 -->
   <rect x="530" y="84" width="482" height="148" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
   <text x="550" y="114" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    02. ГРАФ И ПОЛУРЕШЁТКА ВМЕСТО ЭВРИСТИК
+    02. ТОЧНЫЙ РАСЧЁТ ВЛИЯНИЯ ВМЕСТО ДОГАДОК
   </text>
   <text x="550" y="138" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • Затенение и Blast Impact вычисляются по правилу максимума на графе.
+    • Перекрытие старых проверок новыми считается по связям, а не на глаз.
   </text>
   <text x="550" y="158" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • При частичном перекрытии срабатывает гейт — угадывание исключено.
+    • При спорном пересечении срабатывает блок — угадывание исключено.
   </text>
   <text x="550" y="184" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    Гарантия: один и тот же активный набор на заданном слое L
+    Гарантия: один и тот же набор активных проверок для каждой задачи
   </text>
 
   <!-- Card 3 -->
   <rect x="28" y="250" width="482" height="148" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="48" y="280" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    03. ИЗОЛЯЦИЯ ЛИНЕЙКИ (READ-ONLY)
+    03. НЕИЗМЕНЯЕМЫЕ ТЕСТЫ НА ЭТАПЕ КОДА
   </text>
   <text x="48" y="304" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • На этапе релиза baseline/, stable/ и archive/ закрыты на запись.
+    • При реализации действующие проверки и каркас закрыты на запись.
   </text>
   <text x="48" y="324" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • Нельзя ослабить критерий пробы — меняется только код или договор человеком.
+    • Нельзя ослабить тест — меняется только код или условие человеком.
   </text>
   <text x="48" y="350" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    Гарантия: зелёный каскад отражает реальное соответствие продукту
+    Гарантия: зелёный прогон означает реальное соответствие продукту
   </text>
 
   <!-- Card 4 -->
   <rect x="530" y="250" width="482" height="148" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
   <text x="550" y="280" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    04. ВОСПРОИЗВОДИМЫЙ STATE/ И CODEMODE
+    04. ВОСПРОИЗВОДИМОЕ СОСТОЯНИЕ ВНЕ ЧАТА
   </text>
   <text x="550" y="304" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • Каждый проход codemode пишет структурированный снимок в state/.
+    • Каждый запуск сохраняет короткий срез провалов на диск (state/).
   </text>
   <text x="550" y="324" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • После компакции или в новой сессии срез переигрывается за секунду.
+    • После сжатия контекста или в новой сессии прогон повторяется за секунду.
   </text>
   <text x="550" y="350" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">
     Гарантия: прогресс не зависит от объёма и сохранности памяти чата
