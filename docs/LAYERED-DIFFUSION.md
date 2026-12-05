@@ -73,6 +73,8 @@ $$cov(t_{\text{low}}) \subseteq \bigcup_{t \in T_L,\ r(t) > r(t_{\text{low}})} c
 
 ## Два направления диффузии в цикле
 
+![Эволюция слоёв: прямая и обратная диффузия](assets/reverse-diffusion.svg)
+
 ```mermaid
 flowchart TB
     subgraph FWD ["1. Прямая диффузия (на этапе планирования)"]

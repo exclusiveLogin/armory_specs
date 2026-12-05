@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430" width="1040" height="430">
+  <defs>
+    <linearGradient id="bgDE" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="430" rx="14" fill="url(#bgDE)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Механизм детерминизма: четыре инженерные опоры
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Почему результат сходится к одному и тому же поведению при смене модели, сессии или компакции контекста
+  </text>
+
+  <!-- 4 cards in 2x2 grid -->
+  <!-- Card 1 -->
+  <rect x="28" y="84" width="482" height="148" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="114" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    01. ДЕКЛАРАТИВНЫЙ КОНТРАКТ В КОДЕ
+  </text>
+  <text x="48" y="138" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • Атомарные гранулы (1 место контракта = 1 проверка) вместо прозы.
+  </text>
+  <text x="48" y="158" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • Две модели не трактуют текст по-разному — исполняют одну и ту же пробу.
+  </text>
+  <text x="48" y="184" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Гарантия: одинаковые вход и ожидаемый выход на каждом запуске
+  </text>
+
+  <!-- Card 2 -->
+  <rect x="530" y="84" width="482" height="148" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="550" y="114" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    02. ГРАФ И ПОЛУРЕШЁТКА ВМЕСТО ЭВРИСТИК
+  </text>
+  <text x="550" y="138" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • Затенение и Blast Impact вычисляются по правилу максимума на графе.
+  </text>
+  <text x="550" y="158" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • При частичном перекрытии срабатывает гейт — угадывание исключено.
+  </text>
+  <text x="550" y="184" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Гарантия: один и тот же активный набор на заданном слое L
+  </text>
+
+  <!-- Card 3 -->
+  <rect x="28" y="250" width="482" height="148" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="48" y="280" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    03. ИЗОЛЯЦИЯ ЛИНЕЙКИ (READ-ONLY)
+  </text>
+  <text x="48" y="304" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • На этапе релиза baseline/, stable/ и archive/ закрыты на запись.
+  </text>
+  <text x="48" y="324" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • Нельзя ослабить критерий пробы — меняется только код или договор человеком.
+  </text>
+  <text x="48" y="350" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Гарантия: зелёный каскад отражает реальное соответствие продукту
+  </text>
+
+  <!-- Card 4 -->
+  <rect x="530" y="250" width="482" height="148" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="550" y="280" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
+    04. ВОСПРОИЗВОДИМЫЙ STATE/ И CODEMODE
+  </text>
+  <text x="550" y="304" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • Каждый проход codemode пишет структурированный снимок в state/.
+  </text>
+  <text x="550" y="324" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    • После компакции или в новой сессии срез переигрывается за секунду.
+  </text>
+  <text x="550" y="350" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Гарантия: прогресс не зависит от объёма и сохранности памяти чата
+  </text>
+</svg>
