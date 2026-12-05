@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500">
+  <defs>
+    <linearGradient id="bgC4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="500" rx="14" fill="url(#bgC4)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Инициализация, ментальный граф C4 и разделение двух оракулов
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Инкрементальное сканирование субагентами без перегрузки единого контекстного окна
+  </text>
+
+  <!-- Left: Ознакомление + Развилка -->
+  <rect x="28" y="84" width="230" height="122" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="44" y="110" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    1. ОЗНАКОМЛЕНИЕ
+  </text>
+  <text x="44" y="132" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Читает только README
+  </text>
+  <text x="44" y="150" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Манифест и стек среды
+  </text>
+  <text x="44" y="168" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Вопрос: «Подготовить
+  </text>
+  <text x="54" y="184" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+      проект под Armory?»
+  </text>
+
+  <!-- No branch -->
+  <line x1="143" y1="206" x2="143" y2="248" stroke="#64748b" stroke-width="1.6"/>
+  <polygon points="138,244 148,244 143,254" fill="#64748b"/>
+  <text x="156" y="232" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Нет</text>
+  <rect x="28" y="256" width="230" height="58" rx="8" fill="#1f2937" stroke="#475569"/>
+  <text x="143" y="281" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">
+    Завершение без следов
+  </text>
+  <text x="143" y="299" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    .armory/ не создаётся
+  </text>
+
+  <!-- Yes branch arrow -->
+  <line x1="258" y1="145" x2="296" y2="145" stroke="#10b981" stroke-width="2"/>
+  <polygon points="292,140 302,145 292,150" fill="#10b981"/>
+  <text x="277" y="136" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Да</text>
+
+  <!-- Center: Субагенты + C4 слои -->
+  <rect x="304" y="84" width="388" height="270" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="324" y="110" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    2. ПОЭТАПНАЯ ПОДГОТОВКА (Субагенты + C4)
+  </text>
+  <text x="324" y="128" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    Каждый субагент сверяет свой срез «док ↔ код» и завершается
+  </text>
+
+  <!-- 4 C4 layers -->
+  <rect x="324" y="144" width="348" height="38" rx="6" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="338" y="167" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">L1 · Context</text>
+  <text x="448" y="167" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Границы системы, внешние акторы</text>
+
+  <rect x="324" y="190" width="348" height="38" rx="6" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="338" y="213" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">L2 · Containers</text>
+  <text x="448" y="213" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Сервисы, БД, очереди, фронты</text>
+
+  <rect x="324" y="236" width="348" height="38" rx="6" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="338" y="259" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">L3 · Components</text>
+  <text x="448" y="259" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Модули, границы, точки интеграции</text>
+
+  <rect x="324" y="282" width="348" height="38" rx="6" fill="#1e1b4b" stroke="#6366f1"/>
+  <text x="338" y="305" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">L4 · Code</text>
+  <text x="448" y="305" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Места контрактов, ветки, корнер-кейсы</text>
+
+  <text x="498" y="340" text-anchor="middle" fill="#a5b4fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    В каждом узле графа: [Факт as-is] · [Дыра док≠код] · [План hints]
+  </text>
+
+  <!-- Arrow Center -> Right -->
+  <line x1="692" y1="210" x2="732" y2="210" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="728,205 738,210 728,215" fill="#818cf8"/>
+
+  <!-- Right: Два оракула -->
+  <rect x="740" y="84" width="272" height="128" rx="10" fill="#111827" stroke="#64748b" stroke-width="1.5"/>
+  <text x="758" y="110" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ОРАКУЛ КОДА (as-is)
+  </text>
+  <text x="758" y="132" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Прогон нетронутого кода
+  </text>
+  <text x="758" y="150" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Фиксирует реальное поведение
+  </text>
+  <text x="758" y="168" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Уходит в baseline/ (read-only)
+  </text>
+  <text x="758" y="192" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Отвечает: «Что система делает сейчас»
+  </text>
+
+  <rect x="740" y="226" width="272" height="128" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
+  <text x="758" y="252" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ОРАКУЛ ЧЕЛОВЕКА (intent)
+  </text>
+  <text x="758" y="274" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Что критично не сломать
+  </text>
+  <text x="758" y="292" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Где фича, а где известный дефект
+  </text>
+  <text x="758" y="310" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Какие планы актуальны сейчас
+  </text>
+  <text x="758" y="334" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Отвечает: «Что должно остаться / меняться»
+  </text>
+
+  <!-- Bottom: Output into Deltas -->
+  <rect x="28" y="382" width="984" height="90" rx="12" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="48" y="410" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
+    Выход инициализации: отчёт расхождений + синтаксический сахар для старта дельт
+  </text>
+  <text x="48" y="432" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    1. Зафиксированные дыры (док ≠ код) не исправляются неявно — они видны на узлах C4.
+  </text>
+  <text x="48" y="452" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    2. Вопрос «Что из найденных планов актуально?» сразу преобразует выбранный узел графа в дельту в статусе proposal: cold.
+  </text>
+</svg>

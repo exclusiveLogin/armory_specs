@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460">
+  <defs>
+    <linearGradient id="bgMS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accentCard" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0d2638"/>
+      <stop offset="100%" stop-color="#0b2926"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="460" rx="14" fill="url(#bgMS)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Миссия Armory Specs: сдвиг от «интеллекта ответа» к дисциплине контракта
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Сильная модель без внешней линейки создаёт лотерею трактовок. Продукт держится на сходимости и повторяемости.
+  </text>
+
+  <!-- Top comparison: Old axis vs Armory axis -->
+  <rect x="28" y="82" width="474" height="142" rx="12" fill="#18121a" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="48" y="110" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ТУПИК ПРОМПТ-ИНЖЕНЕРИИ
+  </text>
+  <text x="48" y="134" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    Ставка на «более умную модель» и длинный промпт
+  </text>
+  <text x="48" y="156" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Один текст спеки даёт разные реализации на разных запусках
+  </text>
+  <text x="48" y="175" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Документация стареет, агент достраивает требования сам
+  </text>
+  <text x="48" y="194" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Самопроверка без изоляции приводит к ослаблению тестов
+  </text>
+
+  <rect x="538" y="82" width="474" height="142" rx="12" fill="url(#accentCard)" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="558" y="110" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ОСЬ ARMORY SPECS
+  </text>
+  <text x="558" y="134" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">
+    Compliance × Determinism — на уровне архитектуры среды
+  </text>
+  <text x="558" y="156" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Знание о системе — исполняемые гранулы, а не проза
+  </text>
+  <text x="558" y="175" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Оракулы разделены: код (as-is) и человек (intent)
+  </text>
+  <text x="558" y="194" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Машина проверяет факты и держит модель на диете падений
+  </text>
+
+  <!-- Trajectory header -->
+  <text x="520" y="254" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ТРАЕКТОРИЯ РАЗВИТИЯ: ОТ ПОЛИГОНА К ПРОДАКШЕНУ
+  </text>
+
+  <!-- Step 1: Benchmark -->
+  <rect x="28" y="272" width="302" height="156" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="48" y="298" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ШАГ 1 · ПОЛИГОН
+  </text>
+  <text x="48" y="318" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">
+    quantum_ai_benchmark
+  </text>
+  <text x="48" y="340" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Одно замороженное ТЗ для всех
+  </text>
+  <text x="48" y="358" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Машина, аудитор, судья разделены
+  </text>
+  <text x="48" y="376" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Отработка формы и каскадов
+  </text>
+  <text x="48" y="406" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Цель: измерить сходимость
+  </text>
+
+  <line x1="334" y1="350" x2="362" y2="350" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="358,345 368,350 358,355" fill="#38bdf8"/>
+
+  <!-- Step 2: Ranking & Epochs -->
+  <rect x="370" y="272" width="300" height="156" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="390" y="298" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ШАГ 2 · РАНКИНГ И ЭПОХИ
+  </text>
+  <text x="390" y="318" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">
+    Честная статистика
+  </text>
+  <text x="390" y="340" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Ранжирование по Compliance,
+  </text>
+  <text x="398" y="356" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+      а не по абстрактному IQ
+  </text>
+  <text x="390" y="376" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Чистый запуск vs подсказки
+  </text>
+  <text x="390" y="406" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Цель: выделить рабочие инварианты
+  </text>
+
+  <line x1="674" y1="350" x2="702" y2="350" stroke="#10b981" stroke-width="2"/>
+  <polygon points="698,345 708,350 698,355" fill="#10b981"/>
+
+  <!-- Step 3: Armory Specs -->
+  <rect x="710" y="272" width="302" height="156" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.8"/>
+  <text x="730" y="298" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    ШАГ 3 · ПРОДУКТОВЫЙ СЛОЙ
+  </text>
+  <text x="730" y="318" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">
+    Armory Specs (.armory/)
+  </text>
+  <text x="730" y="340" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Перенос дисциплины в любой репо
+  </text>
+  <text x="730" y="358" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • C4 + гранулы + слоёная диффузия
+  </text>
+  <text x="730" y="376" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Работа поверх пайплайна команды
+  </text>
+  <text x="730" y="406" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Цель: детерминизм в ежедневной разработке
+  </text>
+</svg>

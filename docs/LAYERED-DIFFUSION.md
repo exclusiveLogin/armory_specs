@@ -73,6 +73,8 @@ $$cov(t_{\text{low}}) \subseteq \bigcup_{t \in T_L,\ r(t) > r(t_{\text{low}})} c
 
 ## Два направления диффузии в цикле
 
+![Эволюция слоёв: прямая и обратная диффузия](assets/reverse-diffusion.svg)
+
 ```mermaid
 flowchart TB
     subgraph FWD ["1. Прямая диффузия (на этапе планирования)"]
@@ -115,3 +117,10 @@ flowchart TB
 1. В любой момент можно поднять срез прошлой ревизии и увидеть, как именно эволюционировал контракт.
 2. По графу затенений видна полная цепочка преемственности каждого требования.
 3. Не возникает устаревших дублирующих проверок, падающих после законного изменения поведения.
+
+```mermaid
+flowchart LR
+    R0["R0: baseline<br/>(as-is, read-only)"] --> R1["R1: stable<br/>T1_login + T1_cart + T1_audit"]
+    R1 -->|"Прямая диффузия (plan)"| R2["R2: plan:delta-oauth<br/>T2_login [затеняет T1_login]<br/>+ T2_oauth + T1_cart + T1_audit"]
+    R2 -->|"100% зелёный каскад -> Обратная диффузия"| R3["R3: новый stable<br/>T2_login + T2_oauth + T1_cart + T1_audit<br/>(T1_login перенесён в историю слоя)"]
+```
