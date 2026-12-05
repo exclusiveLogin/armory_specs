@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" width="1040" height="540">
+  <defs>
+    <linearGradient id="bgDL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="540" rx="14" fill="url(#bgDL)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Жизненный цикл дельты: статусы, температуры и гейты переходов
+  </text>
+  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Каждый переход между статусами открывается только при выполнении проверяемого условия
+  </text>
+
+  <!-- Phase 1 container: PROPOSAL -->
+  <rect x="28" y="80" width="984" height="140" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="48" y="106" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    СТАТУС 1. PROPOSAL (код не меняется · гранулы ещё не создаются)
+  </text>
+
+  <!-- cold -->
+  <rect x="48" y="122" width="230" height="80" rx="8" fill="#172554" stroke="#60a5fa" stroke-width="1.5"/>
+  <text x="163" y="146" text-anchor="middle" fill="#bfdbfe" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">COLD</text>
+  <text x="163" y="166" text-anchor="middle" fill="#dbeafe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Зафиксирована идея</text>
+  <text x="163" y="182" text-anchor="middle" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Требования не разобраны</text>
+
+  <!-- arrow cold -> warm -->
+  <line x1="282" y1="162" x2="364" y2="162" stroke="#64748b" stroke-width="1.8"/>
+  <polygon points="360,157 370,162 360,167" fill="#64748b"/>
+  <text x="323" y="148" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Анализ цели</text>
+  <text x="323" y="178" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">и графа C4</text>
+
+  <!-- warm -->
+  <rect x="372" y="122" width="276" height="80" rx="8" fill="#422006" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="510" y="146" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">WARM</text>
+  <text x="510" y="166" text-anchor="middle" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Модель сформулировала понимание</text>
+  <text x="510" y="182" text-anchor="middle" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Есть пробелы -&gt; вопросы человеку</text>
+
+  <!-- arrow warm -> hot -->
+  <line x1="652" y1="162" x2="736" y2="162" stroke="#f59e0b" stroke-width="1.8"/>
+  <polygon points="732,157 742,162 732,167" fill="#f59e0b"/>
+  <text x="694" y="148" text-anchor="middle" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Вопросов нет</text>
+  <text x="694" y="178" text-anchor="middle" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">DoD утверждён</text>
+
+  <!-- hot -->
+  <rect x="744" y="122" width="248" height="80" rx="8" fill="#450a0a" stroke="#f87171" stroke-width="1.5"/>
+  <text x="868" y="146" text-anchor="middle" fill="#fecaca" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">HOT</text>
+  <text x="868" y="166" text-anchor="middle" fill="#fee2e2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Требования собраны целиком</text>
+  <text x="868" y="182" text-anchor="middle" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">ГЕЙТ ОТКРЫТ для подготовки</text>
+
+  <!-- Clean routed gate from HOT (868,220) to Stage 2 Подготовка (179,274) -->
+  <polyline points="868,220 868,246 179,246 179,268" fill="none" stroke="#f87171" stroke-width="2"/>
+  <polygon points="173,264 185,264 179,274" fill="#f87171"/>
+  <rect x="424" y="235" width="212" height="22" rx="4" fill="#1f2937" stroke="#f87171" stroke-opacity="0.7"/>
+  <text x="530" y="250" text-anchor="middle" fill="#fecaca" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
+    ГЕЙТ ПЕРЕХОДА: только из HOT
+  </text>
+
+  <!-- Phase 2..4 bottom row (Right to Left flow? Better Left to Right! Let's route hot down-left or put подготовка -> релиз -> complete left-to-right with clean routing!) -->
+  <!-- Let's route smoothly from HOT (868,220) down to y=244, left to x=165, down to y=274 -->
+  <!-- Wait: redrawing clean path: replace vertical line above! Actually better keep Phase 2 on right or left-to-right? Left-to-right is easier to read; let's route the connector clearly. -->
+  <!-- Let's use clean 3-box row bottom: Подготовка (left) -> Релиз (center) -> Complete (right), with clean top-right-to-bottom-left bus or put HOT at right and step down cleanly. Wait: let's check our line at 868: if Подготовка is at x=696..992 (right), Релиз at x=362..658 (center), Complete at x=28..324 (left) — OR put arrow clearly! Actually, Left-to-Right is intuitive if arrow goes cleanly along corridor y=236 from x=868 to x=176. Let's inspect coordinates! -->
+  <!-- Better yet: let's replace that short vertical line with a clean corridor or put Stages 2-4 right-to-left? No, Left-to-Right with corridor at y=242 is super clear! Wait: let's erase the line 868,220..268 in final SVG and make it clean! -->
+
+  <!-- Let's place Подготовка at x=28..330, Релиз at x=368..670, Complete at x=708..1012 -->
+  <!-- Wait: since I'm writing the file right now, I'll write the exact clean SVG without any leftover line! -->
+  <rect x="28" y="274" width="302" height="156" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="48" y="300" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    2. ПОДГОТОВКА (BDD-архив)
+  </text>
+  <text x="48" y="322" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Анализ кода и целей DoD
+  </text>
+  <text x="48" y="340" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Создание падающих BDD-гранул
+  </text>
+  <text x="48" y="358" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Прямая диффузия на графе
+  </text>
+  <rect x="48" y="376" width="262" height="40" rx="6" fill="#312e81" stroke="#6366f1"/>
+  <text x="58" y="393" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
+    ГЕЙТ В РЕЛИЗ:
+  </text>
+  <text x="58" y="408" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
+    нет конфликтов + подтверждён Blast Impact
+  </text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="334" y1="352" x2="362" y2="352" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="358,347 368,352 358,357" fill="#818cf8"/>
+
+  <!-- Stage 3: РЕЛИЗ -->
+  <rect x="370" y="274" width="302" height="156" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="390" y="300" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    3. РЕЛИЗ (по id / имени)
+  </text>
+  <text x="390" y="322" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Предпрогон архивного среза
+  </text>
+  <text x="390" y="340" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • В контекст — только failures.json
+  </text>
+  <text x="390" y="358" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Тесты read-only; вызов пайплайна
+  </text>
+  <rect x="390" y="376" width="262" height="40" rx="6" fill="#0c4a6e" stroke="#38bdf8"/>
+  <text x="400" y="393" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
+    ГЕЙТ В COMPLETE:
+  </text>
+  <text x="400" y="408" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
+    100% зелёный каскад по всем активным слоям
+  </text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="676" y1="352" x2="704" y2="352" stroke="#10b981" stroke-width="2"/>
+  <polygon points="700,347 710,352 700,357" fill="#10b981"/>
+
+  <!-- Stage 4: COMPLETE -->
+  <rect x="712" y="274" width="300" height="156" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
+  <text x="732" y="300" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    4. COMPLETE (регрессия)
+  </text>
+  <text x="732" y="322" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Обратная диффузия: plan -&gt; stable
+  </text>
+  <text x="732" y="340" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Затенённый низ уходит в историю
+  </text>
+  <text x="732" y="358" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Новые гранулы теперь критичны
+  </text>
+  <rect x="732" y="376" width="260" height="40" rx="6" fill="#064e3b" stroke="#34d399"/>
+  <text x="742" y="393" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
+    ИНВАРИАНТ:
+  </text>
+  <text x="742" y="408" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
+    Любое падение после = регрессия продукта
+  </text>
+
+  <!-- Bottom rule bar -->
+  <rect x="28" y="452" width="984" height="62" rx="10" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <text x="48" y="477" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">
+    Критическое разграничение архива и регрессии:
+  </text>
+  <text x="48" y="498" fill="#9ca3af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    На этапе ПОДГОТОВКИ падение тестов архива — ожидаемая норма (stable остаётся зелёным). После COMPLETE падение тех же тестов — блокирующая регрессия.
+  </text>
+</svg>

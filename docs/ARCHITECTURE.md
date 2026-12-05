@@ -16,6 +16,8 @@
 
 ## Структура `.armory/`
 
+![Архитектура оверлея .armory/ и изоляция контекстного окна](assets/armory-overlay-architecture.svg)
+
 Armory Specs не перестраивает дерево исходников проекта и не заменяет чужие папки (`docs/`, `openspec/`, `.specify/`, `tests/`). Весь контур живёт в изолированном каталоге `.armory/`:
 
 ```text
