@@ -99,8 +99,8 @@
   </text>
   <text x="824" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Скиллы: Cursor, Claude, OpenCode</text>
   <text x="824" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Адаптер для Hermes и CLI</text>
-  <text x="824" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Совместимость с OpenSpec / Spec Kit</text>
-  <text x="824" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Подключение за 1 команду init</text>
+  <text x="824" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Поверх OpenSpec / Spec Kit / BMAD</text>
+  <text x="824" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Мягкий старт: init --lite на модуль</text>
   <text x="824" y="326" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: переносимость в любой репо</text>
 
   <!-- Bottom note -->
