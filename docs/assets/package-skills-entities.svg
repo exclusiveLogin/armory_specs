@@ -17,7 +17,7 @@
     ПАКЕТ → СКИЛЛЫ → СУЩНОСТИ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    скилл над сущностью · cold/warm/hot ≠ этот цикл
+    скилл над сущностью · init→config→arm
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
@@ -68,5 +68,5 @@
   <text x="334" y="396" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="14">→</text>
   <rect x="356" y="380" width="120" height="24" rx="5" fill="#062e24" stroke="#3ddc84" stroke-opacity="0.5"/>
   <text x="416" y="396" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">arm</text>
-  <text x="500" y="396" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">не cold→warm→hot · не конфликт DoD · не сигнал внимания</text>
+  <text x="500" y="396" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">прогрев → настройка → боевой режим скилла</text>
 </svg>
