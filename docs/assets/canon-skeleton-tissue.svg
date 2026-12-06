@@ -24,8 +24,8 @@
   <text x="48" y="112" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
     ШАГ 0: BASELINE ≠ КАНОН
   </text>
-  <text x="48" y="132" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Стартовые опоры + orphans (ещё без цепочки)
+  <text x="48" y="132" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Стартовые опоры + orphans (без проб)
   </text>
 
   <rect x="48" y="148" width="236" height="66" rx="7" fill="#1e293b" stroke="#64748b"/>
@@ -100,17 +100,17 @@
   <text x="400" y="428" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">
       либо человек явно утверждает правку Канона.
   </text>
-  <text x="390" y="458" fill="#a5b4fc" font-family="ui-monospace, Consolas, monospace" font-size="10">
-    Закон: адаптивный слой нарастает на каркасе, не наоборот.
+  <text x="390" y="458" fill="#a5b4fc" font-family="ui-monospace, Consolas, monospace" font-size="9.5">
+    Слой нарастает на каркасе, не наоборот.
   </text>
 
   <!-- Outer Shell: Adaptive Feature Tissue -->
   <rect x="772" y="130" width="242" height="236" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
-  <text x="790" y="156" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+  <text x="790" y="156" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
     АДАПТИВНЫЙ СЛОЙ (ФИЧИ)
   </text>
-  <text x="790" y="175" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
-    Обычные фичи вокруг каркаса (void zone)
+  <text x="790" y="175" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
+    Обычные фичи вокруг (void zone)
   </text>
 
   <rect x="790" y="192" width="206" height="72" rx="6" fill="#0d2e26" stroke="#34d399"/>

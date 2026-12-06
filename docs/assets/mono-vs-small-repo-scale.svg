@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 436" width="1040" height="436">
   <defs>
     <linearGradient id="scBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#07090e"/>
@@ -9,12 +9,12 @@
     </pattern>
   </defs>
 
-  <rect width="1040" height="420" rx="14" fill="url(#scBg)" stroke="#1e2a3b" stroke-width="1.5"/>
-  <rect width="1040" height="420" rx="14" fill="url(#scGrid)"/>
+  <rect width="1040" height="436" rx="14" fill="url(#scBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="436" rx="14" fill="url(#scGrid)"/>
 
   <circle cx="28" cy="28" r="5" fill="#7a5cff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    МАСШТАБ • МОНОРЕПО vs МАЛЕНЬКИЙ РЕПО
+    МАСШТАБ • МОНОРЕПО vs МАЛЫЙ РЕПОЗИТОРИЙ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
     фокус внимания · всплытие среза
@@ -22,7 +22,7 @@
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
   <!-- Monorepo panel -->
-  <rect x="24" y="68" width="480" height="320" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.55"/>
+  <rect x="24" y="68" width="480" height="348" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.55"/>
   <text x="44" y="96" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">БОЛЬШОЙ МОНОРЕПО</text>
   <text x="44" y="120" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Выигрыш сильный</text>
 
@@ -58,8 +58,8 @@
   <text x="54" y="397" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="9">Armory focus</text>
 
   <!-- Small repo panel -->
-  <rect x="536" y="68" width="480" height="320" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55"/>
-  <text x="556" y="96" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">МАЛЕНЬКИЙ РЕПО</text>
+  <rect x="536" y="68" width="480" height="348" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55"/>
+  <text x="556" y="96" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">МАЛЫЙ РЕПОЗИТОРИЙ</text>
   <text x="556" y="120" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Выигрыш почти незаметен</text>
 
   <rect x="580" y="150" width="80" height="50" rx="6" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.6"/>

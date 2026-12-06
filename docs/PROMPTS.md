@@ -12,11 +12,11 @@
 |---|---|---|---|
 | `init` | Стадия 1 (`init`) | Знакомство с проектом, определение стека, запрос согласия у пользователя | `.armory/prompts/init.md` |
 | `config` | Стадия 2 (`config`) | Настройка границ дизайна, режима debt, интеграции с OpenSpec | `.armory/prompts/config.md` |
-| `arm` | Стадия 3 (`arm`) | Стартовый `baseline` (живая связка DoD), инициализация канона (JSON/memory) и дизайн-тесты | `.armory/prompts/arm.md` |
-| `canon create` | Работа с каноном | Оформление правила `CANON-*`, связей `критерий → код`, ссылок на спеки (`cold/warm/hot`) | `.armory/prompts/canon-create.md` |
-| `task create` | Постановка задачи | Создание таски: фича (BDD) + дизайн (TDD) + связка по ID-DoD | `.armory/prompts/task-create.md` |
+| `arm` | Стадия 3 (`arm`) | Стартовый `baseline` (живая связка DoD — *Definition of Done*), инициализация канона (JSON/memory) и дизайн-тесты | `.armory/prompts/arm.md` |
+| `canon create` | Работа с каноном | Оформление правила `CANON-*`, связей `критерий → код`, ссылок на спецификации (`cold/warm/hot`) | `.armory/prompts/canon-create.md` |
+| `task create` | Постановка задачи | Создание таски: фича (BDD — поведение) + дизайн (TDD — модули) + связка по ID-DoD | `.armory/prompts/task-create.md` |
 | `proposal` | Pipeline (`proposal`) | Расчёт диффузии проб и `blast radius`, проверка конфликтов с каноном и архивом | `.armory/prompts/proposal.md` |
-| `legacy-void` | Debt `код > доки` | Поиск `void` в коде, вынос бизнес-требования на вопрос человеку → канон | `.armory/prompts/legacy-void.md` |
+| `legacy-void` | Debt `код > документации` | Поиск `void` в коде, вынос бизнес-требования на вопрос человеку → канон | `.armory/prompts/legacy-void.md` |
 | `accept` | Приёмка (`accept`) | Зелёный прогон; DoD/пробы **вливаются в baseline**, вытесненное — в `history/` | `.armory/prompts/accept.md` |
 
 ---
@@ -32,7 +32,7 @@
 ## Жёсткие ограничения
 - DoD-каркас и канон незыблемы.
 - Упавшая проба — сигнал внимания; тест не подгоняют.
-- При конфликте DoD vs DoD или с архивом — остановка и HIL.
+- При конфликте DoD vs DoD или с архивом — остановка и **HIL** (*Human-in-the-loop*, решение человека).
 
 ## Выход (артефакт)
 - ...

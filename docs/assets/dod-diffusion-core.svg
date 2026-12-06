@@ -28,25 +28,24 @@
   <!-- Case 1 -->
   <rect x="24" y="100" width="230" height="200" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.55"/>
   <text x="44" y="128" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · РЯДОМ</text>
-  <circle cx="90" y="175" r="28" fill="#122018" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <circle cx="90" cy="175" r="28" fill="#122018" stroke="#3ddc84" stroke-opacity="0.7"/>
   <text x="90" y="179" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">DoD-A</text>
-  <circle cx="170" y="175" r="28" fill="#122018" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <circle cx="170" cy="175" r="28" fill="#122018" stroke="#00f0ff" stroke-opacity="0.7"/>
   <text x="170" y="179" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">DoD-B</text>
-  <text x="44" y="230" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Нет пересечения ID.</text>
+  <text x="44" y="230" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Нет пересечения.</text>
   <text x="44" y="250" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Оба критерия живут</text>
   <text x="44" y="270" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">параллельно.</text>
 
   <!-- Case 2 -->
   <rect x="274" y="100" width="230" height="200" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
   <text x="294" y="128" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ПОГЛОЩЕНИЕ</text>
-  <circle cx="390" y="175" r="42" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.75"/>
-  <text x="390" y="170" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">новый</text>
-  <text x="390" y="186" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">DoD</text>
-  <circle cx="390" y="175" r="18" fill="#122018" stroke="#8b949e" stroke-opacity="0.5" stroke-dasharray="3 2"/>
-  <text x="390" y="179" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="8">old</text>
-  <text x="294" y="230" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Новый DoD целиком</text>
-  <text x="294" y="250" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">накрывает старый →</text>
-  <text x="294" y="270" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">старый уходит в историю.</text>
+  <circle cx="390" cy="176" r="42" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.75"/>
+  <text x="390" y="156" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">новый DoD</text>
+  <circle cx="390" cy="187" r="19" fill="#122018" stroke="#8b949e" stroke-opacity="0.6" stroke-dasharray="3 2"/>
+  <text x="390" y="191" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="9">old</text>
+  <text x="294" y="236" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Новый DoD целиком</text>
+  <text x="294" y="256" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">накрывает старый →</text>
+  <text x="294" y="276" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">старый уходит в историю.</text>
 
   <!-- Case 3 -->
   <rect x="524" y="100" width="240" height="200" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.6"/>
@@ -64,10 +63,10 @@
   <!-- Case 4 -->
   <rect x="784" y="100" width="232" height="200" rx="10" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.6"/>
   <text x="804" y="128" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · DoD vs DoD</text>
-  <circle cx="860" y="175" r="30" fill="#2a1018" stroke="#ff2d7a" stroke-opacity="0.7"/>
+  <circle cx="860" cy="175" r="30" fill="#2a1018" stroke="#ff2d7a" stroke-opacity="0.7"/>
   <text x="860" y="179" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">DoD-X</text>
   <text x="900" y="179" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="18" font-weight="700">≠</text>
-  <circle cx="950" y="175" r="30" fill="#2a1018" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <circle cx="950" cy="175" r="30" fill="#2a1018" stroke="#ff8a00" stroke-opacity="0.7"/>
   <text x="950" y="179" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">DoD-Y</text>
   <text x="804" y="230" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Взаимоисключение.</text>
   <text x="804" y="250" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не «подправить тест» —</text>

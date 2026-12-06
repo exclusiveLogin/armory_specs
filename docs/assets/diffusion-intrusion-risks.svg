@@ -113,7 +113,7 @@
 
   <!-- Bottom note -->
   <rect x="28" y="434" width="984" height="44" rx="8" fill="#0f172a" stroke="#334155"/>
-  <text x="520" y="461" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
-    Разница с простым поиском перекрытий: требование не просто сравнивается со списком — оно проникает в граф и сразу рассчитывает риски под конкретную среду.
+  <text x="520" y="461" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Требование не просто сверяется со списком — оно входит в граф и сразу считает риски под нужную среду.
   </text>
 </svg>
