@@ -49,9 +49,9 @@
 
   <!-- Lock mechanism -->
   <rect x="24" y="300" width="992" height="152" rx="12" fill="#0b111b" stroke="#3ddc84" stroke-opacity="0.5"/>
-  <text x="44" y="330" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">КАК ТЕСТЫ ЗАКРЫТЫ НА ЗАПИСЬ (READ-ONLY)</text>
-  <text x="44" y="358" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">1. Кем: среда Armory + человек. После утверждения плана контракты</text>
-  <text x="44" y="380" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">   (`baseline/`, `stable/`, `archive/<id>/`) переводятся в режим только чтения для исполнителя.</text>
-  <text x="44" y="406" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">2. Как: на этапе code агенту B физически разрешена запись только в `src/`.</text>
-  <text x="44" y="428" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">   Правка теста = нарушение роли. Открыть запись снова может только человек (или возврат на plan).</text>
+  <text x="44" y="330" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">НА КОДИНГЕ: ASSERT ЗАКРЫТЫ ДЛЯ ИСПОЛНИТЕЛЯ</text>
+  <text x="44" y="358" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">1. Кем: среда Armory + человек. На этапе code контракты</text>
+  <text x="44" y="380" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">   закрыты для исполнителя; после accept новые пробы входят в baseline.</text>
+  <text x="44" y="406" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">2. Как: агенту B физически разрешена запись только в `src/`.</text>
+  <text x="44" y="428" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">   Правка assert = нарушение роли. Вернуть запись на plan / HIL может человек.</text>
 </svg>
