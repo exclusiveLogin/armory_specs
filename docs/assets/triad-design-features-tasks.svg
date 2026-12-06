@@ -1,68 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" width="1040" height="520">
   <defs>
     <linearGradient id="triBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#07090e"/>
       <stop offset="100%" stop-color="#0c1018"/>
     </linearGradient>
-    <pattern id="triGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
-    </pattern>
-    <marker id="triArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="triArrV" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#7a5cff"/>
+    </marker>
+    <marker id="triArrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="triArrO" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
     </marker>
   </defs>
 
-  <rect width="1040" height="460" rx="14" fill="url(#triBg)" stroke="#1e2a3b" stroke-width="1.5"/>
-  <rect width="1040" height="460" rx="14" fill="url(#triGrid)"/>
+  <rect width="1040" height="520" rx="14" fill="url(#triBg)" stroke="#1e2a3b" stroke-width="1.5"/>
 
   <circle cx="28" cy="28" r="5" fill="#7a5cff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    ТРИАДА · МЕНТАЛЬНАЯ КАРТА
+    ТРИАДА · ТРИ ТИПА ОПИСАНИЯ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    C4 только внутри дизайна
+    C4 · граф · дерево
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
-  <!-- Design = head, with C4 nested -->
-  <rect x="28" y="68" width="340" height="250" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1.8"/>
-  <text x="48" y="96" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">01 · ДИЗАЙН · ГОЛОВА ТРИАДЫ</text>
-  <text x="48" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Структура системы</text>
-  <text x="48" y="146" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Первая часть триады. Не отдельная</text>
-  <text x="48" y="166" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">ветка рядом — это «голова» карты.</text>
+  <!-- DESIGN -->
+  <rect x="24" y="64" width="320" height="320" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7" stroke-width="1.8"/>
+  <text x="44" y="92" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">01 · ДИЗАЙН · ГОЛОВА</text>
+  <text x="44" y="116" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Описание: C4</text>
+  <text x="44" y="140" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Архитектура: компоненты,</text>
+  <text x="44" y="158" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">модули, границы системы.</text>
 
-  <rect x="48" y="188" width="300" height="110" rx="8" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.45"/>
-  <text x="68" y="214" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">C4 · внутри дизайна</text>
-  <text x="68" y="238" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">архитектура: система → контейнеры</text>
-  <text x="68" y="258" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">→ модули / компоненты → код</text>
-  <text x="68" y="282" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">не рядом с триадой · не 4-я ветка</text>
+  <rect x="44" y="178" width="280" height="180" rx="8" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.4"/>
+  <text x="184" y="202" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">C4 · слои</text>
+  <rect x="64" y="216" width="240" height="28" rx="5" fill="#062028" stroke="#00f0ff" stroke-opacity="0.45"/>
+  <text x="184" y="234" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11">система</text>
+  <line x1="184" y1="244" x2="184" y2="258" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#triArrV)"/>
+  <rect x="64" y="258" width="240" height="28" rx="5" fill="#062028" stroke="#00f0ff" stroke-opacity="0.45"/>
+  <text x="184" y="276" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11">контейнеры / сервисы</text>
+  <line x1="184" y1="286" x2="184" y2="300" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#triArrV)"/>
+  <rect x="64" y="300" width="110" height="40" rx="5" fill="#062028" stroke="#00f0ff" stroke-opacity="0.35"/>
+  <text x="119" y="324" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10">модули</text>
+  <rect x="194" y="300" width="110" height="40" rx="5" fill="#062028" stroke="#00f0ff" stroke-opacity="0.35"/>
+  <text x="249" y="324" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10">компоненты</text>
 
-  <!-- Features -->
-  <rect x="400" y="68" width="300" height="250" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.65" stroke-width="1.5"/>
-  <text x="420" y="96" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">02 · ФИЧИ</text>
-  <text x="420" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Сценарии продукта</text>
-  <text x="420" y="156" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Что умеет система: поведение,</text>
-  <text x="420" y="176" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">критерии готовности.</text>
-  <text x="420" y="206" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Фича может ссылаться на таску</text>
-  <text x="420" y="226" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">и на узлы дизайна (C4).</text>
-  <text x="420" y="270" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11">фича → таска / DoD</text>
+  <!-- FEATURES = GRAPH -->
+  <rect x="360" y="64" width="320" height="320" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="380" y="92" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">02 · ФИЧИ</text>
+  <text x="380" y="116" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Описание: ГРАФ</text>
+  <text x="380" y="140" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не дерево. Связи между фичами:</text>
+  <text x="380" y="158" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">одна может быть частью графа другой.</text>
 
-  <!-- Tasks -->
-  <rect x="732" y="68" width="280" height="250" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65" stroke-width="1.5"/>
-  <text x="752" y="96" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">03 · ТАСКИ</text>
-  <text x="752" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Единицы работы</text>
-  <text x="752" y="156" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Двигают код, фичи и дизайн.</text>
-  <text x="752" y="176" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не обязаны быть 1:1.</text>
-  <text x="752" y="206" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Ссылаются на фичу и/или</text>
-  <text x="752" y="226" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">на C4-узел внутри дизайна.</text>
-  <text x="752" y="270" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11">таска → фича / дизайн</text>
+  <rect x="380" y="178" width="280" height="180" rx="8" fill="#071a12" stroke="#3ddc84" stroke-opacity="0.4"/>
+  <circle cx="460" cy="230" r="22" fill="#0b2218" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="460" y="234" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F1</text>
+  <circle cx="580" cy="230" r="22" fill="#0b2218" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="580" y="234" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F2</text>
+  <circle cx="520" cy="310" r="22" fill="#0b2218" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="520" y="314" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F3</text>
+  <line x1="480" y1="238" x2="558" y2="238" stroke="#3ddc84" stroke-width="1.5" stroke-opacity="0.8"/>
+  <line x1="470" y1="250" x2="508" y2="292" stroke="#3ddc84" stroke-width="1.5" stroke-opacity="0.8" marker-end="url(#triArrG)"/>
+  <line x1="570" y1="250" x2="532" y2="292" stroke="#3ddc84" stroke-width="1.5" stroke-opacity="0.8" marker-end="url(#triArrG)"/>
+  <path d="M 450 248 C 430 280, 430 300, 500 318" fill="none" stroke="#3ddc84" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+  <text x="520" y="350" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">граф со связями · overlap OK</text>
 
-  <path d="M 368 180 C 384 180, 384 180, 400 180" fill="none" stroke="#7a5cff" stroke-width="1.6" marker-end="url(#triArrow)"/>
-  <path d="M 700 180 C 716 180, 716 180, 732 180" fill="none" stroke="#7a5cff" stroke-width="1.6" marker-end="url(#triArrow)"/>
+  <!-- TASKS = TREE -->
+  <rect x="696" y="64" width="320" height="320" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65" stroke-width="1.5"/>
+  <text x="716" y="92" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">03 · ТАСКИ</text>
+  <text x="716" y="116" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Описание: ДЕРЕВО</text>
+  <text x="716" y="140" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Иерархия, как в Jira: таска</text>
+  <text x="716" y="158" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">ссылается на другую. Не граф.</text>
 
-  <!-- Link map -->
-  <rect x="28" y="340" width="984" height="96" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="48" y="368" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">КАРТА СВЯЗЕЙ · ID-DoD</text>
-  <text x="48" y="392" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Три части одной карты: дизайн (голова, внутри — C4) · фичи · таски. C4 не ветка и не сосед триады.</text>
-  <text x="48" y="416" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">По общим ID-DoD виден импакт до правок кода. Частичный coverage — норма.</text>
+  <rect x="716" y="178" width="280" height="180" rx="8" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.4"/>
+  <rect x="786" y="198" width="140" height="28" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.55"/>
+  <text x="856" y="216" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-parent</text>
+  <line x1="826" y1="226" x2="786" y2="250" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#triArrO)"/>
+  <line x1="886" y1="226" x2="926" y2="250" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#triArrO)"/>
+  <rect x="726" y="250" width="120" height="28" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="786" y="268" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-child</text>
+  <rect x="866" y="250" width="120" height="28" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="926" y="268" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-child</text>
+  <line x1="786" y1="278" x2="756" y2="302" stroke="#ff8a00" stroke-width="1.2" marker-end="url(#triArrO)"/>
+  <line x1="786" y1="278" x2="816" y2="302" stroke="#ff8a00" stroke-width="1.2" marker-end="url(#triArrO)"/>
+  <rect x="726" y="302" width="60" height="24" rx="4" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.35"/>
+  <text x="756" y="318" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10">sub</text>
+  <rect x="796" y="302" width="60" height="24" rx="4" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.35"/>
+  <text x="826" y="318" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10">sub</text>
+  <text x="856" y="350" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">иерархия · parent → child</text>
+
+  <!-- Footer -->
+  <rect x="24" y="404" width="992" height="92" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="44" y="432" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ТРИ ГОЛОВЫ · ТРИ МОДЕЛИ</text>
+  <text x="44" y="456" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн = C4 (архитектура) · Фичи = граф (пересечения и частичные вхождения) · Таски = дерево (как Jira)</text>
+  <text x="44" y="480" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Между головами — связи по ID-DoD. C4 не ветка триады: живёт только внутри дизайна.</text>
 </svg>
