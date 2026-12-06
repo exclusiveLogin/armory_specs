@@ -50,7 +50,7 @@ Armory не ломает раскладку проекта и не трогае�
 ├── graph/                     # Майндкарта-триада: дизайн, фичи, таски + ID-DoD
 │   ├── layers.json            # Узлы карты: факт as-is, дрейф (drift), планы; orphans = без DoD/проб
 │   └── coverage-map.json      # Мостики: ID-DoD ↔ проба ↔ якорь design / фича / таска
-├── rci/                       # RCI (Reusable Context Instructions): тулинг под задачу в memory (шарится через Git)
+├── rsi/                       # RSI: переиспользуемый тулинг и инструкции под задачу в memory (шарится через Git)
 ├── prompts/                   # Пользовательские промпты и переопределения (docs/PROMPTS.md)
 ├── contracts/
 │   ├── baseline/              # Опоры продукта: DoD/пробы (растёт при accept)

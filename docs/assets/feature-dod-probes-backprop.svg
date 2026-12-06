@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" width="1120" height="470">
+  <defs>
+    <linearGradient id="bpBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <linearGradient id="fwdLine" gradientUnits="userSpaceOnUse" x1="660" y1="79" x2="1072" y2="79">
+      <stop offset="0%" stop-color="#7a5cff"/>
+      <stop offset="50%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#3ddc84"/>
+    </linearGradient>
+    <linearGradient id="bwdLine" gradientUnits="userSpaceOnUse" x1="1025" y1="362" x2="141" y2="362">
+      <stop offset="0%" stop-color="#ff2d7a"/>
+      <stop offset="55%" stop-color="#ff8a00"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <marker id="arrFwd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#67e8f9"/>
+    </marker>
+    <marker id="arrFwdBig" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="arrBwd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="arrUp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="arrUpViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c4b5fd"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="470" rx="16" fill="url(#bpBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="30" r="5.5" fill="#00f0ff"/>
+  <text x="48" y="35" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">
+    ЦЕПОЧКА КОНКРЕТИЗАЦИИ И BACKPROP СИГНАЛА
+  </text>
+  <text x="1090" y="35" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    Feature → DoD → Probes → Tests
+  </text>
+  <line x1="24" y1="52" x2="1096" y2="52" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Forward direction banner -->
+  <rect x="24" y="64" width="1072" height="30" rx="8" fill="#0d1522" stroke="#00f0ff" stroke-opacity="0.35"/>
+  <text x="42" y="84" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    ПРЯМОЙ ХОД · КОНКРЕТИЗАЦИЯ
+  </text>
+  <text x="275" y="84" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    от смысла и принципа — к конкретной машинной проверке
+  </text>
+  <line x1="660" y1="79" x2="1072" y2="79" stroke="url(#fwdLine)" stroke-width="2.5" marker-end="url(#arrFwdBig)"/>
+
+  <!-- ==================== 4 CARDS ==================== -->
+
+  <!-- Card 1: FEATURE -->
+  <rect x="24" y="110" width="234" height="202" rx="12" fill="#141026" stroke="#7a5cff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <text x="42" y="136" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1 · FEATURE</text>
+  <text x="42" y="160" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Атомарная фича</text>
+  <text x="42" y="182" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Оценённая функциональность</text>
+  <text x="42" y="198" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">или качество системы.</text>
+  <rect x="40" y="212" width="202" height="64" rx="8" fill="#0d0b1a" stroke="#7a5cff" stroke-opacity="0.35"/>
+  <text x="52" y="232" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ПРИМЕРЫ</text>
+  <text x="52" y="250" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">«акционный баннер»</text>
+  <text x="52" y="266" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">«соглашение схемы API»</text>
+  <text x="42" y="298" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Слой: ЧТО даёт система</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="258" y1="211" x2="294" y2="211" stroke="#67e8f9" stroke-width="2.2" marker-end="url(#arrFwd)"/>
+
+  <!-- Card 2: DoD -->
+  <rect x="298" y="110" width="234" height="202" rx="12" fill="#0b1a14" stroke="#3ddc84" stroke-opacity="0.75" stroke-width="1.5"/>
+  <text x="316" y="136" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2 · DoD</text>
+  <text x="316" y="160" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Критерий готовности</text>
+  <text x="316" y="182" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Семантика, принцип или</text>
+  <text x="316" y="198" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">текст — без привязки к раннеру.</text>
+  <rect x="314" y="212" width="202" height="64" rx="8" fill="#07120e" stroke="#3ddc84" stroke-opacity="0.35"/>
+  <text x="326" y="232" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ФОРМА</text>
+  <text x="326" y="250" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">«в схеме обязателен field X»</text>
+  <text x="326" y="266" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">«клик ведёт в каталог акций»</text>
+  <text x="316" y="298" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Слой: КАК понять «готово»</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="532" y1="211" x2="568" y2="211" stroke="#67e8f9" stroke-width="2.2" marker-end="url(#arrFwd)"/>
+
+  <!-- Card 3: PROBES -->
+  <rect x="572" y="110" width="234" height="202" rx="12" fill="#0b1724" stroke="#00f0ff" stroke-opacity="0.75" stroke-width="1.5"/>
+  <text x="590" y="136" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">3 · PROBES (ПРОБЫ)</text>
+  <text x="590" y="160" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Способ проверки</text>
+  <text x="590" y="182" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Решает, как именно проверить</text>
+  <text x="590" y="198" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">DoD машинно и чем мерить.</text>
+  <rect x="588" y="212" width="202" height="64" rx="8" fill="#08111c" stroke="#00f0ff" stroke-opacity="0.35"/>
+  <text x="600" y="232" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ВЫБОР МЕХАНИЗМА</text>
+  <text x="600" y="250" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">grep документа / проверка поля</text>
+  <text x="600" y="266" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">unit-тест · API-чек · e2e</text>
+  <text x="590" y="298" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Слой: ЧЕМ мерить машинно</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="806" y1="211" x2="842" y2="211" stroke="#67e8f9" stroke-width="2.2" marker-end="url(#arrFwd)"/>
+
+  <!-- Card 4: TESTS / CHECKS -->
+  <rect x="846" y="110" width="250" height="202" rx="12" fill="#1a1118" stroke="#ff8a00" stroke-opacity="0.8" stroke-width="1.5"/>
+  <text x="864" y="136" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">4 · TESTS / CHECKS</text>
+  <text x="864" y="160" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Запускаемый слой</text>
+  <text x="864" y="182" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Конкретные скрипты и тесты,</text>
+  <text x="864" y="198" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">дающие факт на текущем коде.</text>
+
+  <!-- PASS / FAIL badges -->
+  <rect x="862" y="214" width="98" height="40" rx="8" fill="#0d1e15" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <text x="911" y="239" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PASS ✓</text>
+
+  <rect x="970" y="214" width="110" height="40" rx="8" fill="#2b0f1b" stroke="#ff2d7a" stroke-width="1.6"/>
+  <text x="1025" y="239" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FAIL ✕</text>
+
+  <text x="864" y="274" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">rg · vitest · playwright · curl</text>
+  <text x="864" y="296" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Слой: ФАКТ (источник сигнала)</text>
+
+  <!-- ==================== BACKPROP RETURN PATH ==================== -->
+  <!-- Bus path from FAIL (1025, 254 -> down to 356 -> left to 141 -> up to Card 1) -->
+  <path d="M 1025 312 L 1025 362 L 141 362 L 141 317" fill="none" stroke="url(#bwdLine)" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrUpViolet)"/>
+
+  <!-- Upward taps to Probes and DoD -->
+  <line x1="689" y1="362" x2="689" y2="318" stroke="#ff8a00" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrUp)"/>
+  <line x1="415" y1="362" x2="415" y2="318" stroke="#ff8a00" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrUp)"/>
+
+  <!-- Nodes on the backprop bus -->
+  <circle cx="1025" cy="362" r="5" fill="#ff2d7a"/>
+  <circle cx="689" cy="362" r="4.5" fill="#ff8a00"/>
+  <circle cx="415" cy="362" r="4.5" fill="#ff8a00"/>
+  <circle cx="141" cy="362" r="5" fill="#c4b5fd"/>
+
+  <!-- Small pills along backprop taps -->
+  <rect x="752" y="330" width="222" height="22" rx="6" fill="#220f19" stroke="#ff2d7a" stroke-opacity="0.55"/>
+  <text x="863" y="345" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">1. упал тест (FAIL)</text>
+
+  <rect x="478" y="330" width="194" height="22" rx="6" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.55"/>
+  <text x="575" y="345" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">2. проба локализует узел</text>
+
+  <rect x="174" y="330" width="224" height="22" rx="6" fill="#17122b" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="286" y="345" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">3. DoD → Feature: куда править</text>
+
+  <!-- Bottom summary box -->
+  <rect x="24" y="384" width="1072" height="66" rx="10" fill="#171018" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="44" y="408" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+    ← ОБРАТНЫЙ ХОД (ПРИНЦИП BACKPROP) · СИГНАЛ ВНИМАНИЯ И КОРРЕКЦИИ
+  </text>
+  <text x="44" y="432" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    Падение на нижнем слое (FAIL) поднимается обратно по цепочке (Tests → Probe → DoD → Feature) и направляет фокус прямо в точку правки — без перечитывания всего проекта.
+  </text>
+</svg>

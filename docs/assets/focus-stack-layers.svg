@@ -1,67 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="1040" height="480">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540">
   <defs>
     <linearGradient id="focBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#07090e"/>
       <stop offset="100%" stop-color="#0c1018"/>
     </linearGradient>
+    <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#00f0ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3ddc84" stop-opacity="0.22"/>
+    </linearGradient>
     <pattern id="focGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
+    <marker id="axArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="hopCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#67e8f9"/>
+    </marker>
+    <marker id="hopAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fdba74"/>
+    </marker>
   </defs>
 
-  <rect width="1040" height="480" rx="14" fill="url(#focBg)" stroke="#1e2a3b" stroke-width="1.5"/>
-  <rect width="1040" height="480" rx="14" fill="url(#focGrid)"/>
+  <rect width="1100" height="540" rx="16" fill="url(#focBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1100" height="540" rx="16" fill="url(#focGrid)"/>
 
-  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
-  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    КАК ARMORY МЫСЛИТ СЛОЯМИ • СДВИЖНОЙ ФОКУС
+  <!-- Header -->
+  <circle cx="32" cy="30" r="5" fill="#00f0ff"/>
+  <text x="48" y="35" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5">
+    СДВИЖНОЙ ФОКУС ПО ОСИ ПРОЕКТА · ГЛАЗ СВЕРХУ СКВОЗЬ СЛОИ
   </text>
-  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    один код · без git-веток под гипотезу
+  <text x="1068" y="35" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    один код (без git-веток) · ретро ↔ сейчас ↔ вперёд
   </text>
-  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+  <line x1="24" y1="52" x2="1076" y2="52" stroke="#1e2a3b" stroke-width="1"/>
 
-  <!-- Stack column -->
-  <text x="56" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СТЕК (снизу вверх)</text>
+  <!-- Axis of project evolution -->
+  <text x="40" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ОСЬ РАЗВИТИЯ ПРОЕКТА</text>
+  <line x1="60" y1="142" x2="1038" y2="142" stroke="#475569" stroke-width="2" marker-end="url(#axArr)"/>
 
-  <!-- baseline -->
-  <rect x="56" y="360" width="420" height="64" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
-  <text x="76" y="386" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">01 · BASELINE</text>
-  <text x="76" y="406" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">измеримый продукт: фича → DoD → проба</text>
+  <!-- Axis nodes -->
+  <circle cx="150" cy="142" r="6" fill="#64748b"/>
+  <text x="150" y="164" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">РЕТРО (history/)</text>
 
-  <!-- canon -->
-  <rect x="56" y="288" width="420" height="56" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.6"/>
-  <text x="76" y="314" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">02 · CANON</text>
-  <text x="76" y="334" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">скелет: несущие правила CANON-*</text>
+  <circle cx="405" cy="142" r="7" fill="#3ddc84"/>
+  <text x="405" y="164" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЕЙЧАС (baseline + canon)</text>
 
-  <!-- task - FOCUS -->
-  <rect x="48" y="200" width="436" height="72" rx="10" fill="#1a140e" stroke="#ff8a00" stroke-width="2" stroke-opacity="0.9"/>
-  <rect x="64" y="210" width="70" height="20" rx="4" fill="#2a1a0c" stroke="#ff8a00" stroke-opacity="0.7"/>
-  <text x="99" y="224" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">FOCUS</text>
-  <text x="76" y="248" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">03 · TASK (plan)</text>
-  <text x="76" y="268" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">красная работа + blast radius · потом → baseline</text>
+  <circle cx="675" cy="142" r="8" fill="#00f0ff"/>
+  <text x="675" y="164" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ФОКУС: TASK (plan)</text>
 
-  <!-- hypothesis -->
-  <rect x="56" y="124" width="420" height="56" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.55"/>
-  <text x="76" y="148" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">04 · HYPOTHESIS / MIGRATION</text>
-  <text x="76" y="168" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">примерка будущей фичи без порчи src/</text>
+  <circle cx="945" cy="142" r="7" fill="#ff6ca2"/>
+  <text x="945" y="164" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ВПЕРЁД (hypothesis)</text>
 
-  <!-- Right explanation panel -->
-  <rect x="520" y="72" width="480" height="372" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="544" y="104" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Фокус = курсор взгляда</text>
-  <text x="544" y="132" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Код не ветвится. Меняется только то,</text>
-  <text x="544" y="152" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">какой набор DoD/проб сейчас в прогоне</text>
-  <text x="544" y="172" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">на одном и том же codebase.</text>
+  <!-- Eye icon above active focus (x=675, y=94) -->
+  <path d="M 642 94 Q 675 68 708 94 Q 675 120 642 94 Z" fill="#08202c" stroke="#00f0ff" stroke-width="2.2"/>
+  <circle cx="675" cy="94" r="10" fill="#00f0ff" fill-opacity="0.28" stroke="#67e8f9" stroke-width="1.8"/>
+  <circle cx="675" cy="94" r="4.5" fill="#67e8f9"/>
+  <text x="675" y="68" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ГЛАЗ (точка обзора)</text>
 
-  <text x="544" y="210" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">НА РИСУНКЕ ФОКУС НА TASK</text>
-  <text x="544" y="236" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Видно объём работы (красные пробы)</text>
-  <text x="544" y="256" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">и какие части baseline задеты.</text>
+  <!-- Hop arcs left (retro) and right (introspective forward) -->
+  <path d="M 636 94 Q 400 58 156 130" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#hopCyan)"/>
+  <text x="390" y="76" text-anchor="middle" fill="#67e8f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">← шаг назад (ретро)</text>
 
-  <text x="544" y="294" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СДВИНУЛИ НА BASELINE</text>
-  <text x="544" y="320" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Чистая проверка: принятый продукт</text>
-  <text x="544" y="340" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">зелёный сейчас, без шума гипотезы.</text>
+  <path d="M 714 94 Q 840 64 938 130" fill="none" stroke="#fdba74" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#hopAmber)"/>
+  <text x="845" y="76" text-anchor="middle" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">шаг вперёд (гипотеза) →</text>
 
-  <text x="544" y="378" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СДВИНУЛИ НА HYPOTHESIS</text>
-  <text x="544" y="404" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Цена идеи до кода: бьёт ли по канону</text>
-  <text x="544" y="424" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">и соседним задачам.</text>
+  <!-- Sight cone looking straight down THROUGH Task into Canon + Baseline -->
+  <polygon points="656,116 694,116 792,350 558,350" fill="url(#beamGrad)"/>
+
+  <!-- Layer: history (left) -->
+  <rect x="36" y="210" width="228" height="62" rx="10" fill="#0f172a" stroke="#64748b" stroke-opacity="0.7"/>
+  <text x="52" y="234" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">HISTORY (прошлые срезы)</text>
+  <text x="52" y="254" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Вытесненные пробы для отката</text>
+
+  <!-- Layer: task (center-right, under eye) -->
+  <rect x="548" y="196" width="254" height="66" rx="10" fill="#121c2c" stroke="#00f0ff" stroke-width="2"/>
+  <text x="566" y="220" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">СЛОЙ TASK (план)</text>
+  <text x="566" y="241" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Глаз смотрит сквозь него вниз</text>
+
+  <!-- Layer: hypothesis / migration (far right) -->
+  <rect x="830" y="182" width="234" height="66" rx="10" fill="#1b1019" stroke="#ff6ca2" stroke-opacity="0.75"/>
+  <text x="848" y="206" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">HYPOTHESIS / MIGRATION</text>
+  <text x="848" y="227" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Примерка цены идеи до кода</text>
+
+  <!-- What the eye sees through the layer onto current baseline (left of beam) -->
+  <rect x="288" y="196" width="236" height="122" rx="10" fill="#0b131e" stroke="#38bdf8" stroke-opacity="0.55"/>
+  <text x="304" y="219" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ВИДНО СКВОЗЬ СЛОЙ:</text>
+  <text x="304" y="242" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">1. Готовность таски (красное/зел.)</text>
+  <text x="304" y="264" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">2. Цена внедрения по baseline</text>
+  <text x="304" y="286" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">3. Есть ли удар по канону</text>
+  <text x="304" y="306" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">до первой строки в src/</text>
+
+  <!-- Base layer: Canon + Baseline across the whole bottom -->
+  <rect x="36" y="330" width="1028" height="36" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.65"/>
+  <text x="54" y="353" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">КАНОН (CANON-*)</text>
+  <text x="230" y="353" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">несущие правила сверху вниз · луч сразу видит, задета ли опора</text>
+
+  <rect x="36" y="372" width="1028" height="54" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
+  <text x="54" y="395" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ТЕКУЩИЙ BASELINE (живой продукт: Feature → DoD → Probes → Tests)</text>
+  <text x="54" y="414" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Одна кодовая база без git-веток; подсвечивается задетая зона →</text>
+
+  <!-- Highlighted intersection zone inside baseline -->
+  <rect x="558" y="372" width="234" height="54" rx="8" fill="#00f0ff" fill-opacity="0.14" stroke="#00f0ff" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="675" y="403" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">BLAST RADIUS НА BASELINE</text>
+
+  <!-- Footer: 3 modes of jumping -->
+  <rect x="36" y="444" width="328" height="72" rx="10" fill="#0b111b" stroke="#334155"/>
+  <text x="52" y="468" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">← ШАГ НАЗАД (РЕТРО)</text>
+  <text x="52" y="490" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Сравнить с прошлым срезом (history/),</text>
+  <text x="52" y="506" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">увидеть замену или быстро откатиться.</text>
+
+  <rect x="386" y="444" width="328" height="72" rx="10" fill="#0b111b" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="402" y="468" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">● ТЕКУЩИЙ BASELINE + CANON</text>
+  <text x="402" y="490" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Оценка состояния продукта сейчас,</text>
+  <text x="402" y="506" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">без шума незавершённых задач и идей.</text>
+
+  <rect x="736" y="444" width="328" height="72" rx="10" fill="#0b111b" stroke="#ff6ca2" stroke-opacity="0.55"/>
+  <text x="752" y="468" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">→ ВПЕРЁД (TASK / HYPOTHESIS)</text>
+  <text x="752" y="490" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Взгляд сквозь задачу или гипотезу</text>
+  <text x="752" y="506" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">даёт её стоимость и готовность до кода.</text>
 </svg>
