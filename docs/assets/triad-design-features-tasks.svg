@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420">
+  <defs>
+    <linearGradient id="triBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="triGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="triArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7a5cff"/>
+    </marker>
+  </defs>
+
+  <rect width="1040" height="420" rx="14" fill="url(#triBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="420" rx="14" fill="url(#triGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#7a5cff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    ТРИАДА ARMORY • DESIGN · FEATURES · TASKS
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    связи по ID-DoD · карта импакта
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Design -->
+  <rect x="40" y="72" width="280" height="168" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="56" y="80" width="48" height="3" rx="1.5" fill="#00f0ff"/>
+  <text x="56" y="104" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">01 · DESIGN (C4)</text>
+  <text x="56" y="126" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Дизайн слоями</text>
+  <text x="56" y="150" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Система → сервисы →</text>
+  <text x="56" y="168" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">модули → код. Узлы карты</text>
+  <text x="56" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">держат as-is и границы.</text>
+  <text x="56" y="216" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ссылки: C4-блок ↔ DoD</text>
+
+  <!-- Features -->
+  <rect x="380" y="72" width="280" height="168" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="396" y="80" width="48" height="3" rx="1.5" fill="#3ddc84"/>
+  <text x="396" y="104" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">02 · FEATURES</text>
+  <text x="396" y="126" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Фичи продукта</text>
+  <text x="396" y="150" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Что умеет система:</text>
+  <text x="396" y="168" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">сценарии, поведение,</text>
+  <text x="396" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">критерии готовности.</text>
+  <text x="396" y="216" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ссылки: фича → таска / DoD</text>
+
+  <!-- Tasks -->
+  <rect x="720" y="72" width="280" height="168" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="736" y="80" width="48" height="3" rx="1.5" fill="#ff8a00"/>
+  <text x="736" y="104" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">03 · TASKS</text>
+  <text x="736" y="126" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Таски</text>
+  <text x="736" y="150" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Единицы работы: двигают</text>
+  <text x="736" y="168" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">код, фичи и дизайн.</text>
+  <text x="736" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Не обязаны быть 1:1.</text>
+  <text x="736" y="216" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ссылки: таска → фича / C4</text>
+
+  <!-- Cross-link arcs between cards -->
+  <path d="M 320 140 C 350 140, 350 140, 380 140" fill="none" stroke="#7a5cff" stroke-width="1.6" stroke-opacity="0.85" marker-end="url(#triArrow)"/>
+  <path d="M 660 140 C 690 140, 690 140, 720 140" fill="none" stroke="#7a5cff" stroke-width="1.6" stroke-opacity="0.85" marker-end="url(#triArrow)"/>
+  <path d="M 180 240 C 180 280, 860 280, 860 240" fill="none" stroke="#7a5cff" stroke-width="1.4" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+
+  <!-- Link map panel -->
+  <rect x="40" y="280" width="960" height="116" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="56" y="306" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">КАРТА СВЯЗЕЙ · IMPACT GRAPH</text>
+  <text x="56" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Фича → таска · Таска → фича или C4-блок/модуль · Дизайн держит слои C4</text>
+  <text x="56" y="352" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Все три ветки ссылаются на общие ID-DoD — по ним видно зону влияния до правок кода</text>
+  <text x="56" y="374" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">частичный coverage — норма · видно, какие ID закрыты проверками, а какие ещё нет</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 280" width="1040" height="280">
+  <defs>
+    <linearGradient id="cwhBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="cwhGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="cwhArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1040" height="280" rx="14" fill="url(#cwhBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="280" rx="14" fill="url(#cwhGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    СОСТОЯНИЯ СУЩНОСТИ • COLD → WARM → HOT
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    готовность до кода · proposal
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- COLD -->
+  <rect x="28" y="72" width="280" height="160" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="48" y="100" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">COLD</text>
+  <text x="48" y="128" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Холодно</text>
+  <text x="48" y="156" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Идея есть, критерии размыты.</text>
+  <text x="48" y="176" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Много вопросов, код и тесты</text>
+  <text x="48" y="196" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">ещё не пишутся.</text>
+  <text x="48" y="220" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">неясность · нельзя кодить</text>
+
+  <line x1="308" y1="152" x2="348" y2="152" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#cwhArrow)"/>
+
+  <!-- WARM -->
+  <rect x="352" y="72" width="300" height="160" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.6"/>
+  <text x="372" y="100" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">WARM</text>
+  <text x="372" y="128" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Теплеет</text>
+  <text x="372" y="156" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Сверка с триадой и картой.</text>
+  <text x="372" y="176" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Вопросы человеку закрывают</text>
+  <text x="372" y="196" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">дыры в DoD и связях.</text>
+  <text x="372" y="220" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">сборка картины · диалог</text>
+
+  <line x1="652" y1="152" x2="692" y2="152" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#cwhArrow)"/>
+
+  <!-- HOT -->
+  <rect x="696" y="72" width="316" height="160" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="716" y="100" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">HOT</text>
+  <text x="716" y="128" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Горячо</text>
+  <text x="716" y="156" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">DoD однозначны, связей хватает.</text>
+  <text x="716" y="176" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Можно резать красные тесты</text>
+  <text x="716" y="196" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">и переходить к discovery / plan.</text>
+  <text x="716" y="220" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">готово к нарезке тестов</text>
+
+  <rect x="28" y="248" width="984" height="18" rx="3" fill="#0b111b"/>
+  <text x="520" y="261" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">
+    состояния сущности (таска / канон / …), не жизненный цикл скилла init→config→arm
+  </text>
+</svg>
