@@ -16,7 +16,7 @@
     ТРИАДА · ОДИН ГРАФ · ТРИ ПЛОСКОСТИ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    не три сущности · один срез×3
+    один граф · три плоскости
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
@@ -87,6 +87,6 @@
   <!-- Footer -->
   <rect x="24" y="444" width="992" height="92" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="44" y="472" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОДИН ГРАФ · ТРИ СРЕЗА</text>
-  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Таску привязываешь к фиче, фичу к таске — это рёбра одного графа. Плоскости — разные взгляды на него.</text>
-  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн внутри графа делится на 4 слоя C4. Связи между плоскостями — по ID-DoD.</text>
+  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мостики: таска → DoD → проба; DoD висит на design-якоре. Плоскости — разные взгляды на один граф.</text>
+  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Не плодим рёбра таска→каждый уровень page/module/field.</text>
 </svg>

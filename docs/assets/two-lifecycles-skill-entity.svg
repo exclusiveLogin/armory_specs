@@ -36,7 +36,7 @@
   <rect x="308" y="190" width="100" height="36" rx="6" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.5"/>
   <text x="358" y="212" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">arm</text>
   <text x="44" y="252" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">прогрев → настройка → боевой режим скилла</text>
-  <text x="44" y="278" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">НЕ цикл сущности и НЕ цикл пакета</text>
+  <text x="44" y="278" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">жизненный цикл скилла над сущностью</text>
 
   <!-- Entity cycle -->
   <rect x="536" y="68" width="480" height="240" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.6"/>
@@ -53,5 +53,5 @@
   <rect x="820" y="190" width="100" height="36" rx="6" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="870" y="212" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">hot</text>
   <text x="556" y="252" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">размыто → уточняется → DoD однозначны</text>
-  <text x="556" y="278" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">НЕ цикл скилла init/config/arm</text>
+  <text x="556" y="278" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">готовность таски / канона до кода</text>
 </svg>

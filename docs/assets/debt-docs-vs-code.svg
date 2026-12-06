@@ -17,7 +17,7 @@
     DEBT • ДВА СЛУЧАЯ ИНИЦИАЛИЗАЦИИ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    depth ≠ глубина · depth = debt (долг)
+    debt · docs ≷ code
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
