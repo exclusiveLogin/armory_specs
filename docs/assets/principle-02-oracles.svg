@@ -17,8 +17,8 @@
   <polygon points="344,63 354,68 344,73" fill="#f59e0b"/>
 
   <rect x="358" y="18" width="336" height="100" rx="9" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.65"/>
-  <text x="374" y="42" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ПРИНЦИП: HITL И READ-ONLY ТЕСТЫ</text>
-  <text x="374" y="65" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Человек задаёт критерии (Human-in-the-loop)</text>
+  <text x="374" y="42" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ПРИНЦИП: HIL И ASSERT НА КОДИНГЕ</text>
+  <text x="374" y="65" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Человек задаёт критерии (Human-in-the-loop / HIL)</text>
   <text x="374" y="84" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">При кодинге тесты закрыты на запись</text>
   <text x="374" y="102" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Агент меняет только код (src/)</text>
 
