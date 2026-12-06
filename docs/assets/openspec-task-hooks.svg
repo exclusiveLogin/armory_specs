@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" width="1040" height="360">
+  <defs>
+    <linearGradient id="osBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="osGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7a5cff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="osArrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="osArrViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b794ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1040" height="360" rx="14" fill="url(#osBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="360" rx="14" fill="url(#osGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#b794ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    OPENSPEC · ХУКИ НА ГРАНИЦАХ ТАСКИ
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    не цикл · не конфликт · не сигнал
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- OpenSpec left rail -->
+  <rect x="28" y="72" width="200" height="248" rx="12" fill="#12101c" stroke="#7a5cff" stroke-opacity="0.55"/>
+  <text x="128" y="108" text-anchor="middle" fill="#b794ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">OpenSpec</text>
+  <text x="128" y="132" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Markdown-спеки</text>
+  <text x="128" y="152" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">propose / apply / archive</text>
+  <rect x="48" y="178" width="160" height="48" rx="8" fill="#1a1430" stroke="#7a5cff" stroke-opacity="0.45"/>
+  <text x="128" y="200" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, Consolas, monospace" font-size="11">openspec/specs/</text>
+  <text x="128" y="218" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">внешний слой</text>
+  <text x="128" y="270" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">параллельно с Armory,</text>
+  <text x="128" y="288" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">не вместо него</text>
+
+  <!-- Task body -->
+  <rect x="320" y="72" width="400" height="248" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="520" y="104" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ТАСКА · СУЩНОСТЬ</text>
+  <text x="520" y="128" text-anchor="middle" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">cold → warm → hot → accept</text>
+
+  <!-- Start hook -->
+  <rect x="348" y="152" width="344" height="56" rx="8" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.5"/>
+  <text x="368" y="176" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">HOOK · начало таски</text>
+  <text x="368" y="196" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">импорт → cold-таска + 4 связующих</text>
+
+  <!-- Mid -->
+  <text x="520" y="236" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">работа скиллов над сущностью · код в src/</text>
+
+  <!-- End hook -->
+  <rect x="348" y="252" width="344" height="48" rx="8" fill="#12101c" stroke="#7a5cff" stroke-opacity="0.5"/>
+  <text x="368" y="274" fill="#b794ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">HOOK · конец таски</text>
+  <text x="368" y="292" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">экспорт обновлённого состояния</text>
+
+  <!-- OpenSpec right mirror for export clarity -->
+  <rect x="812" y="72" width="200" height="248" rx="12" fill="#12101c" stroke="#7a5cff" stroke-opacity="0.55"/>
+  <text x="912" y="108" text-anchor="middle" fill="#b794ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">OpenSpec</text>
+  <text x="912" y="132" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">приём экспорта</text>
+  <rect x="832" y="160" width="160" height="48" rx="8" fill="#1a1430" stroke="#7a5cff" stroke-opacity="0.45"/>
+  <text x="912" y="182" text-anchor="middle" fill="#e9d5ff" font-family="ui-monospace, Consolas, monospace" font-size="11">openspec/specs/</text>
+  <text x="912" y="200" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">обновлённые артефакты</text>
+  <text x="912" y="250" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">код · спека · тесты · доки</text>
+  <text x="912" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">оба формата живут рядом</text>
+
+  <!-- Import arrow: OpenSpec → start hook -->
+  <line x1="228" y1="180" x2="348" y2="180" stroke="#00f0ff" stroke-width="2.2" marker-end="url(#osArrCyan)"/>
+  <text x="288" y="168" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">IMPORT</text>
+
+  <!-- Export arrow: end hook → OpenSpec -->
+  <line x1="692" y1="276" x2="812" y2="184" stroke="#b794ff" stroke-width="2.2" marker-end="url(#osArrViolet)"/>
+  <text x="760" y="218" text-anchor="middle" fill="#b794ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">EXPORT</text>
+</svg>
