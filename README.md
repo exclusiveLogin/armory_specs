@@ -120,7 +120,22 @@ Armory делает наоборот: код остаётся нетронуты
 
 ![Общая схема переходов Armory Specs](docs/assets/workflow-state-flow.svg)
 
+---
+
+## Почему это не ещё один OpenSpec, Spec Kit или BMAD
+
+Популярные SDD-инструменты ([OpenSpec](https://github.com/Fission-AI/openspec), [GitHub Spec Kit](https://speckit.org/), BMAD) закрывают **верхний этаж** — структурирование Markdown-текстов и чек-листов *до* начала кодинга. **Armory Specs** работает этажом ниже — как детерминированная среда верификации (*Verification-Driven Harness*):
+
+- **Исполняемые контракты вместо «текстового телефона»:** критерием приёмки на кодинге служит не проза в Markdown, а запускаемые проверки и `failures.json`.
+- **Защита от *reward hacking* на уровне среды:** в отличие от промпт-надстроек (`openspec-tdd`, `openspec-plus`), тесты при реализации физически закрыты на запись (`read-only`).
+- **Алгоритмический `Blast Radius`:** полурешётка покрытия сама находит пересечения, расщепляет широкие тесты («23 февраля → 8 марта») и защищает Скелет.
+- **Совместимость вместо войны форматов:** Armory может принять `OpenSpec`, `Spec Kit` или `BMAD` как входной слой для `proposal`, а дальше перехватить контроль на этапе верификации.
+
+**Честный компромисс:** для быстрого пет-проекта на два вечера `OpenSpec` проще (три Markdown-файла без характеризации). На живом продакшене Armory окупается за счёт защиты старых сценариев, а порог входа снижается инкрементальным стартом (`init --lite` на один модуль, без разметки всего репозитория сразу).
+
 ![Отличие Armory от текстовых спецификаций](docs/assets/spec-vs-armory.svg)
+
+> Подробная таблица по осям, разбор `OpenSpec`, `Spec Kit`, `BMAD`, `openspec-plus`, `AWS Kiro`, `Tessl`, `heldout-dev-loop` и `Golden Master`: [Полный сравнительный анализ (COMPARISON.md) →](docs/COMPARISON.md)
 
 ---
 
@@ -133,7 +148,7 @@ Armory делает наоборот: код остаётся нетронуты
 **Следующий шаг — собрать эту обкатанную оснастку в единый, самостоятельный и переносимый продукт:**
 1. Зафиксировать JSON-схемы `.armory/` (мета задачи, карта C4, карта покрытия, `failures.json`).
 2. Вынести расчёт слоёв, проверку Скелета и прогон срезов в автономные скрипты `codemode/`.
-3. Выпустить пакет скиллов и команд для Cursor, Claude Code, OpenCode и Hermes поверх существующих пайплайнов.
+3. Выпустить пакет скиллов и команд для Cursor, Claude Code, OpenCode и Hermes поверх существующих пайплайнов (включая режим мягкого старта `init --lite` на один модуль).
 
 ![Дорожная карта Armory Specs](docs/assets/roadmap-evolution.svg)
 
@@ -151,4 +166,4 @@ Armory делает наоборот: код остаётся нетронуты
 | [docs/CANON-AND-MATRIX.md](docs/CANON-AND-MATRIX.md) | Скелет (Канон) и мясо, матрица рисков и прогоны в `local` / `Docker` / `CI` |
 | [docs/LAYERED-DIFFUSION.md](docs/LAYERED-DIFFUSION.md) | Слои тестов, пример с шириной покрытия, `strict` / `relaxed`, 7 правил и математика полурешётки |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Структура папки `.armory/`, `meta.json`, скрипты `codemode/` и архив `history/` |
-| [docs/COMPARISON.md](docs/COMPARISON.md) | Сравнение с OpenSpec, GitHub Spec Kit, `speckit-guard`, AWS Kiro, Tessl и Golden Master |
+| [docs/COMPARISON.md](docs/COMPARISON.md) | Полный разбор конкурентов: OpenSpec, GitHub Spec Kit, BMAD, `openspec-plus`, `speckit-guard`, AWS Kiro, Tessl и Golden Master |

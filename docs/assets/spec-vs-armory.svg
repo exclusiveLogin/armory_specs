@@ -9,7 +9,7 @@
   <rect width="1040" height="460" rx="14" fill="url(#bgSA)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Отличие от текстовых спецификаций (OpenSpec / Spec Kit)
+    Отличие от текстовых спецификаций (OpenSpec / Spec Kit / BMAD)
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
     Перенос опоры с пересказа текстовой прозы на точные запускаемые проверки
@@ -96,6 +96,6 @@
   <text x="924" y="361" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Минимум токенов</text>
 
   <text x="48" y="408" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Преимущество: работает поверх OpenSpec / Spec Kit / CI, переводя знание из текста в запускаемые проверки.
+    Преимущество: работает поверх OpenSpec / Spec Kit / BMAD / CI, переводя знание из текста в запускаемые проверки.
   </text>
 </svg>
