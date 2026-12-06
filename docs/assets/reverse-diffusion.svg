@@ -61,8 +61,8 @@
   <text x="386" y="324" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
     В контекст модели шли только падения.
   </text>
-  <text x="386" y="340" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Условие перехода: весь активный набор зелёный.
+  <text x="386" y="340" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Переход: весь активный набор зелёный.
   </text>
 
   <!-- Arrow 2 -> 3 -->

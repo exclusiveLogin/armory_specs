@@ -110,8 +110,8 @@
   <text x="400" y="393" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
     ГЕЙТ В COMPLETE:
   </text>
-  <text x="400" y="408" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
-    Все тесты задачи и оставшийся stable зелёные
+  <text x="400" y="408" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">
+    Тесты задачи и оставшийся stable зелёные
   </text>
 
   <!-- Arrow 3 -> 4 -->
@@ -145,7 +145,7 @@
   <text x="48" y="477" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">
     Критическое разграничение архива и регрессии:
   </text>
-  <text x="48" y="498" fill="#9ca3af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
-    На этапе ПОДГОТОВКИ падение тестов архива — ожидаемая норма (stable остаётся зелёным). После COMPLETE падение тех же тестов — блокирующая регрессия.
+  <text x="48" y="498" fill="#9ca3af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    На ПОДГОТОВКЕ падение тестов архива — норма (stable зелёный). После COMPLETE их падение — регрессия.
   </text>
 </svg>

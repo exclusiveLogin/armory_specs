@@ -46,7 +46,7 @@
   <text x="572" y="156" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Нисходящий стоп → правится задача или Spec Amendment</text>
 
   <rect x="558" y="172" width="436" height="42" rx="6" fill="#062e24" stroke="#10b981"/>
-  <text x="572" y="190" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Void Zone (конфликт только на «мясе»):</text>
+  <text x="572" y="190" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Void Zone (на адаптивном слое):</text>
   <text x="572" y="206" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Канон не нарушен → перенарезаем гранулы в плане</text>
 
   <!-- Arrow Step 2 -> Step 3 -->

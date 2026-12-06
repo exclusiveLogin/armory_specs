@@ -15,13 +15,13 @@
     Вытесненные старые тесты не удаляются — они уходят в history/, чтобы прошлую версию контракта можно было вернуть за секунду
   </text>
 
-  <!-- R0: baseline -->
+  <!-- baseline -->
   <rect x="24" y="78" width="206" height="148" rx="10" fill="#111827" stroke="#64748b" stroke-width="1.5"/>
-  <text x="40" y="104" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">R0: BASELINE</text>
-  <text x="40" y="124" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Стартовый срез кода</text>
+  <text x="40" y="104" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">BASELINE (опоры)</text>
+  <text x="40" y="124" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Принятый продукт</text>
   <rect x="40" y="140" width="174" height="30" rx="5" fill="#1e293b" stroke="#475569"/>
-  <text x="127" y="159" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Как работало до Armory</text>
-  <text x="40" y="198" fill="#64748b" font-family="ui-monospace, Consolas, monospace" font-size="10">Только чтение (read-only)</text>
+  <text x="127" y="159" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">фича → DoD → проба</text>
+  <text x="40" y="198" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">растёт при accept</text>
 
   <line x1="234" y1="152" x2="262" y2="152" stroke="#64748b" stroke-width="2"/>
   <polygon points="258,147 268,152 258,157" fill="#64748b"/>

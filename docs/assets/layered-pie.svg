@@ -27,7 +27,7 @@
 
   <rect x="254" y="122" width="174" height="40" rx="6" fill="#7f1d1d" stroke="#f87171" stroke-width="1.5"/>
   <text x="341" y="140" text-anchor="middle" fill="#fee2e2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">T2_oauth [RED]</text>
-  <text x="341" y="155" text-anchor="middle" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Новое требование (ещё нет в коде)</text>
+  <text x="341" y="155" text-anchor="middle" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Новое требование (нет в коде)</text>
 
   <rect x="444" y="122" width="180" height="40" rx="6" fill="#1f2937" stroke="#4b5563" stroke-dasharray="4 3"/>
   <text x="534" y="146" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Остальные места не тронуты</text>
@@ -61,10 +61,10 @@
   <!-- Layer R0: Baseline -->
   <rect x="44" y="324" width="600" height="54" rx="10" fill="#111827" stroke="#64748b" stroke-width="1.2"/>
   <text x="64" y="348" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    СЛОЙ R0: BASELINE (as-is до Armory · read-only)
+    КОНТУР BASELINE (принятый продукт · растёт при accept)
   </text>
   <text x="64" y="366" fill="#94a3b8" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="11">
-    Снимок фактического поведения и унаследованных корнер-кейсов на старте проекта
+    Опоры фича → DoD → проба; assert закрыты только для исполнителя во время кодинга
   </text>
 
   <!-- Code base -->

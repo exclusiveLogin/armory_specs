@@ -24,7 +24,7 @@
 
   <circle cx="32" cy="32" r="6" fill="#00f0ff"/>
   <text x="50" y="38" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5">
-    ВЗРАЩИВАНИЕ СКЕЛЕТА · ОТ БЕСФОРМЕННОГО КОДА К BASELINE
+    ОТ «ПЛАСТИЛИНА» К ОПОРАМ И BASELINE
   </text>
   <text x="1068" y="38" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="12">
     оптика Armory
@@ -63,21 +63,21 @@
   <ellipse cx="575" cy="290" rx="110" ry="90" fill="#1a140e" stroke="#3d2a14" stroke-width="1" opacity="0.85"/>
 
   <!-- chain pins -->
-  <rect x="450" y="180" width="250" height="44" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.75"/>
-  <text x="575" y="207" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">ФИЧА</text>
-  <text x="575" y="222" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">сценарий продукта</text>
+  <rect x="450" y="180" width="250" height="48" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.75"/>
+  <text x="575" y="203" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">ФИЧА</text>
+  <text x="575" y="219" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">сценарий продукта</text>
 
-  <line x1="575" y1="224" x2="575" y2="248" stroke="#00f0ff" stroke-width="2" marker-end="url(#sArr)"/>
+  <line x1="575" y1="228" x2="575" y2="248" stroke="#00f0ff" stroke-width="2" marker-end="url(#sArr)"/>
 
-  <rect x="450" y="252" width="250" height="44" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
-  <text x="575" y="279" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">DoD</text>
-  <text x="575" y="294" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">что значит «готово»</text>
+  <rect x="450" y="252" width="250" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
+  <text x="575" y="275" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">DoD</text>
+  <text x="575" y="291" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">что значит «готово»</text>
 
-  <line x1="575" y1="296" x2="575" y2="320" stroke="#00f0ff" stroke-width="2" marker-end="url(#sArr)"/>
+  <line x1="575" y1="300" x2="575" y2="320" stroke="#00f0ff" stroke-width="2" marker-end="url(#sArr)"/>
 
-  <rect x="450" y="324" width="250" height="44" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.75"/>
-  <text x="575" y="351" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">ПРОБА</text>
-  <text x="575" y="366" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">запускаемая проверка</text>
+  <rect x="450" y="324" width="250" height="48" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.75"/>
+  <text x="575" y="347" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">ПРОБА</text>
+  <text x="575" y="363" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">запускаемая проверка</text>
 
   <rect x="430" y="400" width="290" height="76" rx="8" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="446" y="428" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Проба ← производная DoD</text>
@@ -109,7 +109,7 @@
   <text x="878" y="314" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">проба</text>
 
   <text x="932" y="390" text-anchor="middle" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">та же кодовая база</text>
-  <text x="932" y="410" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">уже со скелетом опор</text>
+  <text x="932" y="410" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">уже с опорами</text>
 
   <rect x="812" y="430" width="240" height="46" rx="8" fill="#122018" stroke="#3ddc84" stroke-opacity="0.4"/>
   <text x="932" y="450" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">есть метрика · можно сравнить</text>
@@ -118,6 +118,6 @@
   <!-- ========== FOOTER ========== -->
   <rect x="28" y="516" width="1044" height="80" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="48" y="548" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">СЛОИ / ОПТИКА</text>
-  <text x="48" y="572" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Новая задача встаёт сверху и смотрит на baseline через новые требования. После accept опоры входят в скелет.</text>
+  <text x="48" y="572" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Новая задача встаёт сверху и смотрит на baseline через новые требования. После accept опоры входят в baseline.</text>
   <text x="48" y="592" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Orphan — сценарий ещё без цепочки: поведение есть, метрики нет. Armory растит структуру, а не перекладывает байты.</text>
 </svg>

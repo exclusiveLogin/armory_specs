@@ -14,7 +14,7 @@
 
   <circle cx="28" cy="28" r="5" fill="#ff6ca2"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    ТЕКСТОВЫЙ SDD vs ARMORY • ЭТАЖИ И ПРОЁБЫ
+    ТЕКСТОВЫЙ SDD vs ARMORY • ЭТАЖИ И ПРОБЕЛЫ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
     OpenSpec / Spec Kit / BMAD · context rot
@@ -29,7 +29,7 @@
   <text x="44" y="108" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 4</text>
   <text x="44" y="124" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Намерение</text>
   <rect x="130" y="92" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.45"/>
-  <text x="280" y="120" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Markdown PRD / spec.md — ок</text>
+  <text x="280" y="120" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">ТЗ / spec.md (Markdown) — ок</text>
   <rect x="610" y="92" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.45"/>
   <text x="760" y="120" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">proposal / cold→warm→hot — ок</text>
 
@@ -38,7 +38,7 @@
   <text x="44" y="194" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Структура</text>
   <rect x="130" y="162" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="280" y="182" text-anchor="middle" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Чеклисты и проза</text>
-  <text x="280" y="198" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОЁБ: нет ID-DoD графа</text>
+  <text x="280" y="198" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОБЕЛ: нет ID-DoD графа</text>
   <rect x="610" y="162" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.45"/>
   <text x="760" y="190" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">триада + ID-DoD + карта связей</text>
 
@@ -47,7 +47,7 @@
   <text x="44" y="264" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Проверка</text>
   <rect x="130" y="232" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.55"/>
   <text x="280" y="252" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">«Прочитай и поверь»</text>
-  <text x="280" y="268" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОЁБ: нет исполняемых контрактов</text>
+  <text x="280" y="268" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОБЕЛ: нет исполняемых контрактов</text>
   <rect x="610" y="232" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
   <text x="760" y="260" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">слои + failures.json + диффузия DoD</text>
 
@@ -59,7 +59,7 @@
   <text x="280" y="346" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">README + спеки + логи → окно лопнуло</text>
   <rect x="610" y="302" width="300" height="64" rx="8" fill="#062e24" stroke="#3ddc84" stroke-opacity="0.7"/>
   <text x="760" y="326" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">ТОЛЬКО FAILURES</text>
-  <text x="760" y="346" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">мета + красные тесты + codemode</text>
+  <text x="760" y="346" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">meta.json + красные тесты + codemode</text>
 
   <!-- Why rot -->
   <rect x="24" y="388" width="992" height="108" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
