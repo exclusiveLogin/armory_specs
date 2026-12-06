@@ -17,7 +17,7 @@
     ПАКЕТ → СКИЛЛЫ → СУЩНОСТИ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    init→config→arm = цикл скилла, не пакета
+    скилл над сущностью · cold/warm/hot ≠ этот цикл
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
@@ -59,7 +59,7 @@
 
   <!-- Skill lifecycle -->
   <rect x="24" y="338" width="992" height="78" rx="10" fill="#0b111b" stroke="#3ddc84" stroke-opacity="0.45"/>
-  <text x="44" y="366" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЖИЗНЕННЫЙ ЦИКЛ ОДНОГО СКИЛЛА (не сквозной цикл пакета)</text>
+  <text x="44" y="366" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЦИКЛ СКИЛЛА (init→config→arm) · скилл сидит над сущностью и ею управляет</text>
   <rect x="44" y="380" width="120" height="24" rx="5" fill="#062e24" stroke="#3ddc84" stroke-opacity="0.5"/>
   <text x="104" y="396" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">init</text>
   <text x="178" y="396" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="14">→</text>
@@ -68,5 +68,5 @@
   <text x="334" y="396" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="14">→</text>
   <rect x="356" y="380" width="120" height="24" rx="5" fill="#062e24" stroke="#3ddc84" stroke-opacity="0.5"/>
   <text x="416" y="396" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">arm</text>
-  <text x="500" y="396" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">подготовка → настройка → боевой режим у конкретного скилла</text>
+  <text x="500" y="396" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">не cold→warm→hot · не конфликт DoD · не сигнал боли</text>
 </svg>

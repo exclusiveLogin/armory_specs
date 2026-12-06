@@ -278,9 +278,9 @@
 | Документ | Что внутри |
 |---|---|
 | [docs/MISSION.md](docs/MISSION.md) | Зачем Armory и связь с полигоном |
-| [docs/DEBT.md](docs/DEBT.md) | Debt: docs ≷ code; depth = долг |
+| [docs/DEBT.md](docs/DEBT.md) | Debt: docs ≷ code (не «глубина») |
 | [docs/CONTEXT-AND-TOKENS.md](docs/CONTEXT-AND-TOKENS.md) | Контекст по этапам |
-| [docs/WORKFLOW.md](docs/WORKFLOW.md) | Цикл, `cold`/`warm`/`hot`, переходы |
+| [docs/WORKFLOW.md](docs/WORKFLOW.md) | Цикл сущности `cold`/`warm`/`hot`, скиллы, хуки OpenSpec |
 | [docs/CANON-AND-MATRIX.md](docs/CANON-AND-MATRIX.md) | Скелет и мясо, матрица рисков |
 | [docs/LAYERED-DIFFUSION.md](docs/LAYERED-DIFFUSION.md) | Слои, полурешётка, `strict`/`relaxed` |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Устройство `.armory/` |
