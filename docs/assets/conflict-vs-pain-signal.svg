@@ -28,8 +28,8 @@
   <text x="44" y="186" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Спор между требованиями</text>
   <text x="44" y="214" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Два критерия готовности исключают друг друга</text>
   <text x="44" y="234" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(или спор с архивом). Модель не выбирает сторону.</text>
-  <text x="44" y="266" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11">→ решение человека · не правка теста</text>
-  <text x="44" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Это НЕ упавшая проба.</text>
+  <text x="44" y="266" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11">→ решение человека · тест остаётся</text>
+  <text x="44" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Спор требований, а не красный assert.</text>
 
   <!-- Signal -->
   <rect x="536" y="128" width="480" height="188" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65"/>
@@ -38,5 +38,5 @@
   <text x="556" y="214" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Красный тест: код ещё не готов, зона влияния</text>
   <text x="556" y="234" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">шире ожидаемой, или среда сломана.</text>
   <text x="556" y="266" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">→ чинить код / уточнять задачу</text>
-  <text x="556" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Это НЕ конфликт DoD. DoD не ломаем.</text>
+  <text x="556" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">DoD остаётся; чиним код и скоуп.</text>
 </svg>

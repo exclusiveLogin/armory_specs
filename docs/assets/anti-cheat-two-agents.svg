@@ -45,7 +45,7 @@
   <text x="656" y="225" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">WRITE: только src/</text>
   <rect x="768" y="208" width="220" height="26" rx="5" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.45"/>
   <text x="878" y="225" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">NO WRITE: tests / DoD</text>
-  <text x="556" y="258" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Устарел тест? Стоп → человек, не правка assert.</text>
+  <text x="556" y="258" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Устарел тест? Стоп → человек · assert остаётся.</text>
 
   <!-- Lock mechanism -->
   <rect x="24" y="300" width="992" height="152" rx="12" fill="#0b111b" stroke="#3ddc84" stroke-opacity="0.5"/>
