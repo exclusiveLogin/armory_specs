@@ -13,28 +13,26 @@
 
   <circle cx="28" cy="28" r="5" fill="#7a5cff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    ТРИАДА · ОДИН ГРАФ · ТРИ ПЛОСКОСТИ
+    ТРИАДА · ОДИН ГРАФ · ТРИ СРЕЗА
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    один граф · три среза
+    одна карта · три взгляда
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
-  <!-- Shared graph substrate -->
   <rect x="24" y="64" width="992" height="360" rx="14" fill="#0b111b" stroke="#7a5cff" stroke-opacity="0.45" stroke-dasharray="6 4"/>
-  <text x="44" y="90" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SHARED GRAPH · узлы связаны между плоскостями (таска↔фича↔дизайн)</text>
+  <text x="44" y="90" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SHARED GRAPH · узлы связаны между срезами (таска ↔ фича ↔ дизайн)</text>
 
-  <!-- Cross-links (shared graph edges) -->
   <line x1="280" y1="220" x2="420" y2="200" stroke="#7a5cff" stroke-width="1.4" stroke-opacity="0.55"/>
   <line x1="300" y1="280" x2="440" y2="260" stroke="#7a5cff" stroke-width="1.4" stroke-opacity="0.55"/>
   <line x1="620" y1="210" x2="740" y2="200" stroke="#7a5cff" stroke-width="1.4" stroke-opacity="0.55"/>
   <line x1="640" y1="280" x2="760" y2="270" stroke="#7a5cff" stroke-width="1.4" stroke-opacity="0.55"/>
   <line x1="280" y1="320" x2="760" y2="320" stroke="#7a5cff" stroke-width="1.2" stroke-opacity="0.35" stroke-dasharray="4 3"/>
 
-  <!-- Plane 1: Design with 4 C4 layers -->
+  <!-- Design slice -->
   <rect x="40" y="110" width="280" height="280" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
-  <text x="56" y="136" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПЛОСКОСТЬ · ДИЗАЙН</text>
-  <text x="56" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">4 слоя ≈ C4</text>
+  <text x="56" y="136" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ДИЗАЙН</text>
+  <text x="56" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">нарезка C4</text>
 
   <rect x="56" y="176" width="248" height="36" rx="5" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.45"/>
   <text x="180" y="198" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">1 · система</text>
@@ -44,15 +42,15 @@
   <text x="180" y="290" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">3 · модули / компоненты</text>
   <rect x="56" y="314" width="248" height="36" rx="5" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.3"/>
   <text x="180" y="336" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">4 · код</text>
-  <text x="180" y="372" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">взгляд на граф снизу вверх</text>
+  <text x="180" y="372" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">узлы структуры</text>
 
-  <!-- Plane 2: Features -->
+  <!-- Features slice -->
   <rect x="380" y="110" width="280" height="280" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.65"/>
-  <text x="396" y="136" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПЛОСКОСТЬ · ФИЧИ</text>
-  <text x="396" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Тот же граф · срез фич</text>
-  <text x="396" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Рёбра в срезе: пересечения,</text>
-  <text x="396" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">частичные вхождения.</text>
-  <text x="396" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Отдельной «модели-графа» нет.</text>
+  <text x="396" y="136" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ФИЧИ</text>
+  <text x="396" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">тот же граф</text>
+  <text x="396" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Типичные рёбра в срезе:</text>
+  <text x="396" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">пересечения и частичные</text>
+  <text x="396" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">вхождения сценариев.</text>
 
   <circle cx="450" cy="280" r="20" fill="#0b2218" stroke="#3ddc84"/>
   <text x="450" y="284" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F1</text>
@@ -63,16 +61,15 @@
   <line x1="468" y1="286" x2="520" y2="276" stroke="#3ddc84" stroke-width="1.4"/>
   <line x1="462" y1="298" x2="488" y2="324" stroke="#3ddc84" stroke-width="1.4"/>
   <line x1="528" y1="288" x2="512" y2="322" stroke="#3ddc84" stroke-width="1.4"/>
-  <text x="520" y="372" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">срез: рёбра пересечений</text>
+  <text x="520" y="372" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">рёбра пересечений</text>
 
-  <!-- Plane 3: Tasks -->
+  <!-- Tasks slice -->
   <rect x="720" y="110" width="276" height="280" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65"/>
-  <text x="736" y="136" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПЛОСКОСТЬ · ТАСКИ</text>
-  <text x="736" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Тот же граф · срез тасок</text>
-  <text x="736" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Рёбра в срезе часто иерархия:</text>
-  <text x="736" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">parent → child (как Jira).</text>
-  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Это форма рёбер, не отдельное</text>
-  <text x="736" y="244" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">«хранилище-дерево».</text>
+  <text x="736" y="136" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ТАСКИ</text>
+  <text x="736" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">тот же граф</text>
+  <text x="736" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Типичные рёбра в срезе:</text>
+  <text x="736" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">иерархия parent → child</text>
+  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(как в Jira).</text>
 
   <rect x="778" y="268" width="120" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="838" y="285" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-parent</text>
@@ -82,11 +79,10 @@
   <text x="780" y="328" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child</text>
   <rect x="846" y="312" width="100" height="24" rx="4" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.4"/>
   <text x="896" y="328" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child</text>
-  <text x="858" y="372" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">срез: иерархические рёбра</text>
+  <text x="858" y="372" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">иерархические рёбра</text>
 
-  <!-- Footer -->
   <rect x="24" y="444" width="992" height="92" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="44" y="472" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОДИН ГРАФ · ТРИ СРЕЗА</text>
-  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мостики: таска → DoD → проба; DoD висит на design-якоре. Плоскости — разные взгляды на один граф.</text>
-  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Не плодим рёбра таска→каждый уровень page/module/field.</text>
+  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мостики: таска → DoD → проба; DoD на design-якоре. Срезы — разные взгляды на один граф.</text>
+  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Якорь — 1–2 узла, не ребро на каждый page/module/field.</text>
 </svg>
