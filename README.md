@@ -9,7 +9,7 @@
 
 ![Четыре проблемы AI-агента на живом проекте](docs/assets/agent-pain-points.svg)
 
-Дальше по порядку: карта → оптика baseline → диффузия → фокус → человек → скиллы. Истоки — [docs/MISSION.md](docs/MISSION.md).
+Дальше по порядку: карта → от пластилина к baseline → диффузия → фокус → человек → скиллы. Истоки — [docs/MISSION.md](docs/MISSION.md).
 
 ---
 
