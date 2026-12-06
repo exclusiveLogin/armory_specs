@@ -69,7 +69,7 @@
   <text x="736" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">тот же граф</text>
   <text x="736" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Типичные рёбра в срезе:</text>
   <text x="736" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">иерархия parent → child</text>
-  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(как в Jira).</text>
+  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(частный случай рёбер).</text>
 
   <rect x="778" y="268" width="120" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="838" y="285" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-parent</text>
@@ -84,5 +84,5 @@
   <rect x="24" y="444" width="992" height="92" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="44" y="472" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОДИН ГРАФ · ТРИ СРЕЗА</text>
   <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мостики: таска → DoD → проба; DoD на design-якоре. Срезы — разные взгляды на один граф.</text>
-  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Якорь — 1–2 узла, не ребро на каждый page/module/field.</text>
+  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Якорь DoD — 1–2 узла (обычно модуль / страница).</text>
 </svg>
