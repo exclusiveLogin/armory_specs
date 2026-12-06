@@ -14,39 +14,51 @@
 
   <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    СЛОИ ПРОДУКТА • CODEBASE · FEATURES · BASELINE
+    ОДИН ПРОДУКТ · ФИЧИ ПО ПОКРЫТИЮ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    один код · майндсет Armory
+    щупаем DoD · не каждый байт
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
-  <g transform="translate(70, 78)">
-    <path d="M 40 180 L 220 140 L 400 180 L 220 220 Z" fill="#122018" stroke="#3ddc84" stroke-opacity="0.75" stroke-width="1.6"/>
-    <text x="220" y="186" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">BASELINE</text>
-    <text x="220" y="206" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">живая связка DoD + пробы + фичи</text>
+  <!-- One product frame -->
+  <rect x="40" y="72" width="460" height="256" rx="12" fill="#0d131f" stroke="#7a5cff" stroke-opacity="0.55"/>
+  <text x="60" y="100" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПРОДУКТ = НАБОР ФИЧ В КОДЕ</text>
+  <text x="60" y="124" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Слои features / baseline / orphans схлопнуты:</text>
+  <text x="60" y="144" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">это статус покрытия, не этажи стека.</text>
 
-    <path d="M 40 120 L 220 80 L 400 120 L 220 160 Z" fill="#12182a" stroke="#7a5cff" stroke-opacity="0.8" stroke-width="1.6"/>
-    <text x="220" y="120" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">FEATURES</text>
-    <text x="220" y="140" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">сценарии, уже живущие в коде</text>
+  <!-- Feature chips -->
+  <rect x="60" y="168" width="100" height="36" rx="6" fill="#122018" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="110" y="190" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">F1 · probe</text>
+  <rect x="172" y="168" width="100" height="36" rx="6" fill="#122018" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="222" y="190" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">F2 · probe</text>
+  <rect x="284" y="168" width="100" height="36" rx="6" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.65"/>
+  <text x="334" y="190" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">F3 · orphan</text>
+  <rect x="396" y="168" width="80" height="36" rx="6" fill="#122018" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="436" y="190" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">F4 · …</text>
 
-    <path d="M 40 60 L 220 20 L 400 60 L 220 100 Z" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.8" stroke-width="1.6"/>
-    <text x="220" y="58" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">CODEBASE</text>
-    <text x="220" y="78" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">исходники продукта</text>
-  </g>
+  <rect x="60" y="224" width="200" height="80" rx="8" fill="#0b1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
+  <text x="76" y="252" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">BASELINE</text>
+  <text x="76" y="274" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">фичи + DoD + пробы</text>
+  <text x="76" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">можно щупать</text>
 
-  <rect x="520" y="70" width="480" height="78" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.45"/>
-  <text x="540" y="98" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">CODEBASE</text>
-  <text x="540" y="120" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Сам код. Через него смотрят все взгляды</text>
-  <text x="540" y="138" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Armory — майндсет на том же коде.</text>
+  <rect x="280" y="224" width="200" height="80" rx="8" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.55"/>
+  <text x="296" y="252" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ORPHANS</text>
+  <text x="296" y="274" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">фича без проб</text>
+  <text x="296" y="294" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">ещё не щупается</text>
 
-  <rect x="520" y="162" width="480" height="78" rx="10" fill="#0d131f" stroke="#7a5cff" stroke-opacity="0.5"/>
-  <text x="540" y="190" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">FEATURES</text>
-  <text x="540" y="212" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Уже принятые сценарии продукта.</text>
-  <text x="540" y="230" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Входят в baseline вместе с DoD и пробами.</text>
+  <!-- Side cards -->
+  <rect x="528" y="72" width="472" height="78" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.45"/>
+  <text x="548" y="100" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЧТО ЩУПАЕМ</text>
+  <text x="548" y="122" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">DoD и пробы — требования, не каждый</text>
+  <text x="548" y="140" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">символ кода. Байты сами по себе не слой.</text>
 
-  <rect x="520" y="254" width="480" height="78" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.5"/>
-  <text x="540" y="282" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">BASELINE</text>
-  <text x="540" y="304" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Работающая связка DoD под Armory.</text>
-  <text x="540" y="322" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Живой продукт: растёт при accept, не readonly-плита.</text>
+  <rect x="528" y="166" width="472" height="78" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="548" y="194" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">BASELINE</text>
+  <text x="548" y="216" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Фичи с DoD и пробами. Живая связка</text>
+  <text x="548" y="234" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">продукта под Armory · растёт при accept.</text>
+
+  <rect x="528" y="260" width="472" height="68" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="548" y="288" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ORPHANS</text>
+  <text x="548" y="310" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Фича без проб. Точка.</text>
 </svg>
