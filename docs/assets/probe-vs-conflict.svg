@@ -36,11 +36,11 @@
   <!-- Right: probe vs conflict -->
   <rect x="536" y="68" width="480" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55"/>
   <text x="556" y="96" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">УПАВШАЯ ПРОБА ≠ КОНФЛИКТ</text>
-  <text x="556" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Это маркер внимания</text>
-  <text x="556" y="146" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Красный тест показывает боль: код ещё не готов</text>
+  <text x="556" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Это сигнал внимания</text>
+  <text x="556" y="146" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Красный тест: код ещё не готов</text>
   <text x="556" y="166" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">или зона влияния шире, чем ждали.</text>
   <text x="556" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Это не повод переписывать правила «под зелёный».</text>
-  <text x="556" y="206" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">probe → внимание · не rewrite DoD</text>
+  <text x="556" y="206" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">probe → сигнал · не rewrite DoD</text>
 
   <!-- Bottom flow: three outcomes -->
   <rect x="24" y="240" width="310" height="122" rx="10" fill="#0b111b" stroke="#3ddc84" stroke-opacity="0.45"/>
