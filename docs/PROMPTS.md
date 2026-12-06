@@ -11,12 +11,12 @@
 | Слот / команда | Стадия / контур | Что должен делать промпт *(placeholder)* | Файл |
 |---|---|---|---|
 | `init` | Стадия 1 (`init`) | Знакомство с проектом, определение стека, запрос согласия у пользователя | `.armory/prompts/init.md` |
-| `config` | Стадия 2 (`config`) | Настройка границ слоёв, C4-узлов, выбора `Depth` / `Legacy`, интеграции с OpenSpec | `.armory/prompts/config.md` |
+| `config` | Стадия 2 (`config`) | Настройка границ слоёв, C4-узлов, режима debt, интеграции с OpenSpec | `.armory/prompts/config.md` |
 | `arm` | Стадия 3 (`arm`) | Построение `baseline`, инициализация канона (JSON/memory) и включение дизайн-тестов | `.armory/prompts/arm.md` |
 | `canon create` | Работа с каноном | Оформление правила `CANON-*`, связей `критерий → код`, ссылок на спеки (`cold/warm/hot`) | `.armory/prompts/canon-create.md` |
-| `task create` | Постановка задачи | Создание таски: фича (BDD) + дизайн (TDD) + связующая работа + привязка к ID-DoD | `.armory/prompts/task-create.md` |
-| `proposal` | Pipeline (`proposal`) | Расчёт диффузии проб и `blast radius`, проверка конфликтов с каноном и архивом (`HAL`) | `.armory/prompts/proposal.md` |
-| `legacy-void` | Режим `Legacy` | Поиск `void` в коде (`код > доки`), вынос бизнес-требования на вопрос человеку → канон | `.armory/prompts/legacy-void.md` |
+| `task create` | Постановка задачи | Создание таски: фича (BDD) + дизайн (TDD) + связка по ID-DoD | `.armory/prompts/task-create.md` |
+| `proposal` | Pipeline (`proposal`) | Расчёт диффузии проб и `blast radius`, проверка конфликтов с каноном и архивом | `.armory/prompts/proposal.md` |
+| `legacy-void` | Debt `код > доки` | Поиск `void` в коде, вынос бизнес-требования на вопрос человеку → канон | `.armory/prompts/legacy-void.md` |
 | `accept` | Приёмка (`accept`) | Проверка зелёного прогона и перенос тестов между слоями в `baseline` / `history/` | `.armory/prompts/accept.md` |
 
 ---
@@ -32,7 +32,7 @@
 ## Жёсткие ограничения
 - DoD-каркас и канон незыблемы.
 - Упавшая проба — сигнал внимания; тест не подгоняют.
-- При конфликте DoD vs DoD или с архивом — остановка и эскалация в mill / HAL.
+- При конфликте DoD vs DoD или с архивом — остановка и решение человека.
 
 ## Выход (артефакт)
 - ...
