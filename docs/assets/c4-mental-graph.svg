@@ -96,7 +96,7 @@
     • Фиксирует реальное поведение
   </text>
   <text x="758" y="168" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    • Уходит в baseline/ (read-only)
+    • Стартовый baseline (растёт при accept)
   </text>
   <text x="758" y="192" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
     Отвечает: «Что система делает сейчас»

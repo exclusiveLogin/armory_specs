@@ -25,46 +25,41 @@
   <text x="56" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СТЕК (снизу вверх)</text>
 
   <!-- baseline -->
-  <rect x="56" y="392" width="420" height="52" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
-  <text x="76" y="416" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">01 · BASELINE</text>
-  <text x="76" y="434" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">базовый тестовый пакет, покрывающий фичи</text>
+  <rect x="56" y="360" width="420" height="64" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
+  <text x="76" y="386" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">01 · BASELINE</text>
+  <text x="76" y="406" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">живой продукт: фичи + DoD + stable-пробы</text>
 
   <!-- canon -->
-  <rect x="56" y="328" width="420" height="52" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.6"/>
-  <text x="76" y="352" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">02 · CANON</text>
-  <text x="76" y="370" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">скелет: несущие правила CANON-*</text>
-
-  <!-- features -->
-  <rect x="56" y="264" width="420" height="52" rx="8" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
-  <text x="76" y="288" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">03 · FEATURES (stable)</text>
-  <text x="76" y="306" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">действующие сценарии — продукт зелёный сейчас</text>
+  <rect x="56" y="288" width="420" height="56" rx="8" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.6"/>
+  <text x="76" y="314" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">02 · CANON</text>
+  <text x="76" y="334" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">скелет: несущие правила CANON-*</text>
 
   <!-- task - FOCUS -->
-  <rect x="48" y="188" width="436" height="64" rx="10" fill="#1a140e" stroke="#ff8a00" stroke-width="2" stroke-opacity="0.9"/>
-  <rect x="64" y="198" width="70" height="20" rx="4" fill="#2a1a0c" stroke="#ff8a00" stroke-opacity="0.7"/>
-  <text x="99" y="212" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">FOCUS</text>
-  <text x="76" y="236" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">04 · TASK (plan)</text>
-  <text x="76" y="254" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">красная работа + blast radius по фичам</text>
+  <rect x="48" y="200" width="436" height="72" rx="10" fill="#1a140e" stroke="#ff8a00" stroke-width="2" stroke-opacity="0.9"/>
+  <rect x="64" y="210" width="70" height="20" rx="4" fill="#2a1a0c" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="99" y="224" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">FOCUS</text>
+  <text x="76" y="248" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">03 · TASK (plan)</text>
+  <text x="76" y="268" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">красная работа + blast radius · потом → baseline</text>
 
   <!-- hypothesis -->
-  <rect x="56" y="124" width="420" height="52" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.55"/>
-  <text x="76" y="148" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">05 · HYPOTHESIS / MIGRATION</text>
-  <text x="76" y="166" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">примерка будущей фичи без порчи кода</text>
+  <rect x="56" y="124" width="420" height="56" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.55"/>
+  <text x="76" y="148" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">04 · HYPOTHESIS / MIGRATION</text>
+  <text x="76" y="168" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">примерка будущей фичи без порчи src/</text>
 
   <!-- Right explanation panel -->
   <rect x="520" y="72" width="480" height="372" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="544" y="104" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Сдвижной фокус = курсор среза</text>
+  <text x="544" y="104" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Фокус = курсор взгляда</text>
   <text x="544" y="132" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Код не ветвится. Меняется только то,</text>
-  <text x="544" y="152" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">какой слой проверок сейчас «смотрит»</text>
-  <text x="544" y="172" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">на один и тот же codebase.</text>
+  <text x="544" y="152" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">какой набор DoD/проб сейчас в прогоне</text>
+  <text x="544" y="172" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">на одном и том же codebase.</text>
 
   <text x="544" y="210" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">НА РИСУНКЕ ФОКУС НА TASK</text>
-  <text x="544" y="236" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Видно объём работы (красные тесты)</text>
-  <text x="544" y="256" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">и какие старые проверки задеты.</text>
+  <text x="544" y="236" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Видно объём работы (красные пробы)</text>
+  <text x="544" y="256" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">и какие части baseline задеты.</text>
 
-  <text x="544" y="294" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СДВИНУЛИ НА FEATURES</text>
-  <text x="544" y="320" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Чистая проверка: продукт стабилен</text>
-  <text x="544" y="340" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">прямо сейчас, без шума гипотезы.</text>
+  <text x="544" y="294" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СДВИНУЛИ НА BASELINE</text>
+  <text x="544" y="320" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Чистая проверка: принятый продукт</text>
+  <text x="544" y="340" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">зелёный сейчас, без шума гипотезы.</text>
 
   <text x="544" y="378" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СДВИНУЛИ НА HYPOTHESIS</text>
   <text x="544" y="404" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Цена идеи до кода: бьёт ли по канону</text>
