@@ -13,23 +13,23 @@
 
   <circle cx="32" cy="32" r="6" fill="#a78bfa"/>
   <text x="50" y="38" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.5">
-    КАНОН И ФИЧИ · ОБА С DoD · РАЗНЫЙ ТЕМП ЭВОЛЮЦИИ
+    КАНОН СВЕРХУ ВНИЗ · АДАПТИВНЫЙ СЛОЙ ПЛАСТИЧЕН ПРИ HIL / ДИФФУЗИИ
   </text>
   <text x="1068" y="38" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="12">
-    продукт не теряет себя
+    оба с DoD
   </text>
   <line x1="24" y1="56" x2="1076" y2="56" stroke="#1e2a3b" stroke-width="1"/>
 
   <!-- LEFT: CANON -->
   <rect x="28" y="76" width="500" height="360" rx="14" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.65"/>
   <text x="48" y="110" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">КАНОН · КАРКАС</text>
-  <text x="48" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Базовые принципы продукта</text>
-  <text x="48" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">То, без чего продукт перестаёт быть собой.</text>
+  <text x="48" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Сначала принцип — потом функционал</text>
+  <text x="48" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Архитектор кладёт правило в канон сверху.</text>
 
   <!-- slow tempo bar -->
   <rect x="48" y="184" width="460" height="36" rx="8" fill="#0d131f" stroke="#7a5cff" stroke-opacity="0.4"/>
-  <text x="64" y="207" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">темп: медленный</text>
-  <text x="280" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">меняется редко и осознанно</text>
+  <text x="64" y="207" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">поток: сверху вниз</text>
+  <text x="300" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">принцип → наращивание кода</text>
 
   <rect x="48" y="240" width="140" height="52" rx="8" fill="#12182a" stroke="#a78bfa" stroke-opacity="0.55"/>
   <text x="118" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ФИЧА</text>
@@ -43,20 +43,20 @@
   <text x="466" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОБА</text>
   <text x="466" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">root</text>
 
-  <text x="48" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Примеры: права доступа, деньги, границы модулей,</text>
-  <text x="48" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">инварианты домена — «предикторы» продукта.</text>
-  <text x="48" y="384" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Удар по канону ради одной задачи — стоп.</text>
-  <text x="48" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Менять можно, но это смена идентичности, не косметика.</text>
+  <text x="48" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Примеры: права, деньги, границы модулей, инварианты.</text>
+  <text x="48" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Фича снизу каркас не продавливает.</text>
+  <text x="48" y="384" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Смена канона = смена идентичности (явный HIL).</text>
+  <text x="48" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не косметика одной задачи.</text>
 
   <!-- RIGHT: ADAPTIVE -->
   <rect x="552" y="76" width="520" height="360" rx="14" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
   <text x="572" y="110" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">АДАПТИВНЫЙ СЛОЙ · ФИЧИ</text>
-  <text x="572" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Тоже DoD — но пластичный контур</text>
-  <text x="572" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Защищён от деградации, открыт эволюции.</text>
+  <text x="572" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Пробы ловят случайное · HIL/диффузия — намеренное</text>
+  <text x="572" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Защита от регрессий + пластичность эволюции.</text>
 
   <rect x="572" y="184" width="480" height="36" rx="8" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.4"/>
-  <text x="588" y="207" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">темп: быстрый</text>
-  <text x="780" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">диффузия · замена · удаление · добавление</text>
+  <text x="588" y="207" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">случайно → стоп</text>
+  <text x="760" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">осознанно → HIL / диффузия</text>
 
   <rect x="572" y="240" width="140" height="52" rx="8" fill="#12182a" stroke="#7a5cff" stroke-opacity="0.45"/>
   <text x="642" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ФИЧА</text>
@@ -70,14 +70,14 @@
   <text x="986" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОБА</text>
   <text x="986" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">stable</text>
 
-  <text x="572" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Примеры: текст баннера, цвет кнопки, раскладка UI,</text>
-  <text x="572" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">локальный сценарий — можно сменить осознанно.</text>
-  <text x="572" y="384" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Старое DoD уходит, новое входит — продукт тот же.</text>
-  <text x="572" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Канонические задачи остаются выполненными.</text>
+  <text x="572" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Случайный баг / регрессия — проба краснеет, чиним код.</text>
+  <text x="572" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Осознанная смена UI — HIL или диффузия DoD.</text>
+  <text x="572" y="384" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Слой пластичен · канон остаётся выполненным.</text>
+  <text x="572" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Кнопки можно двигать — идентичность нет.</text>
 
   <!-- FOOTER -->
   <rect x="28" y="456" width="1044" height="100" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="48" y="490" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Суть как у живого организма: каркас меняется медленно, адаптивный слой — быстрее.</text>
-  <text x="48" y="518" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Интерфейс и кнопки могут эволюционировать. Базовый функционал, закреплённый каноном, продукт не бросает.</text>
-  <text x="48" y="542" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Разница не в том, «есть ли DoD», а в роли и темпе: идентичность vs пластичная эволюция без потери себя.</text>
+  <text x="48" y="490" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Канон: принцип сверху → функционал снизу. Адаптивный слой: защита от случайного, пластичность при намеренном.</text>
+  <text x="48" y="518" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Пробы ловят наводящие баги и регрессии. HIL / диффузия — единственный путь осознанно менять адаптивный DoD.</text>
+  <text x="48" y="542" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Оба контура с DoD; направление и режим изменения — разные.</text>
 </svg>
