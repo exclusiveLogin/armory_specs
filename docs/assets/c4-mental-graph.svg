@@ -9,10 +9,10 @@
   <rect width="1040" height="500" rx="14" fill="url(#bgC4)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Настройка проекта: карта C4, характеризация и Human-in-the-loop
+    C4 внутри дизайна: архитектура и характеризация
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Инкрементальное сканирование субагентами без перегрузки единого контекстного окна
+    Не ветка триады · описание головы триады (дизайн) · инкрементальный обход
   </text>
 
   <!-- Left: Ознакомление + Развилка -->
