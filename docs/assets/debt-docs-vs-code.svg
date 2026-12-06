@@ -14,10 +14,10 @@
 
   <circle cx="28" cy="28" r="5" fill="#a78bfa"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    DEBT • ДВА СЛУЧАЯ ИНИЦИАЛИЗАЦИИ
+    SPEC DRIFT • ДВА СЛУЧАЯ ПРИ ИНИЦИАЛИЗАЦИИ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    debt · docs ≷ code
+    docs ≷ code
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
@@ -38,7 +38,7 @@
   <text x="273" y="252" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">ещё тонкий</text>
 
   <text x="44" y="300" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Долг: довести код до обещаний документации.</text>
-  <text x="44" y="320" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">инвариант: сначала каркас правил, потом реализация</text>
+  <text x="44" y="320" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">инвариант: сначала Canon/DoD, затем реализация</text>
 
   <!-- Case B: code > docs -->
   <rect x="536" y="68" width="480" height="260" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55"/>
@@ -47,7 +47,7 @@
 
   <rect x="582" y="198" width="90" height="72" rx="6" fill="#1a140e" stroke="#8b949e" stroke-opacity="0.55"/>
   <text x="627" y="234" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DOCS</text>
-  <text x="627" y="252" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">дыры · void</text>
+  <text x="627" y="252" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">пробелы (undocumented)</text>
 
   <text x="702" y="220" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="28" font-weight="700">&lt;</text>
 
@@ -56,5 +56,5 @@
   <text x="785" y="238" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">legacy as-is</text>
 
   <text x="556" y="300" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Долг: вытащить правила из кода в артефакты.</text>
-  <text x="556" y="320" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10.5">инвариант: код &gt; документов → HIL → канон</text>
+  <text x="556" y="320" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10.5">инвариант: код &gt; документов → HITL → Canon/Baseline</text>
 </svg>

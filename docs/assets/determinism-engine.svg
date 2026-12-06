@@ -37,7 +37,7 @@
     02. ТОЧНЫЙ РАСЧЁТ ВЛИЯНИЯ ВМЕСТО ДОГАДОК
   </text>
   <text x="550" y="138" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
-    • Перекрытие проверок считается по связям, не на глаз.
+    • Перекрытие проверок считается по связям, а не эвристически.
   </text>
   <text x="550" y="158" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
     • При спорном пересечении срабатывает блок — угадывание исключено.
@@ -52,7 +52,7 @@
     03. НЕИЗМЕНЯЕМЫЕ ТЕСТЫ НА ЭТАПЕ КОДА
   </text>
   <text x="48" y="304" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    • При реализации действующие проверки и каркас закрыты на запись.
+    • При реализации действующие проверки и Canon закрыты на запись.
   </text>
   <text x="48" y="324" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
     • Нельзя ослабить тест — меняется только код или условие человеком.

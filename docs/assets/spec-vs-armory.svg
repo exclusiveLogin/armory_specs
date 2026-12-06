@@ -52,7 +52,7 @@
   <text x="924" y="179" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Слепой импакт</text>
 
   <text x="48" y="220" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Ограничение: каждый запуск перечитывает текст и оценивает только дельту, не видя перекрытия стабильных обязательств.
+    Ограничение: каждый запуск перечитывает текст и оценивает только дельту, не видя перекрытия проверок Baseline.
   </text>
 
   <!-- Row 2: Armory Specs -->
@@ -88,7 +88,7 @@
   <rect x="672" y="308" width="166" height="68" rx="7" fill="#0d2e26" stroke="#34d399"/>
   <text x="755" y="331" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">4. Пайплайн команды</text>
   <text x="755" y="348" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Вызывается как есть</text>
-  <text x="755" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Перенос в стабильные</text>
+  <text x="755" y="362" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Слияние в Baseline</text>
 
   <rect x="854" y="304" width="140" height="76" rx="8" fill="#064e3b" stroke="#10b981"/>
   <text x="924" y="328" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Результат:</text>

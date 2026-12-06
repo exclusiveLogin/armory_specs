@@ -1,181 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 610" width="1080" height="610">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 580" width="1060" height="580">
   <defs>
-    <linearGradient id="bgDP" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bgPol" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b101b"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
+    <marker id="polArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8"/>
+    </marker>
   </defs>
 
-  <rect width="1080" height="610" rx="14" fill="url(#bgDP)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect width="1060" height="580" rx="14" fill="url(#bgPol)" stroke="#1f2937" stroke-width="1.5"/>
 
-  <text x="540" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Полурешётка покрытия: 4 вида перекрытия тестов и поведение системы
+  <text x="530" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Затенение (shadowing) и динамика диффузии: мягкое, жёсткое и Canon
   </text>
-  <text x="540" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Каждый тест (гранула) накрывает набор точек программы. Исход зависит от геометрии пересечения и статуса Скелета.
-  </text>
-
-  <!-- ==================== TOP: 4 OVERLAP TYPES ==================== -->
-
-  <!-- Card 1: Disjoint -->
-  <rect x="28" y="80" width="244" height="248" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="44" y="106" fill="#7dd3fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
-    1. Нет пересечения
-  </text>
-  <text x="44" y="124" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
-    cov(stable) ∩ cov(plan) = ∅
+  <text x="530" y="56" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    После обязательного прогона старых проб Baseline на новом коде диффузия сводит покрасневшие пробы в одном из трёх режимов
   </text>
 
-  <!-- Visual bars -->
-  <rect x="42" y="140" width="216" height="86" rx="8" fill="#090e1a" stroke="#1e293b"/>
-  <rect x="52" y="152" width="84" height="24" rx="5" fill="#1e1b4b" stroke="#818cf8"/>
-  <text x="94" y="168" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Plan { C }</text>
+  <!-- Card 1: Soft Shadowing -->
+  <rect x="28" y="78" width="320" height="316" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.6"/>
+  <text x="48" y="106" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1. МЯГКОЕ ЗАТЕНЕНИЕ (COEXIST)</text>
+  <text x="48" y="128" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Адаптивный слой · нет конфликта DoD</text>
 
-  <rect x="148" y="188" width="100" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
-  <text x="198" y="204" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Stable { A, B }</text>
+  <rect x="48" y="146" width="280" height="72" rx="8" fill="#0b3b2e" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="62" y="168" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 1: СДВИНУТЬ НОВУЮ ДЕЛЬТУ</text>
+  <text x="62" y="188" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Модель сначала адаптирует саму</text>
+  <text x="62" y="204" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">дельту (код / DoD / пробы), не трогая низ.</text>
 
-  <rect x="42" y="238" width="216" height="76" rx="8" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.6"/>
-  <text x="54" y="258" fill="#f0f9ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Поведение: ОБА В ПРОГОНЕ</text>
-  <text x="54" y="276" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Тесты живут рядом. Старый</text>
-  <text x="54" y="292" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">продолжает ловить регрессии,</text>
-  <text x="54" y="306" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">конфликта нет.</text>
+  <line x1="188" y1="218" x2="188" y2="236" stroke="#34d399" stroke-width="1.6" marker-end="url(#polArr)"/>
 
-  <!-- Card 2: Full Subsumption -->
-  <rect x="288" y="80" width="244" height="248" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
-  <text x="304" y="106" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
-    2. Полное поглощение
-  </text>
-  <text x="304" y="124" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
-    cov(stable) ⊆ cov(plan)
-  </text>
+  <rect x="48" y="240" width="280" height="76" rx="8" fill="#0b3b2e" stroke="#34d399" stroke-opacity="0.6"/>
+  <text x="62" y="262" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 2: ПОДВИНУТЬ ОБЕ СТОРОНЫ</text>
+  <text x="62" y="282" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Согласованное расщепление широкой</text>
+  <text x="62" y="298" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">пробы Baseline + ослепление части.</text>
 
-  <!-- Visual bars -->
-  <rect x="302" y="140" width="216" height="86" rx="8" fill="#090e1a" stroke="#1e293b"/>
-  <rect x="312" y="152" width="196" height="24" rx="5" fill="#1e1b4b" stroke="#818cf8"/>
-  <text x="410" y="168" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Plan { A, B, C }</text>
+  <text x="48" y="346" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Итог: старая и новая фичи coexist.</text>
+  <text x="48" y="368" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Верхние и активные нижние пробы PASS.</text>
 
-  <rect x="312" y="188" width="136" height="24" rx="5" fill="#292524" stroke="#f59e0b" stroke-dasharray="4 3"/>
-  <text x="380" y="204" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Stable { A, B }</text>
+  <!-- Card 2: Hard Shadowing -->
+  <rect x="370" y="78" width="320" height="316" rx="12" fill="#2d1b06" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="390" y="106" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2. ЖЁСТКОЕ ЗАТЕНЕНИЕ (HITL)</text>
+  <text x="390" y="128" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Конфликт DoD vs DoD · сомнение в DoD</text>
 
-  <rect x="302" y="238" width="216" height="76" rx="8" fill="#064e3b" stroke="#10b981" stroke-opacity="0.6"/>
-  <text x="314" y="258" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Поведение: ЗАМЕНА В ПЛАНЕ</text>
-  <text x="314" y="276" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Низ отключается на слое plan</text>
-  <text x="314" y="292" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">и попадает в Blast Radius.</text>
-  <text x="314" y="306" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">После релиза → в history/.</text>
+  <rect x="390" y="146" width="280" height="62" rx="8" fill="#422006" stroke="#fbbf24" stroke-opacity="0.65"/>
+  <text x="404" y="168" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 3: ЭСКАЛАЦИЯ В HITL</text>
+  <text x="404" y="188" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Логического авто-сведения нет;</text>
+  <text x="404" y="202" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">обязательный подъём DoD → Feature.</text>
 
-  <!-- Card 3: Partial / Narrower Plan -->
-  <rect x="548" y="80" width="244" height="248" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
-  <text x="564" y="106" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
-    3. Частичное перекрытие
-  </text>
-  <text x="564" y="124" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
-    ∩ ≠ ∅, но stable ⊈ plan
-  </text>
+  <rect x="390" y="220" width="280" height="104" rx="8" fill="#1f1508" stroke="#f59e0b" stroke-opacity="0.5"/>
+  <text x="404" y="242" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ВЫБОР ПОЛЬЗОВАТЕЛЯ (HITL):</text>
+  <text x="404" y="264" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">a) Затенить старое / отключить старое</text>
+  <text x="404" y="284" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">b) Не затенять (править новую задачу)</text>
+  <text x="404" y="304" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">c) Отказаться от новой или старой таски</text>
 
-  <!-- Visual bars showing overlap + exposed tail -->
-  <rect x="562" y="140" width="216" height="86" rx="8" fill="#090e1a" stroke="#1e293b"/>
-  <!-- Overlap highlight zone -->
-  <rect x="636" y="148" width="66" height="68" rx="4" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.4" stroke-dasharray="3 2"/>
-  <rect x="636" y="152" width="130" height="24" rx="5" fill="#1e1b4b" stroke="#818cf8"/>
-  <text x="701" y="168" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Plan { B, C }</text>
+  <text x="390" y="352" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Итог: осознанное решение человека.</text>
+  <text x="390" y="372" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Вытесненное уходит в history/.</text>
 
-  <rect x="572" y="185" width="130" height="24" rx="5" fill="#422006" stroke="#f59e0b"/>
-  <text x="637" y="201" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Stable { A | B }</text>
-  <text x="604" y="221" text-anchor="middle" fill="#fbbf24" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5">A открыто</text>
+  <!-- Card 3: Canon Conflict -->
+  <rect x="712" y="78" width="320" height="316" rx="12" fill="#350c1d" stroke="#f43f5e" stroke-width="1.8"/>
+  <text x="732" y="106" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">3. КОНФЛИКТ С CANON</text>
+  <text x="732" y="128" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Пересечение с верхним уровнем CANON-*</text>
 
-  <rect x="562" y="238" width="216" height="76" rx="8" fill="#422006" stroke="#f59e0b" stroke-opacity="0.7"/>
-  <text x="574" y="258" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Поведение: РАСЩЕПЛЕНИЕ</text>
-  <text x="574" y="276" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Включая узкий Plan ⊂ Stable.</text>
-  <text x="574" y="292" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Нельзя гасить всё: A остаётся</text>
-  <text x="574" y="306" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">в stable, B уходит плану (ниже).</text>
+  <rect x="732" y="146" width="280" height="68" rx="8" fill="#4c0519" stroke="#f43f5e"/>
+  <text x="746" y="170" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">НЕМЕДЛЕННАЯ ОТБИВКА</text>
+  <text x="746" y="192" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Ни мягкое, ни жёсткое затенение</text>
+  <text x="746" y="206" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">канонических правил не допускается.</text>
 
-  <!-- Card 4: Canon / Skeleton Hit -->
-  <rect x="808" y="80" width="244" height="248" rx="12" fill="#0f172a" stroke="#f43f5e" stroke-width="1.5"/>
-  <text x="824" y="106" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
-    4. Задет Скелет (Канон)
-  </text>
-  <text x="824" y="124" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
-    cov(plan) ∩ Canon ≠ ∅
+  <rect x="732" y="228" width="280" height="96" rx="8" fill="#270917" stroke="#fb7185" stroke-opacity="0.55"/>
+  <text x="746" y="250" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ПРАВИЛО МУТАЦИИ CANON:</text>
+  <text x="746" y="272" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">• Мутация только архитектором</text>
+  <text x="746" y="292" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">• Строго нисходяще (сверху вниз)</text>
+  <text x="746" y="312" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">• Из кода / задачи — строго запрещено</text>
+
+  <text x="732" y="352" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Итог: правится задача, не Canon.</text>
+  <text x="732" y="372" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Смена Canon — отдельное решение сверху.</text>
+
+  <!-- Bottom unified summary bar -->
+  <rect x="28" y="416" width="1004" height="140" rx="12" fill="#0f172a" stroke="#475569" stroke-width="1.3"/>
+  <text x="48" y="444" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+    ЕДИНЫЙ ПОТОК СВЕДЕНИЯ (АНАЛОГ GIT CONFLICT RESOLUTION)
   </text>
 
-  <!-- Visual bars -->
-  <rect x="822" y="140" width="216" height="86" rx="8" fill="#090e1a" stroke="#1e293b"/>
-  <rect x="832" y="152" width="134" height="24" rx="5" fill="#1e1b4b" stroke="#818cf8"/>
-  <text x="899" y="168" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Plan { ..., K }</text>
+  <rect x="48" y="460" width="218" height="72" rx="8" fill="#172554" stroke="#60a5fa"/>
+  <text x="157" y="484" text-anchor="middle" fill="#bfdbfe" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПРОГОН СТАРЫХ ПРОБ</text>
+  <text x="157" y="504" text-anchor="middle" fill="#dbeafe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Обязательно на новом коде</text>
+  <text x="157" y="520" text-anchor="middle" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">верх PASS · низ может FAIL</text>
 
-  <rect x="894" y="188" width="134" height="24" rx="5" fill="#4c0519" stroke="#f43f5e" stroke-width="1.5"/>
-  <text x="961" y="204" text-anchor="middle" fill="#ffe4e6" font-family="ui-monospace, Consolas, monospace" font-size="10.5">SKELETON { K }</text>
+  <line x1="266" y1="496" x2="294" y2="496" stroke="#818cf8" stroke-width="1.8" marker-end="url(#polArr)"/>
 
-  <rect x="822" y="238" width="216" height="76" rx="8" fill="#4c0519" stroke="#f43f5e" stroke-opacity="0.7"/>
-  <text x="834" y="258" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Поведение: ЖЁСТКИЙ СТОП</text>
-  <text x="834" y="276" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Адаптивный слой не ломает каркас.</text>
-  <text x="834" y="292" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Меняем саму задачу либо</text>
-  <text x="834" y="306" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">человек правит Канон отдельно.</text>
+  <rect x="298" y="460" width="224" height="72" rx="8" fill="#062e24" stroke="#10b981"/>
+  <text x="410" y="484" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">МЯГКОЕ ЗАТЕНЕНИЕ</text>
+  <text x="410" y="504" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">1. Сдвиг новой дельты</text>
+  <text x="410" y="520" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">2. Подвинуть обе стороны вместе</text>
 
-  <!-- ==================== BOTTOM: RESOLUTION PIPELINE FOR PARTIAL OVERLAP ==================== -->
-  <rect x="28" y="348" width="1024" height="236" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-  <text x="48" y="376" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    КАК ВЕДЁТ СЕБЯ СИСТЕМА ПРИ ЧАСТИЧНОМ ПЕРЕКРЫТИИ (СЛУЧАЙ 3)
-  </text>
-  <text x="48" y="394" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Вся развязка идёт на этапе планирования (plan). Код продукта (src/) во время этого шага ещё не тронут.
-  </text>
+  <line x1="522" y1="496" x2="550" y2="496" stroke="#818cf8" stroke-width="1.8" marker-end="url(#polArr)"/>
 
-  <!-- Step 1 -->
-  <rect x="44" y="412" width="226" height="154" rx="10" fill="#111827" stroke="#818cf8" stroke-width="1.3"/>
-  <text x="58" y="436" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 1. ПРОВЕРКА СКЕЛЕТА</text>
-  <rect x="58" y="448" width="198" height="46" rx="6" fill="#4c0519" stroke="#f43f5e"/>
-  <text x="68" y="467" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Задет Скелет?</text>
-  <text x="68" y="483" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Стоп → правка задачи / Канона</text>
+  <rect x="554" y="460" width="218" height="72" rx="8" fill="#422006" stroke="#f59e0b"/>
+  <text x="663" y="484" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЖЁСТКОЕ ЗАТЕНЕНИЕ</text>
+  <text x="663" y="504" text-anchor="middle" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">3. Эскалация HITL</text>
+  <text x="663" y="520" text-anchor="middle" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">(если авто-сведения нет)</text>
 
-  <rect x="58" y="502" width="198" height="48" rx="6" fill="#062e24" stroke="#10b981"/>
-  <text x="68" y="521" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Скелет чист (void zone)</text>
-  <text x="68" y="537" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9">Конфликт на адаптивном → шаг 2</text>
+  <line x1="772" y1="496" x2="800" y2="496" stroke="#10b981" stroke-width="1.8" marker-end="url(#polArr)"/>
 
-  <!-- Arrow 1 -> 2 -->
-  <line x1="270" y1="489" x2="292" y2="489" stroke="#38bdf8" stroke-width="2"/>
-  <polygon points="288,484 297,489 288,494" fill="#38bdf8"/>
-
-  <!-- Step 2 -->
-  <rect x="299" y="412" width="226" height="154" rx="10" fill="#111827" stroke="#38bdf8" stroke-width="1.3"/>
-  <text x="313" y="436" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 2. РАСЩЕПЛЕНИЕ</text>
-  <text x="313" y="458" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Широкий тест делится по факту:</text>
-  <rect x="313" y="470" width="198" height="36" rx="6" fill="#062e24" stroke="#10b981"/>
-  <text x="323" y="486" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">A (неперекрытое)</text>
-  <text x="323" y="500" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Остаётся под защитой stable</text>
-
-  <rect x="313" y="514" width="198" height="36" rx="6" fill="#1e1b4b" stroke="#818cf8"/>
-  <text x="323" y="530" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">B (перекрытое)</text>
-  <text x="323" y="544" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Отдаётся новым тестам plan</text>
-
-  <!-- Arrow 2 -> 3 -->
-  <line x1="525" y1="489" x2="547" y2="489" stroke="#f59e0b" stroke-width="2"/>
-  <polygon points="543,484 552,489 543,494" fill="#f59e0b"/>
-
-  <!-- Step 3 -->
-  <rect x="554" y="412" width="226" height="154" rx="10" fill="#111827" stroke="#f59e0b" stroke-width="1.3"/>
-  <text x="568" y="436" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 3. СПОРНЫЙ ОСТАТОК</text>
-  <rect x="568" y="450" width="198" height="44" rx="6" fill="#1f1219" stroke="#f59e0b"/>
-  <text x="578" y="468" fill="#fef3c7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">strict (в meta.json):</text>
-  <text x="578" y="484" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Стоп и HIL-вопрос по остатку</text>
-
-  <rect x="568" y="502" width="198" height="48" rx="6" fill="#0f172a" stroke="#38bdf8"/>
-  <text x="578" y="520" fill="#e0f2fe" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">relaxed (в meta.json):</text>
-  <text x="578" y="536" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Явно разрешает + warning в отчёт</text>
-
-  <!-- Arrow 3 -> 4 -->
-  <line x1="780" y1="489" x2="802" y2="489" stroke="#10b981" stroke-width="2"/>
-  <polygon points="798,484 807,489 798,494" fill="#10b981"/>
-
-  <!-- Step 4 -->
-  <rect x="809" y="412" width="226" height="154" rx="10" fill="#111827" stroke="#10b981" stroke-width="1.3"/>
-  <text x="823" y="436" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ШАГ 4. РЕЛИЗ И РОЛЛБЕК</text>
-  <text x="823" y="458" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Когда код написан и всё зелёное:</text>
-  <rect x="823" y="470" width="198" height="36" rx="6" fill="#064e3b" stroke="#10b981"/>
-  <text x="833" y="486" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Plan → stable/</text>
-  <text x="833" y="500" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Принятое входит в baseline</text>
-
-  <rect x="823" y="514" width="198" height="36" rx="6" fill="#1e293b" stroke="#64748b"/>
-  <text x="833" y="530" fill="#f1f5f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Вытесненное → history/</text>
-  <text x="833" y="544" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Старые тесты готовы для отката</text>
+  <rect x="804" y="460" width="208" height="72" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="908" y="484" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЛИЯНИЕ В BASELINE</text>
+  <text x="908" y="504" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Верх И низ зелёные (PASS)</text>
+  <text x="908" y="520" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Вытесненное → history/</text>
 </svg>

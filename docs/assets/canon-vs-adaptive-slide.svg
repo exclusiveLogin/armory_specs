@@ -13,72 +13,70 @@
 
   <circle cx="32" cy="32" r="6" fill="#a78bfa"/>
   <text x="50" y="38" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2">
-    КАНОН СВЕРХУ ВНИЗ · АДАПТИВНЫЙ СЛОЙ ПЛАСТИЧЕН ПРИ HIL / ДИФФУЗИИ
+    CANON (ВЕРХНИЙ УРОВЕНЬ) vs АДАПТИВНЫЙ СЛОЙ (BASELINE)
   </text>
   <text x="1068" y="38" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="12">
-    оба с DoD
+    разные правила мутации
   </text>
   <line x1="24" y1="56" x2="1076" y2="56" stroke="#1e2a3b" stroke-width="1"/>
 
-  <!-- LEFT: CANON (x=28, w=504 -> right=532) -->
+  <!-- LEFT: CANON -->
   <rect x="28" y="76" width="504" height="360" rx="14" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.65"/>
-  <text x="48" y="110" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">КАНОН · КАРКАС</text>
-  <text x="48" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Сначала принцип — потом функционал</text>
-  <text x="48" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Архитектор кладёт правило в канон сверху.</text>
+  <text x="48" y="110" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">CANON · ВЕРХНИЙ УРОВЕНЬ</text>
+  <text x="48" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Глобальные правила и миссия</text>
+  <text x="48" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Отдельный уровень над триадой · нисходящая мутация.</text>
 
   <rect x="48" y="184" width="464" height="36" rx="8" fill="#0d131f" stroke="#7a5cff" stroke-opacity="0.4"/>
-  <text x="64" y="207" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">поток: сверху вниз</text>
-  <text x="290" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">принцип → наращивание кода</text>
+  <text x="64" y="207" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">мутация: только архитектор ↓</text>
+  <text x="310" y="207" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">конфликт = отбивка</text>
 
-  <!-- 3 boxes inside [48..512] width=464: 132 + 34 + 132 + 34 + 132 = 464 -->
   <rect x="48" y="240" width="132" height="52" rx="8" fill="#12182a" stroke="#a78bfa" stroke-opacity="0.55"/>
-  <text x="114" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ФИЧА</text>
-  <text x="114" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">несущая</text>
+  <text x="114" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРАВИЛО</text>
+  <text x="114" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">миссия / DoD</text>
   <line x1="180" y1="266" x2="210" y2="266" stroke="#a78bfa" stroke-width="2" marker-end="url(#cvArr)"/>
   <rect x="214" y="240" width="132" height="52" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
-  <text x="280" y="262" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DoD</text>
-  <text x="280" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">CANON-*</text>
+  <text x="280" y="262" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">SCOPE</text>
+  <text x="280" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">модули + docs</text>
   <line x1="346" y1="266" x2="376" y2="266" stroke="#a78bfa" stroke-width="2" marker-end="url(#cvArr)"/>
   <rect x="380" y="240" width="132" height="52" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.55"/>
-  <text x="446" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОБА</text>
-  <text x="446" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">root</text>
+  <text x="446" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PROBE</text>
+  <text x="446" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">CANON-*</text>
 
-  <text x="48" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Примеры: права, деньги, границы модулей, инварианты.</text>
-  <text x="48" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Фича снизу каркас не продавливает.</text>
-  <text x="48" y="384" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Смена канона = смена идентичности (явный HIL).</text>
-  <text x="48" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не косметика одной задачи.</text>
+  <text x="48" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Обычно абстрактный (инварианты, границы, права),</text>
+  <text x="48" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">но может включать и технические DoD с пробами.</text>
+  <text x="48" y="384" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">При конфликте — отбивка; затенение Canon запрещено.</text>
+  <text x="48" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мутация только архитектором строго сверху вниз.</text>
 
-  <!-- RIGHT: ADAPTIVE (x=552, w=520 -> right=1072) -->
+  <!-- RIGHT: ADAPTIVE -->
   <rect x="552" y="76" width="520" height="360" rx="14" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
-  <text x="572" y="110" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">АДАПТИВНЫЙ СЛОЙ · ФИЧИ</text>
-  <text x="572" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Пробы ловят случайное · HIL/диффузия — намеренное</text>
-  <text x="572" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Защита от регрессий + пластичность эволюции.</text>
+  <text x="572" y="110" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">АДАПТИВНЫЙ СЛОЙ · BASELINE</text>
+  <text x="572" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Эволюция через затенение (shadowing)</text>
+  <text x="572" y="160" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Продуктовые фичи и UI · слой DoD в коде через пробы.</text>
 
   <rect x="572" y="184" width="480" height="36" rx="8" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.4"/>
-  <text x="588" y="207" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">случайно → стоп</text>
-  <text x="760" y="207" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">осознанно → HIL / диффузия</text>
+  <text x="588" y="207" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">мягкое: coexist</text>
+  <text x="748" y="207" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">жёсткое: конфликт → HITL</text>
 
-  <!-- 3 boxes inside [572..1052] width=480: 136 + 36 + 136 + 36 + 136 = 480 -->
   <rect x="572" y="240" width="136" height="52" rx="8" fill="#12182a" stroke="#7a5cff" stroke-opacity="0.45"/>
-  <text x="640" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ФИЧА</text>
-  <text x="640" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">обычная</text>
+  <text x="640" y="262" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FEATURE</text>
+  <text x="640" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">детерминизм</text>
   <line x1="708" y1="266" x2="740" y2="266" stroke="#3ddc84" stroke-width="2" marker-end="url(#cvArr)"/>
   <rect x="744" y="240" width="136" height="52" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
   <text x="812" y="262" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DoD</text>
-  <text x="812" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">feature</text>
+  <text x="812" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">подъём → Feature</text>
   <line x1="880" y1="266" x2="912" y2="266" stroke="#3ddc84" stroke-width="2" marker-end="url(#cvArr)"/>
   <rect x="916" y="240" width="136" height="52" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.55"/>
-  <text x="984" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОБА</text>
-  <text x="984" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">stable</text>
+  <text x="984" y="262" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PROBE</text>
+  <text x="984" y="280" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">сигнал</text>
 
-  <text x="572" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Случайный баг / регрессия — проба краснеет, чиним код.</text>
-  <text x="572" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Осознанная смена UI — HIL или диффузия DoD.</text>
-  <text x="572" y="384" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Слой пластичен · канон остаётся выполненным.</text>
-  <text x="572" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Кнопки можно двигать — идентичность нет.</text>
+  <text x="572" y="330" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Мягкое: сдвиг дельты → подвинуть обе стороны (coexist).</text>
+  <text x="572" y="352" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Жёсткое: HITL (затенить / не затенять / отказ от таски).</text>
+  <text x="572" y="384" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">После диффузии (верх + низ PASS) → слияние в Baseline.</text>
+  <text x="572" y="408" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Вытесненные проверки уходят в history/ для отката.</text>
 
   <!-- FOOTER -->
   <rect x="28" y="456" width="1044" height="100" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="48" y="490" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Канон: принцип сверху → функционал снизу. Адаптивный слой: защита от случайного, пластичность при намеренном.</text>
-  <text x="48" y="518" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Пробы ловят наводящие баги и регрессии. HIL / диффузия — единственный путь осознанно менять адаптивный DoD.</text>
-  <text x="48" y="542" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Оба контура с DoD; направление и режим изменения — разные.</text>
+  <text x="48" y="490" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Конфликт с Canon резолвится только архитектором сверху вниз. Адаптивный слой сводится диффузией.</text>
+  <text x="48" y="518" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Обязательный прогон старых проб Baseline на новом коде выявляет пересечения до слияния.</text>
+  <text x="48" y="542" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Обратный обход от файла к Canon строго read-only — задача снизу канон не меняет.</text>
 </svg>

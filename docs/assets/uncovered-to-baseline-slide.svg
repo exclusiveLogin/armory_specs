@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 540" width="1100" height="540">
+  <defs>
+    <linearGradient id="ubBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="ubGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#00f0ff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <marker id="ubArrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="ubArrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="ubArrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fb923c"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="540" rx="16" fill="url(#ubBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1100" height="540" rx="16" fill="url(#ubGrid)"/>
+
+  <!-- Header -->
+  <circle cx="32" cy="32" r="5.5" fill="#00f0ff"/>
+  <text x="50" y="38" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">
+    ORPHAN vs BASELINE · ДЕТЕРМИНИЗМ НА FEATURE · ПОДЪЁМ DoD → FEATURE
+  </text>
+  <text x="1068" y="38" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    Feature → DoD → Probe → Test
+  </text>
+  <line x1="24" y1="56" x2="1076" y2="56" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- LEFT: ORPHAN -->
+  <rect x="28" y="76" width="320" height="270" rx="14" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.65"/>
+  <text x="48" y="108" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">ORPHAN (НЕПРОВЕРЯЕМОЕ ТРЕБОВАНИЕ)</text>
+  <text x="48" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Не код, а требование без проб</text>
+  <text x="48" y="164" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Не формализовано в DoD, не покрыто</text>
+  <text x="48" y="184" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">пробами и не имеет воспроизводимых</text>
+  <text x="48" y="204" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">критериев проверки.</text>
+
+  <rect x="48" y="226" width="280" height="100" rx="8" fill="#120f0b" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="64" y="248" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПОЛИТИКА ВСКРЫТИЯ</text>
+  <text x="64" y="270" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Код может работать и быть полезным</text>
+  <text x="64" y="290" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Проактивно по всему репо не вскрываем</text>
+  <text x="64" y="310" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Вскрытие и DoD — только по сигналу</text>
+
+  <!-- Arrow Left -> Center -->
+  <line x1="354" y1="210" x2="394" y2="210" stroke="#00f0ff" stroke-width="2.2" marker-end="url(#ubArrCyan)"/>
+
+  <!-- CENTER: CONCRETIZATION + DETERMINISM -->
+  <rect x="400" y="76" width="320" height="270" rx="14" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.65"/>
+  <text x="420" y="108" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ДЕТЕРМИНИЗМ И СИГНАЛЫ</text>
+
+  <rect x="420" y="124" width="280" height="44" rx="8" fill="#17122b" stroke="#a78bfa" stroke-opacity="0.75"/>
+  <text x="560" y="143" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">1. FEATURE (ДЕТЕРМИНИЗМ)</text>
+  <text x="560" y="159" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">требование задаёт, что должно работать</text>
+
+  <rect x="420" y="178" width="280" height="44" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
+  <text x="560" y="197" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">2. DoD (КРИТЕРИЙ + ID)</text>
+  <text x="560" y="213" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">при сомнении обязателен подъём → Feature</text>
+
+  <rect x="420" y="232" width="280" height="44" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.75"/>
+  <text x="560" y="251" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">3. PROBE → TEST (СИГНАЛ)</text>
+  <text x="560" y="267" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">сигнал о соответствии кода (PASS / FAIL)</text>
+
+  <path d="M 688 254 L 708 254 L 708 146 L 702 146" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ubArrAmber)"/>
+  <text x="560" y="304" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">FAIL → Probe → DoD → Feature</text>
+  <text x="560" y="326" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">проверяем и код, и адекватность DoD</text>
+
+  <!-- Arrow Center -> Right -->
+  <line x1="726" y1="210" x2="766" y2="210" stroke="#3ddc84" stroke-width="2.2" marker-end="url(#ubArrGreen)"/>
+
+  <!-- RIGHT: BASELINE -->
+  <rect x="772" y="76" width="300" height="270" rx="14" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
+  <text x="792" y="108" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">BASELINE (СЛОЙ DoD В КОДЕ)</text>
+  <text x="792" y="136" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Не сам код и не слепок</text>
+  <text x="792" y="164" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Слой формализованных DoD,</text>
+  <text x="792" y="184" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">привязанный к коду через пробы</text>
+  <text x="792" y="204" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">и юнит-тесты.</text>
+
+  <rect x="792" y="226" width="260" height="100" rx="8" fill="#07130e" stroke="#3ddc84" stroke-opacity="0.45"/>
+  <text x="808" y="248" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">КАК ОБНОВЛЯЕТСЯ</text>
+  <text x="808" y="270" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• init baseline на старте</text>
+  <text x="808" y="290" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Слияние дельт после диффузии</text>
+  <text x="808" y="310" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Вытесненные пробы → history/</text>
+
+  <!-- FOOTER -->
+  <rect x="28" y="370" width="1044" height="142" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="402" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">
+    Baseline — единый актуальный слой требований (DoD) в коде, а не статический слепок.
+  </text>
+  <text x="48" y="430" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    1. Детерминизм лежит на требовании-фиче (Feature), а пробы и юнит-тесты подают сигналы о соответствии кода.
+  </text>
+  <text x="48" y="454" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    2. При сомнении в критерии обязателен подъём DoD → Feature (сам DoD может быть ошибочным).
+  </text>
+  <text x="48" y="478" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    3. Orphan (непроверяемое требование) вскрывается и переводится в Baseline только по сигналу.
+  </text>
+</svg>

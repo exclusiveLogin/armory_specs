@@ -31,7 +31,7 @@
   <!-- LEFT: OPENSPEC (x=28..538, inner cards x=48..518 w=470) -->
   <rect x="28" y="132" width="510" height="444" rx="14" fill="#181016" stroke="#f43f5e" stroke-opacity="0.55"/>
   <text x="48" y="164" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">OPENSPEC (ТЕКСТОВЫЙ SDD)</text>
-  <text x="48" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">истина в Markdown · проверяется «на глазок»</text>
+  <text x="48" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">истина в Markdown · проверяется вручную</text>
 
   <rect x="48" y="204" width="470" height="68" rx="8" fill="#24131c" stroke="#fb7185" stroke-opacity="0.4"/>
   <text x="64" y="226" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">1. В окно грузят весь Markdown-пакет</text>
@@ -42,8 +42,8 @@
 
   <rect x="48" y="290" width="470" height="68" rx="8" fill="#24131c" stroke="#fb7185" stroke-opacity="0.4"/>
   <text x="64" y="312" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">2. Широкий тест «23 февраля» мешает</text>
-  <text x="64" y="332" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Нет расщепления гранул: агент отключает</text>
-  <text x="64" y="348" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">или переписывает тест целиком → цвет и клик без защиты</text>
+  <text x="64" y="332" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Нет расщепления широкой проверки: агент</text>
+  <text x="64" y="348" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">отключает или переписывает тест целиком → цвет и клик без защиты</text>
 
   <line x1="283" y1="358" x2="283" y2="374" stroke="#fb7185" stroke-width="1.6" marker-end="url(#oaRed)"/>
 
@@ -55,7 +55,7 @@
   <line x1="283" y1="444" x2="283" y2="460" stroke="#fb7185" stroke-width="1.6" marker-end="url(#oaRed)"/>
 
   <rect x="48" y="462" width="470" height="94" rx="8" fill="#3a0a18" stroke="#f43f5e" stroke-opacity="0.7"/>
-  <text x="64" y="488" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИТОГ БЕЗ СКЕЛЕТА</text>
+  <text x="64" y="488" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИТОГ БЕЗ BASELINE И CANON</text>
   <text x="64" y="512" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• В архиве лежит текст, не живая проверка</text>
   <text x="64" y="534" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• Тихо потеряны клик баннера и инвариант входа</text>
 
@@ -67,31 +67,31 @@
   <rect x="582" y="204" width="470" height="68" rx="8" fill="#0c2820" stroke="#3ddc84" stroke-opacity="0.45"/>
   <text x="598" y="226" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">1. Import-хук → cold → warm → hot</text>
   <text x="598" y="246" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Спека OpenSpec становится таской, уточняет DoD</text>
-  <text x="598" y="262" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">через Human-in-the-loop (HIL) ещё до кода</text>
+  <text x="598" y="262" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">через Human-in-the-loop (HITL) ещё до кода</text>
 
   <line x1="817" y1="272" x2="817" y2="288" stroke="#3ddc84" stroke-width="1.6" marker-end="url(#oaGreen)"/>
 
   <rect x="582" y="290" width="470" height="68" rx="8" fill="#0c2820" stroke="#3ddc84" stroke-opacity="0.45"/>
-  <text x="598" y="312" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">2. Диффузия DoD до первой строки в src/</text>
-  <text x="598" y="332" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Дату отпускает новым пробам · цвет и клик в baseline</text>
-  <text x="598" y="348" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">→ при ударе по CANON-AUTH срабатывает жёсткий стоп</text>
+  <text x="598" y="312" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">2. Наложение слоёв DoD до первой строки в src/</text>
+  <text x="598" y="332" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Дату отпускает новым пробам · цвет и клик в Baseline</text>
+  <text x="598" y="348" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">→ при пересечении с CANON-AUTH срабатывает жёсткий стоп</text>
 
   <line x1="817" y1="358" x2="817" y2="374" stroke="#3ddc84" stroke-width="1.6" marker-end="url(#oaGreen)"/>
 
   <rect x="582" y="376" width="470" height="68" rx="8" fill="#0c2820" stroke="#3ddc84" stroke-opacity="0.45"/>
   <text x="598" y="398" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">3. На кодинге: только failures.json, assert закрыты</text>
-  <text x="598" y="418" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Красная проба — сигнал внимания, не правка теста</text>
+  <text x="598" y="418" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Упавшая проба — сигнал сбоя, не правка теста</text>
   <text x="598" y="434" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">→ после сжатия чата срез восстанавливается за секунду</text>
 
   <line x1="817" y1="444" x2="817" y2="460" stroke="#3ddc84" stroke-width="1.6" marker-end="url(#oaGreen)"/>
 
   <rect x="582" y="462" width="470" height="94" rx="8" fill="#063e2c" stroke="#10b981" stroke-opacity="0.75"/>
-  <text x="598" y="488" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИТОГ СО СКЕЛЕТОМ</text>
-  <text x="598" y="512" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• Принятое влилось в baseline · вытесненное в history/</text>
-  <text x="598" y="534" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• Export-хук обновил OpenSpec · канон и клик целы</text>
+  <text x="598" y="488" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИТОГ С BASELINE И CANON</text>
+  <text x="598" y="512" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• Принятое вошло в Baseline · вытесненное в history/</text>
+  <text x="598" y="534" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">• Export-хук обновил OpenSpec · Canon и клик целы</text>
 
   <!-- FOOTER -->
   <rect x="28" y="592" width="1044" height="68" rx="12" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="48" y="622" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Разница не в формате спеки, а в опоре на исполняемый DoD.</text>
-  <text x="48" y="644" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">OpenSpec удобно формулирует намерение. Armory превращает его в скелет, который не даёт случайно сломать продукт.</text>
+  <text x="48" y="622" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13.5" font-weight="700">Разница не в формате спецификации, а в исполняемом контуре проверок.</text>
+  <text x="48" y="644" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">OpenSpec фиксирует намерение в тексте. Armory превращает его в Baseline и Canon, защищающие код от регрессий.</text>
 </svg>

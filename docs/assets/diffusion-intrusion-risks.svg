@@ -33,12 +33,12 @@
     • Предикатный гейт до коммита
   </text>
   <text x="48" y="232" fill="#7dd3fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
-    Модель сама запускает свои гранулы
+    Модель сама запускает свои проверки
   </text>
 
   <rect x="28" y="270" width="262" height="148" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
   <text x="48" y="298" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    СРЕДЫ ДИФФУЗИИ
+    СРЕДЫ ПРОВЕРКИ (LOCAL / DOCKER / CI)
   </text>
   <rect x="48" y="314" width="222" height="24" rx="5" fill="#1e1b4b" stroke="#6366f1"/>
   <text x="159" y="330" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Local Dev (быстрый срез)</text>
@@ -70,7 +70,7 @@
   <polygon points="507,206 517,206 512,216" fill="#f59e0b"/>
 
   <rect x="354" y="218" width="316" height="54" rx="6" fill="#312e81" stroke="#818cf8"/>
-  <text x="368" y="239" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Проверка Скелета (Канона)</text>
+  <text x="368" y="239" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Проверка Canon (инварианты)</text>
   <text x="368" y="257" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Задето базовое правило? -> Нужен апрув человека</text>
 
   <rect x="354" y="282" width="316" height="54" rx="6" fill="#292524" stroke="#f59e0b"/>
@@ -79,7 +79,7 @@
 
   <rect x="354" y="346" width="316" height="54" rx="6" fill="#4c0519" stroke="#f43f5e"/>
   <text x="368" y="367" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Спорные пересечения (ширина)</text>
-  <text x="368" y="385" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">В void zone -> расщепление + strict / relaxed</text>
+  <text x="368" y="385" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">В адаптивном слое -> расщепление + strict / relaxed</text>
 
   <!-- Arrow Center -> Right -->
   <line x1="690" y1="250" x2="726" y2="250" stroke="#10b981" stroke-width="2"/>
@@ -98,7 +98,7 @@
 
   <rect x="754" y="202" width="238" height="58" rx="7" fill="#0d2e26" stroke="#34d399"/>
   <text x="768" y="223" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Импакт и объём работ</text>
-  <text x="768" y="241" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Затенённые гранулы + красные</text>
+  <text x="768" y="241" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Затенённые проверки + красные</text>
   <text x="768" y="254" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">узлы новой задачи / фикса</text>
 
   <rect x="754" y="270" width="238" height="58" rx="7" fill="#0d2e26" stroke="#34d399"/>

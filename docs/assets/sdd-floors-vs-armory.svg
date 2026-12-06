@@ -49,7 +49,7 @@
   <text x="280" y="252" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">«Прочитай и поверь»</text>
   <text x="280" y="268" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОБЕЛ: нет исполняемых контрактов</text>
   <rect x="610" y="232" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
-  <text x="760" y="260" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">слои + failures.json + диффузия DoD</text>
+  <text x="760" y="260" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">слои + failures.json + наложение DoD</text>
 
   <!-- Floor 1: Coding context -->
   <text x="44" y="318" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 1</text>

@@ -5,7 +5,10 @@
       <stop offset="100%" stop-color="#0c1018"/>
     </linearGradient>
     <marker id="gArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#fdba74"/>
+    </marker>
+    <marker id="fArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
     </marker>
   </defs>
 
@@ -13,15 +16,15 @@
 
   <circle cx="28" cy="28" r="5" fill="#7a5cff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    ТРИАДА · ОДИН ГРАФ · ТРИ СРЕЗА
+    ТРИАДА · ТРИ АЦИКЛИЧЕСКИХ СРЕЗА В ЕДИНОМ ГРАФЕ
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    одна карта · три взгляда
+    внутри среза — дерево / DAG · между срезами — граф
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
   <rect x="24" y="64" width="992" height="360" rx="14" fill="#0b111b" stroke="#7a5cff" stroke-opacity="0.45" stroke-dasharray="6 4"/>
-  <text x="44" y="90" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SHARED GRAPH · узлы связаны между срезами (таска ↔ фича ↔ дизайн)</text>
+  <text x="44" y="90" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SHARED GRAPH · перекрёстные двусторонние связи между срезами (код ↔ фичи ↔ таски)</text>
 
   <line x1="320" y1="200" x2="380" y2="200" stroke="#7a5cff" stroke-width="1.6" stroke-opacity="0.75"/>
   <line x1="320" y1="280" x2="380" y2="280" stroke="#7a5cff" stroke-width="1.6" stroke-opacity="0.75"/>
@@ -31,8 +34,8 @@
 
   <!-- Design slice -->
   <rect x="40" y="110" width="280" height="280" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
-  <text x="56" y="136" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ДИЗАЙН</text>
-  <text x="56" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">нарезка C4</text>
+  <text x="56" y="136" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · КОД И ДИЗАЙН</text>
+  <text x="56" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">дерево вложенности (C4)</text>
 
   <rect x="56" y="176" width="248" height="36" rx="5" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.45"/>
   <text x="180" y="198" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">1 · система</text>
@@ -42,47 +45,48 @@
   <text x="180" y="290" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">3 · модули / компоненты</text>
   <rect x="56" y="314" width="248" height="36" rx="5" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.3"/>
   <text x="180" y="336" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">4 · код</text>
-  <text x="180" y="372" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">узлы структуры</text>
+  <text x="180" y="372" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">строгая иерархия модулей</text>
 
-  <!-- Features slice -->
+  <!-- Features slice: DAG without cycles -->
   <rect x="380" y="110" width="280" height="280" rx="10" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.65"/>
-  <text x="396" y="136" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ФИЧИ</text>
-  <text x="396" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">тот же граф</text>
-  <text x="396" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Типичные рёбра в срезе:</text>
-  <text x="396" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">пересечения и частичные</text>
-  <text x="396" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">вхождения сценариев.</text>
+  <text x="396" y="136" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ФИЧИ И DoD</text>
+  <text x="396" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">дерево / DAG (без циклов)</text>
+  <text x="396" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Декомпозиция и переиспользование</text>
+  <text x="396" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">общих базовых фич без циклов</text>
+  <text x="396" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(например F1 и F2 опираются на F3).</text>
 
-  <circle cx="450" cy="280" r="20" fill="#0b2218" stroke="#3ddc84"/>
-  <text x="450" y="284" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F1</text>
-  <circle cx="540" cy="270" r="20" fill="#0b2218" stroke="#3ddc84"/>
-  <text x="540" y="274" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F2</text>
-  <circle cx="500" cy="340" r="20" fill="#0b2218" stroke="#3ddc84"/>
-  <text x="500" y="344" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10">F3</text>
-  <line x1="468" y1="286" x2="520" y2="276" stroke="#3ddc84" stroke-width="1.4"/>
-  <line x1="462" y1="298" x2="488" y2="324" stroke="#3ddc84" stroke-width="1.4"/>
-  <line x1="528" y1="288" x2="512" y2="322" stroke="#3ddc84" stroke-width="1.4"/>
-  <text x="520" y="372" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">рёбра пересечений</text>
+  <rect x="408" y="256" width="84" height="28" rx="6" fill="#0b2218" stroke="#3ddc84"/>
+  <text x="450" y="274" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10.5">F1</text>
+  <rect x="548" y="256" width="84" height="28" rx="6" fill="#0b2218" stroke="#3ddc84"/>
+  <text x="590" y="274" text-anchor="middle" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="10.5">F2</text>
 
-  <!-- Tasks slice -->
+  <line x1="464" y1="284" x2="504" y2="318" stroke="#3ddc84" stroke-width="1.5" marker-end="url(#fArr)"/>
+  <line x1="576" y1="284" x2="536" y2="318" stroke="#3ddc84" stroke-width="1.5" marker-end="url(#fArr)"/>
+
+  <rect x="468" y="320" width="104" height="28" rx="6" fill="#0d2a1e" stroke="#3ddc84" stroke-width="1.4"/>
+  <text x="520" y="338" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">F3 (общая)</text>
+  <text x="520" y="372" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">DAG · композиция без циклов</text>
+
+  <!-- Tasks slice: tree / DAG -->
   <rect x="720" y="110" width="276" height="280" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.65"/>
   <text x="736" y="136" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СРЕЗ · ТАСКИ</text>
-  <text x="736" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">тот же граф</text>
-  <text x="736" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Типичные рёбра в срезе:</text>
-  <text x="736" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">иерархия parent → child</text>
-  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">(частный случай рёбер).</text>
+  <text x="736" y="158" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">дерево / DAG (без циклов)</text>
+  <text x="736" y="184" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Декомпозиция parent → child</text>
+  <text x="736" y="204" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">и зависимости depends_on</text>
+  <text x="736" y="224" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">без циклических блокировок.</text>
 
-  <rect x="778" y="268" width="120" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.5"/>
-  <text x="838" y="285" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-parent</text>
-  <line x1="808" y1="294" x2="780" y2="312" stroke="#ff8a00" stroke-width="1.3" marker-end="url(#gArr)"/>
-  <line x1="868" y1="294" x2="896" y2="312" stroke="#ff8a00" stroke-width="1.3" marker-end="url(#gArr)"/>
-  <rect x="730" y="312" width="100" height="24" rx="4" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.4"/>
-  <text x="780" y="328" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child</text>
-  <rect x="846" y="312" width="100" height="24" rx="4" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.4"/>
-  <text x="896" y="328" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child</text>
-  <text x="858" y="372" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">иерархические рёбра</text>
+  <rect x="798" y="256" width="120" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.6"/>
+  <text x="858" y="273" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">T-parent</text>
+  <line x1="826" y1="282" x2="788" y2="318" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#gArr)"/>
+  <line x1="890" y1="282" x2="928" y2="318" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#gArr)"/>
+  <rect x="736" y="320" width="104" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="788" y="337" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child-1</text>
+  <rect x="876" y="320" width="104" height="26" rx="5" fill="#22180e" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="928" y="337" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">T-child-2</text>
+  <text x="858" y="372" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">иерархия и порядок выполнения</text>
 
   <rect x="24" y="444" width="992" height="92" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
-  <text x="44" y="472" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОДИН ГРАФ · ТРИ СРЕЗА</text>
-  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Мостики: таска → DoD → проба; DoD на design-якоре. Срезы — разные взгляды на один граф.</text>
-  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Дизайн нарезан C4. Якорь DoD — 1–2 узла (обычно модуль / страница).</text>
+  <text x="44" y="472" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПОЧЕМУ В ЦЕЛОМ ЭТО ГРАФ</text>
+  <text x="44" y="496" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Внутри каждого среза структура ациклична (дерево или DAG), а перекрёстные связи код ↔ таски ↔ фичи/DoD</text>
+  <text x="44" y="520" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">образуют общий граф навигации. Canon — отдельный верхний уровень над триадой со своим scope.</text>
 </svg>
