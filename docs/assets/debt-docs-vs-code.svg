@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" width="1040" height="360">
+  <defs>
+    <linearGradient id="debtBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="debtGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7a5cff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1040" height="360" rx="14" fill="url(#debtBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="360" rx="14" fill="url(#debtGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#a78bfa"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    DEBT • ДВА СЛУЧАЯ ИНИЦИАЛИЗАЦИИ
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    depth ≠ глубина · depth = debt (долг)
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Case A: docs > code -->
+  <rect x="24" y="68" width="480" height="260" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="44" y="96" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЛУЧАЙ A · DOCS &gt; CODE</text>
+  <text x="44" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Документация превышает код</text>
+
+  <!-- Visual bars: docs taller -->
+  <rect x="70" y="160" width="72" height="110" rx="6" fill="#12303a" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="106" y="220" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DOCS</text>
+  <text x="106" y="240" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">спеки · C4</text>
+
+  <text x="176" y="220" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="28" font-weight="700">&gt;</text>
+
+  <rect x="214" y="198" width="72" height="72" rx="6" fill="#101820" stroke="#8b949e" stroke-opacity="0.55"/>
+  <text x="250" y="236" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">CODE</text>
+  <text x="250" y="254" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">ещё тонкий</text>
+
+  <text x="44" y="300" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Долг: довести код до обещаний доков.</text>
+  <text x="44" y="320" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">инвариант: сначала каркас правил, потом реализация</text>
+
+  <!-- Case B: code > docs -->
+  <rect x="536" y="68" width="480" height="260" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55"/>
+  <text x="556" y="96" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЛУЧАЙ B · CODE &gt; DOCS</text>
+  <text x="556" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="700">Код превышает документацию</text>
+
+  <rect x="582" y="198" width="72" height="72" rx="6" fill="#1a140e" stroke="#8b949e" stroke-opacity="0.55"/>
+  <text x="618" y="236" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DOCS</text>
+  <text x="618" y="254" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">дыры · void</text>
+
+  <text x="688" y="220" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="28" font-weight="700">&lt;</text>
+
+  <rect x="726" y="160" width="72" height="110" rx="6" fill="#2a1a0c" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="762" y="220" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">CODE</text>
+  <text x="762" y="240" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">legacy as-is</text>
+
+  <text x="556" y="300" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Долг: вытащить правила из кода в артефакты.</text>
+  <text x="556" y="320" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">инвариант: код &gt; доки → вопрос человеку → канон</text>
+</svg>

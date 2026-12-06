@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 520" width="1040" height="520">
+  <defs>
+    <linearGradient id="vsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="vsGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ff2d7a" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1040" height="520" rx="14" fill="url(#vsBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1040" height="520" rx="14" fill="url(#vsGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#ff6ca2"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    ТЕКСТОВЫЙ SDD vs ARMORY • ЭТАЖИ И ПРОЁБЫ
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    OpenSpec / Spec Kit / BMAD · context rot
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Column headers -->
+  <text x="280" y="74" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ТЕКСТОВЫЙ SDD</text>
+  <text x="760" y="74" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ARMORY</text>
+
+  <!-- Floor 4: Intent -->
+  <text x="44" y="108" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 4</text>
+  <text x="44" y="124" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Намерение</text>
+  <rect x="130" y="92" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.45"/>
+  <text x="280" y="120" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Markdown PRD / spec.md — ок</text>
+  <rect x="610" y="92" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.45"/>
+  <text x="760" y="120" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">proposal / cold→warm→hot — ок</text>
+
+  <!-- Floor 3: Structure -->
+  <text x="44" y="178" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 3</text>
+  <text x="44" y="194" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Структура</text>
+  <rect x="130" y="162" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="280" y="182" text-anchor="middle" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Чеклисты и проза</text>
+  <text x="280" y="198" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОЁБ: нет ID-DoD графа</text>
+  <rect x="610" y="162" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.45"/>
+  <text x="760" y="190" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">триада + ID-DoD + карта связей</text>
+
+  <!-- Floor 2: Verification -->
+  <text x="44" y="248" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 2</text>
+  <text x="44" y="264" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Проверка</text>
+  <rect x="130" y="232" width="300" height="48" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.55"/>
+  <text x="280" y="252" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">«Прочитай и поверь»</text>
+  <text x="280" y="268" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10">ПРОЁБ: нет исполняемых контрактов</text>
+  <rect x="610" y="232" width="300" height="48" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.55"/>
+  <text x="760" y="260" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">слои + failures.json + диффузия DoD</text>
+
+  <!-- Floor 1: Coding context -->
+  <text x="44" y="318" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ЭТАЖ 1</text>
+  <text x="44" y="334" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Контекст</text>
+  <rect x="130" y="302" width="300" height="64" rx="8" fill="#2a1018" stroke="#ff2d7a" stroke-opacity="0.7"/>
+  <text x="280" y="326" text-anchor="middle" fill="#ffe4e6" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">CONTEXT ROT</text>
+  <text x="280" y="346" text-anchor="middle" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">README + спеки + логи → окно лопнуло</text>
+  <rect x="610" y="302" width="300" height="64" rx="8" fill="#062e24" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="760" y="326" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700">ТОЛЬКО FAILURES</text>
+  <text x="760" y="346" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">мета + красные тесты + codemode</text>
+
+  <!-- Why rot -->
+  <rect x="24" y="388" width="992" height="108" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="44" y="418" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПОЧЕМУ ТЕКСТОВЫЙ SDD ПЕРЕПОЛНЯЕТ КОНТЕКСТ</text>
+  <text x="44" y="444" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Каждый шаг снова тащит прозу: constitution, spec, design, tasks, зелёные логи.</text>
+  <text x="44" y="466" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Модель держит «всё сразу», теряет середину окна и начинает додумывать — это и есть context rot.</text>
+  <text x="44" y="488" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Armory держит истину на диске в проверках; в окно поднимается только то, на чём сейчас фокус внимания.</text>
+</svg>
