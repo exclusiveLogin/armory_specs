@@ -85,7 +85,7 @@
     ГЕЙТ В РЕЛИЗ:
   </text>
   <text x="58" y="408" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
-    нет конфликтов + подтверждён Blast Impact
+    нет конфликтов + подтверждён Blast Radius
   </text>
 
   <!-- Arrow 2 -> 3 -->
@@ -111,7 +111,7 @@
     ГЕЙТ В COMPLETE:
   </text>
   <text x="400" y="408" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
-    100% зелёный каскад по всем активным слоям
+    Все тесты задачи и оставшийся stable зелёные
   </text>
 
   <!-- Arrow 3 -> 4 -->

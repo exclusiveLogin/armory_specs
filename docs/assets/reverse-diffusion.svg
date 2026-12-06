@@ -26,7 +26,7 @@
 
   <rect x="48" y="192" width="268" height="46" rx="6" fill="#292524" stroke="#f59e0b" stroke-dasharray="4 3"/>
   <text x="182" y="212" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_login [SHADOW]</text>
-  <text x="182" y="228" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Затенён (Blast Impact)</text>
+  <text x="182" y="228" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Заменён (Blast Radius)</text>
 
   <rect x="48" y="254" width="268" height="42" rx="6" fill="#064e3b" stroke="#34d399"/>
   <text x="182" y="279" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_cart [GREEN]</text>
@@ -35,7 +35,7 @@
     Код не правлен. На слое stable всё зелёное;
   </text>
   <text x="48" y="340" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    на слое plan виден точный объём и blast.
+    на слое plan виден объём и blast radius.
   </text>
 
   <!-- Arrow 1 -> 2 -->
@@ -45,7 +45,7 @@
   <!-- Step 2: Release -->
   <rect x="366" y="84" width="308" height="276" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="386" y="112" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    2. РЕЛИЗ (Зелёный каскад)
+    2. РЕЛИЗ (Правка кода)
   </text>
   <rect x="386" y="130" width="268" height="46" rx="6" fill="#064e3b" stroke="#34d399"/>
   <text x="520" y="150" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">plan: T2_login [GREEN]</text>
@@ -62,7 +62,7 @@
     В контекст модели шли только падения.
   </text>
   <text x="386" y="340" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Условие гейта: 100% зелёный активный набор.
+    Условие перехода: весь активный набор зелёный.
   </text>
 
   <!-- Arrow 2 -> 3 -->

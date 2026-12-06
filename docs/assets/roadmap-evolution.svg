@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 416" width="1080" height="416">
+  <defs>
+    <linearGradient id="bgRM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="416" rx="14" fill="url(#bgRM)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="540" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Дорожная карта: от принципов на полигоне к самостоятельному продукту
+  </text>
+  <text x="540" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Оснастка не конструируется «из вакуума» — каждый механизм сначала доказывает устойчивость в реальных прогонах
+  </text>
+
+  <!-- Timeline bar -->
+  <line x1="150" y1="98" x2="410" y2="98" stroke="#10b981" stroke-width="2.5"/>
+  <line x1="410" y1="98" x2="930" y2="98" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Node 1 (Active) -->
+  <circle cx="150" cy="98" r="15" fill="#064e3b" stroke="#10b981" stroke-width="2"/>
+  <text x="150" y="102" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">01</text>
+
+  <!-- Node 2 -->
+  <circle cx="410" cy="98" r="15" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="410" y="102" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">02</text>
+
+  <!-- Node 3 -->
+  <circle cx="670" cy="98" r="15" fill="#0f172a" stroke="#818cf8" stroke-width="1.8"/>
+  <text x="670" y="102" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">03</text>
+
+  <!-- Node 4 -->
+  <circle cx="930" cy="98" r="15" fill="#0f172a" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="930" y="102" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">04</text>
+
+  <!-- Card 1: Current state in quantum_ai_benchmark -->
+  <rect x="28" y="128" width="244" height="218" rx="12" fill="#062e24" stroke="#10b981" stroke-width="2"/>
+  <rect x="44" y="144" width="112" height="22" rx="6" fill="#064e3b" stroke="#10b981"/>
+  <text x="100" y="159" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">СЕЙЧАС ЗДЕСЬ</text>
+
+  <text x="44" y="190" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Обкатка на полигоне
+  </text>
+  <text x="44" y="208" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    quantum_ai_benchmark
+  </text>
+  <text x="44" y="234" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Принципы распределены по стенду</text>
+  <text x="44" y="254" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Раздельные роли и канон ТЗ</text>
+  <text x="44" y="274" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Детерминированные проверки</text>
+  <text x="44" y="294" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Отсев лишней церемонии</text>
+  <text x="44" y="326" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: стабильность оснастки</text>
+
+  <!-- Card 2: Schemas -->
+  <rect x="288" y="128" width="244" height="218" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="304" y="144" width="82" height="22" rx="6" fill="#0c4a6e" stroke="#38bdf8"/>
+  <text x="345" y="159" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ШАГ 2</text>
+
+  <text x="304" y="190" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Контракты .armory/
+  </text>
+  <text x="304" y="208" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    JSON-схемы и форматы
+  </text>
+  <text x="304" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• meta.json и resolutionMode</text>
+  <text x="304" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Карта C4 и узлы Канона</text>
+  <text x="304" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• coverage-map.json</text>
+  <text x="304" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Формат failures.json и history/</text>
+  <text x="304" y="326" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: единый машинный формат</text>
+
+  <!-- Card 3: Codemode Engine -->
+  <rect x="548" y="128" width="244" height="218" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <rect x="564" y="144" width="82" height="22" rx="6" fill="#1e1b4b" stroke="#818cf8"/>
+  <text x="605" y="159" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ШАГ 3</text>
+
+  <text x="564" y="190" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Ядро codemode/
+  </text>
+  <text x="564" y="208" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Расчёт слоёв и прогоны
+  </text>
+  <text x="564" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Диффузия и поиск перекрытий</text>
+  <text x="564" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Гейт Скелета и перенарезка</text>
+  <text x="564" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Спуск в stable/ и архив</text>
+  <text x="564" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Запуск в local / Docker / CI</text>
+  <text x="564" y="326" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: автономная механика</text>
+
+  <!-- Card 4: Standalone Product -->
+  <rect x="808" y="128" width="244" height="218" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="824" y="144" width="128" height="22" rx="6" fill="#422006" stroke="#f59e0b"/>
+  <text x="888" y="159" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ЦЕЛЕВОЙ ПРОДУКТ</text>
+
+  <text x="824" y="190" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">
+    Пакет для агентов
+  </text>
+  <text x="824" y="208" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    Надстройка поверх пайплайнов
+  </text>
+  <text x="824" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Скиллы: Cursor, Claude, OpenCode</text>
+  <text x="824" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Адаптер для Hermes и CLI</text>
+  <text x="824" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Совместимость с OpenSpec / Spec Kit</text>
+  <text x="824" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Подключение за 1 команду init</text>
+  <text x="824" y="326" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: переносимость в любой репо</text>
+
+  <!-- Bottom note -->
+  <rect x="28" y="362" width="1024" height="36" rx="8" fill="#0f172a" stroke="#334155"/>
+  <text x="540" y="384" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Принцип эволюции: сначала проверка каждой механики на реальных прогонах моделей, затем упаковка в готовый продукт.
+  </text>
+</svg>
