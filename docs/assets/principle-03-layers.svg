@@ -27,7 +27,7 @@
 
   <rect x="748" y="18" width="194" height="100" rx="9" fill="#062e24" stroke="#10b981" stroke-opacity="0.75"/>
   <text x="764" y="42" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">РЕЗУЛЬТАТ</text>
-  <text x="764" y="65" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Точный Blast Impact</text>
+  <text x="764" y="65" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Точный Blast Radius</text>
   <text x="764" y="84" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Видна цена задачи до</text>
   <text x="764" y="102" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">первой правки кода</text>
 </svg>

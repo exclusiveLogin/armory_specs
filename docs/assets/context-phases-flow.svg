@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 270" width="1040" height="270">
+  <defs>
+    <linearGradient id="bgCP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="270" rx="14" fill="url(#bgCP)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="17" font-weight="700">
+    Что попадает в контекстное окно на каждом этапе
+  </text>
+  <text x="520" y="54" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    На каждом шаге агент видит ровно то, что нужно для текущей задачи — и ничего лишнего
+  </text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="76" width="222" height="124" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="40" y="102" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1. ЗНАКОМСТВО</text>
+  <text x="40" y="125" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Корневой README</text>
+  <text x="40" y="144" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Список зависимостей</text>
+  <text x="40" y="163" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Инструменты сборки</text>
+  <rect x="40" y="174" width="190" height="18" rx="4" fill="#0c4a6e"/>
+  <text x="135" y="187" text-anchor="middle" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="10">Вопрос: готовить ли проект?</text>
+
+  <line x1="250" y1="138" x2="274" y2="138" stroke="#38bdf8" stroke-width="2"/>
+  <polygon points="270,133 280,138 270,143" fill="#38bdf8"/>
+
+  <!-- Step 2 -->
+  <rect x="282" y="76" width="222" height="124" rx="10" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="298" y="102" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2. РАЗБОР ПРОЕКТА</text>
+  <text x="298" y="125" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• 1 субагент = 1 часть C4</text>
+  <text x="298" y="144" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Сброс фактов в карту</text>
+  <text x="298" y="163" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Изолированные окна</text>
+  <rect x="298" y="174" width="190" height="18" rx="4" fill="#1e1b4b"/>
+  <text x="393" y="187" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10">Код не копится в одном чате</text>
+
+  <line x1="508" y1="138" x2="532" y2="138" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="528,133 538,138 528,143" fill="#818cf8"/>
+
+  <!-- Step 3 -->
+  <rect x="540" y="76" width="222" height="124" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="556" y="102" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">3. ПОДГОТОВКА ЗАДАЧИ</text>
+  <text x="556" y="125" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Только задетый узел</text>
+  <text x="556" y="144" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Смежные проверки</text>
+  <text x="556" y="163" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Запись падающих тестов</text>
+  <rect x="556" y="174" width="190" height="18" rx="4" fill="#422006"/>
+  <text x="651" y="187" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">Нарезка тестов до кода</text>
+
+  <line x1="766" y1="138" x2="790" y2="138" stroke="#10b981" stroke-width="2"/>
+  <polygon points="786,133 796,138 786,143" fill="#10b981"/>
+
+  <!-- Step 4 -->
+  <rect x="798" y="76" width="218" height="124" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.8"/>
+  <text x="814" y="102" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">4. РАБОТА НАД КОДОМ</text>
+  <text x="814" y="125" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Мета задачи (meta.json)</text>
+  <text x="814" y="144" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Список падений (failures)</text>
+  <text x="814" y="163" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Скрипты запуска проверок</text>
+  <rect x="814" y="174" width="186" height="18" rx="4" fill="#064e3b"/>
+  <text x="907" y="187" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">0% прозы и зелёных логов</text>
+
+  <!-- Bottom note -->
+  <rect x="24" y="216" width="992" height="36" rx="8" fill="#111827" stroke="#334155"/>
+  <text x="520" y="238" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Главный эффект: к моменту правки кода в окне модели нет лишнего текста — только точный список того, что ещё не прошло.
+  </text>
+</svg>

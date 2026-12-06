@@ -9,10 +9,10 @@
   <rect width="1040" height="500" rx="14" fill="url(#bgDI)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Диффузионное вдавливание требования, оценка рисков и многосредовой запуск
+    Примерка нового изменения к текущим тестам и оценка рисков
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Модель в любой момент вдавливает гранулы новой задачи или фикса между договорами и мгновенно выявляет риски
+    Модель в любой момент прогоняет тесты задачи или фикса поверх действующих правил и сразу видит риски
   </text>
 
   <!-- Left: Triggers + Environments -->
@@ -54,32 +54,32 @@
   <!-- Center: Intrusion into Matrix -->
   <rect x="334" y="84" width="356" height="334" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="354" y="112" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    ДИФФУЗИОННОЕ ВДАВЛИВАНИЕ
+    НАЛОЖЕНИЕ НА ТЕКУЩИЕ ТЕСТЫ
   </text>
   <text x="354" y="132" fill="#e5e7eb" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Новое требование проникает в матрицу договоров
+    Новые тесты проверяются поверх действующих правил
   </text>
 
   <!-- Intrusion wedge -->
   <rect x="354" y="148" width="316" height="44" rx="6" fill="#422006" stroke="#f59e0b"/>
   <text x="512" y="168" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Новое требование / Фикс [PROBE]</text>
-  <text x="512" y="183" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Вдавливается в карту полурешёток покрытия</text>
+  <text x="512" y="183" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Наложение на карту покрытия</text>
 
   <!-- Three probe targets -->
   <line x1="512" y1="192" x2="512" y2="210" stroke="#f59e0b" stroke-width="1.8"/>
   <polygon points="507,206 517,206 512,216" fill="#f59e0b"/>
 
   <rect x="354" y="218" width="316" height="54" rx="6" fill="#312e81" stroke="#818cf8"/>
-  <text x="368" y="239" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Зондирование Канона (Скелета)</text>
-  <text x="368" y="257" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Задет защищённый инвариант? -> Нужен Spec Approval</text>
+  <text x="368" y="239" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Проверка Скелета (Канона)</text>
+  <text x="368" y="257" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Задето базовое правило? -> Нужен апрув человека</text>
 
   <rect x="354" y="282" width="316" height="54" rx="6" fill="#292524" stroke="#f59e0b"/>
-  <text x="368" y="303" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Зондирование смежных контрактов</text>
-  <text x="368" y="321" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Полное поглощение гранул -> Затенение (Blast)</text>
+  <text x="368" y="303" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Проверка соседних тестов</text>
+  <text x="368" y="321" fill="#fcd34d" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Полное перекрытие -> Замена в отчёте (Blast)</text>
 
   <rect x="354" y="346" width="316" height="54" rx="6" fill="#4c0519" stroke="#f43f5e"/>
-  <text x="368" y="367" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Проверка полурешётки на конфликты</text>
-  <text x="368" y="385" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Частичное перекрытие без грани -> Блок диффузии</text>
+  <text x="368" y="367" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">3. Спорные пересечения (ширина)</text>
+  <text x="368" y="385" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">В void zone -> расщепление + strict / relaxed</text>
 
   <!-- Arrow Center -> Right -->
   <line x1="690" y1="250" x2="726" y2="250" stroke="#10b981" stroke-width="2"/>

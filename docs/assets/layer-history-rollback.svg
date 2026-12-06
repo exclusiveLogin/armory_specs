@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 310" width="1040" height="310">
+  <defs>
+    <linearGradient id="bgLH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1040" height="310" rx="14" fill="url(#bgLH)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="520" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="17.5" font-weight="700">
+    Эволюция слоёв и архив для быстрого отката (роллбека)
+  </text>
+  <text x="520" y="54" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Вытесненные старые тесты не удаляются — они уходят в history/, чтобы прошлую версию контракта можно было вернуть за секунду
+  </text>
+
+  <!-- R0: baseline -->
+  <rect x="24" y="78" width="206" height="148" rx="10" fill="#111827" stroke="#64748b" stroke-width="1.5"/>
+  <text x="40" y="104" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">R0: BASELINE</text>
+  <text x="40" y="124" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Стартовый срез кода</text>
+  <rect x="40" y="140" width="174" height="30" rx="5" fill="#1e293b" stroke="#475569"/>
+  <text x="127" y="159" text-anchor="middle" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Как работало до Armory</text>
+  <text x="40" y="198" fill="#64748b" font-family="ui-monospace, Consolas, monospace" font-size="10">Только чтение (read-only)</text>
+
+  <line x1="234" y1="152" x2="262" y2="152" stroke="#64748b" stroke-width="2"/>
+  <polygon points="258,147 268,152 258,157" fill="#64748b"/>
+
+  <!-- R1: stable -->
+  <rect x="270" y="78" width="220" height="148" rx="10" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <text x="286" y="104" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">R1: STABLE</text>
+  <rect x="286" y="118" width="188" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="380" y="134" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11">T1_login [GREEN]</text>
+  <rect x="286" y="148" width="188" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="380" y="164" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11">T1_cart [GREEN]</text>
+  <rect x="286" y="178" width="188" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="380" y="194" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11">T1_audit [GREEN]</text>
+
+  <line x1="494" y1="152" x2="526" y2="152" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="522,147 532,152 522,157" fill="#818cf8"/>
+  <text x="510" y="140" text-anchor="middle" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">План</text>
+
+  <!-- R2: plan -->
+  <rect x="534" y="78" width="228" height="148" rx="10" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.5"/>
+  <text x="550" y="104" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">R2: PLAN (delta-oauth)</text>
+  <rect x="550" y="118" width="196" height="32" rx="5" fill="#7f1d1d" stroke="#f87171"/>
+  <text x="648" y="133" text-anchor="middle" fill="#fee2e2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T2_login [RED]</text>
+  <text x="648" y="146" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">заменяет T1_login</text>
+
+  <rect x="550" y="156" width="196" height="24" rx="5" fill="#7f1d1d" stroke="#f87171"/>
+  <text x="648" y="172" text-anchor="middle" fill="#fee2e2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T2_oauth [RED]</text>
+
+  <rect x="550" y="186" width="196" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="648" y="202" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T1_cart + T1_audit [GREEN]</text>
+
+  <line x1="766" y1="152" x2="798" y2="152" stroke="#10b981" stroke-width="2"/>
+  <polygon points="794,147 804,152 794,157" fill="#10b981"/>
+  <text x="782" y="140" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Готово</text>
+
+  <!-- R3: new stable -->
+  <rect x="806" y="78" width="210" height="148" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.8"/>
+  <text x="822" y="104" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">R3: НОВЫЙ STABLE</text>
+  <rect x="822" y="118" width="178" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="911" y="134" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T2_login [GREEN]</text>
+  <rect x="822" y="148" width="178" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="911" y="164" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T2_oauth [GREEN]</text>
+  <rect x="822" y="178" width="178" height="24" rx="5" fill="#064e3b" stroke="#34d399"/>
+  <text x="911" y="194" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="10.5">T1_cart + T1_audit [GREEN]</text>
+
+  <!-- Rollback archive strip -->
+  <rect x="24" y="242" width="992" height="48" rx="8" fill="#291b09" stroke="#f59e0b" stroke-opacity="0.7"/>
+  <text x="42" y="264" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+    contracts/history/ (архив для роллбека):
+  </text>
+  <text x="352" y="264" fill="#fef3c7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    T1_login снят с активного прогона R3 и сохранён в истории.
+  </text>
+  <text x="42" y="281" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    При откате релиза прежний контракт поднимается из history/ без повторного написания тестов.
+  </text>
+</svg>
