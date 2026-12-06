@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420">
+  <defs>
+    <linearGradient id="svBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="voidHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#ff8a00" stroke-opacity="0.25" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="1040" height="420" rx="14" fill="url(#svBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
+    СКЕЛЕТ · VOID · МЯСО
+  </text>
+  <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    канон = контуры · мясо в полостях
+  </text>
+  <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Left: bare skeleton with voids -->
+  <rect x="28" y="68" width="480" height="280" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.45"/>
+  <text x="48" y="96" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1 · КАНОН = СКЕЛЕТ</text>
+  <text x="48" y="118" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Контуры и структуры. Между ними — пустоты (void).</text>
+
+  <!-- Rib cage / frame metaphor -->
+  <rect x="80" y="150" width="360" height="160" rx="8" fill="none" stroke="#00f0ff" stroke-width="3"/>
+  <!-- vertical bones -->
+  <rect x="140" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="253" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="366" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <!-- horizontal bones -->
+  <rect x="80" y="190" width="360" height="12" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="80" y="250" width="360" height="12" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+
+  <!-- void labels in cavities -->
+  <rect x="100" y="168" width="32" height="16" fill="url(#voidHatch)" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="168" y="180" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">void</text>
+  <rect x="174" y="210" width="70" height="32" fill="url(#voidHatch)" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="209" y="230" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">void</text>
+  <rect x="280" y="268" width="70" height="32" fill="url(#voidHatch)" stroke="#ff8a00" stroke-opacity="0.45"/>
+  <text x="315" y="288" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">void</text>
+  <text x="268" y="330" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">полости между структурами канона</text>
+
+  <!-- Right: meat growing into voids -->
+  <rect x="532" y="68" width="480" height="280" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="552" y="96" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2 · МЯСО НАРАСТАЕТ В VOID</text>
+  <text x="552" y="118" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Контент, код, детали заполняют полости — скелет держит.</text>
+
+  <rect x="584" y="150" width="360" height="160" rx="8" fill="none" stroke="#00f0ff" stroke-width="3"/>
+  <rect x="644" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="757" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="870" y="150" width="14" height="160" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="584" y="190" width="360" height="12" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+  <rect x="584" y="250" width="360" height="12" fill="#0b1a22" stroke="#00f0ff" stroke-width="2"/>
+
+  <!-- meat fills -->
+  <rect x="600" y="164" width="40" height="24" rx="3" fill="#14532d" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <rect x="662" y="164" width="90" height="24" rx="3" fill="#166534" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <rect x="778" y="164" width="88" height="24" rx="3" fill="#14532d" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <rect x="600" y="206" width="40" height="40" rx="3" fill="#15803d" stroke="#3ddc84" stroke-opacity="0.65"/>
+  <rect x="662" y="206" width="90" height="40" rx="3" fill="#16a34a" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <rect x="778" y="206" width="88" height="40" rx="3" fill="#15803d" stroke="#3ddc84" stroke-opacity="0.65"/>
+  <rect x="600" y="266" width="40" height="40" rx="3" fill="#166534" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <rect x="662" y="266" width="90" height="40" rx="3" fill="#14532d" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <rect x="778" y="266" width="88" height="40" rx="3" fill="#16a34a" stroke="#3ddc84" stroke-opacity="0.7"/>
+
+  <text x="707" y="228" text-anchor="middle" fill="#dcfce7" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">мясо</text>
+  <text x="772" y="330" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">скелет не меняется · заполняется void</text>
+
+  <!-- bottom legend strip -->
+  <rect x="28" y="364" width="984" height="40" rx="8" fill="#0b111b" stroke="#1e2a3b"/>
+  <rect x="48" y="376" width="18" height="14" fill="none" stroke="#00f0ff" stroke-width="2"/>
+  <text x="74" y="388" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11">скелет = контуры канона</text>
+  <rect x="320" y="376" width="18" height="14" fill="url(#voidHatch)" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="346" y="388" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11">void = полость между ними</text>
+  <rect x="620" y="376" width="18" height="14" fill="#16a34a" stroke="#3ddc84"/>
+  <text x="646" y="388" fill="#86efac" font-family="ui-monospace, Consolas, monospace" font-size="11">мясо = код / контент / детали в void</text>
+</svg>
