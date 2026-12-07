@@ -9,7 +9,7 @@
   <rect width="1040" height="540" rx="14" fill="url(#bgGW)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Ширина гранулы и разрешение конфликта полурешётки: пример «23 февраля → 8 марта»
+    Расщепление широкой проверки и разрешение перекрытий: пример «23 февраля → 8 марта»
   </text>
   <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
     На этапе проектирования (plan) перенарезаются тесты плана; код продукта меняется только на реализации
@@ -18,11 +18,11 @@
   <!-- Step 1: Granule width mismatch -->
   <rect x="28" y="82" width="470" height="142" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="46" y="108" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
-    1. РАЗНАЯ ШИРИНА ГРАНУЛ (КОНФЛИКТ ПЕРЕКРЫТИЯ)
+    1. РАЗНАЯ ШИРИНА ПРОВЕРОК (ЧАСТИЧНОЕ ПЕРЕКРЫТИЕ)
   </text>
 
   <rect x="46" y="122" width="434" height="38" rx="6" fill="#1e293b" stroke="#64748b"/>
-  <text x="60" y="145" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">STABLE (широкий):</text>
+  <text x="60" y="145" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">BASELINE (широкий):</text>
   <text x="206" y="145" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">[ баннер: "23 февраля" целиком ]</text>
 
   <rect x="46" y="170" width="210" height="38" rx="6" fill="#1e1b4b" stroke="#818cf8"/>
@@ -38,16 +38,16 @@
   <!-- Step 2: Check Canon first -->
   <rect x="540" y="82" width="472" height="142" rx="12" fill="#111827" stroke="#818cf8" stroke-width="1.5"/>
   <text x="558" y="108" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
-    2. ОБРАЩЕНИЕ К КАНОНУ (СКЕЛЕТ vs VOID ZONE)
+    2. ПРОВЕРКА CANON (CANON vs АДАПТИВНЫЙ СЛОЙ)
   </text>
 
   <rect x="558" y="122" width="436" height="42" rx="6" fill="#4c0519" stroke="#f43f5e"/>
-  <text x="572" y="140" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Задет Скелет (принцип продукта):</text>
+  <text x="572" y="140" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Задет Canon (верхний инвариант):</text>
   <text x="572" y="156" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Нисходящий стоп → правится задача или Spec Amendment</text>
 
   <rect x="558" y="172" width="436" height="42" rx="6" fill="#062e24" stroke="#10b981"/>
-  <text x="572" y="190" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Void Zone (на адаптивном слое):</text>
-  <text x="572" y="206" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Канон не нарушен → перенарезаем гранулы в плане</text>
+  <text x="572" y="190" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Адаптивный слой (вне Canon):</text>
+  <text x="572" y="206" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Canon не нарушен → расщепляем проверку в плане</text>
 
   <!-- Arrow Step 2 -> Step 3 -->
   <line x1="776" y1="224" x2="776" y2="254" stroke="#10b981" stroke-width="2"/>
@@ -62,15 +62,15 @@
   <rect x="48" y="304" width="290" height="68" rx="8" fill="#1e293b" stroke="#64748b"/>
   <text x="64" y="326" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Неперекрытая часть (остаток)</text>
   <text x="64" y="344" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Например, стиль или клик по баннеру</text>
-  <text x="64" y="360" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">→ остаётся под защитой stable</text>
+  <text x="64" y="360" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">→ остаётся под защитой Baseline</text>
 
   <line x1="344" y1="338" x2="380" y2="338" stroke="#38bdf8" stroke-width="2"/>
   <polygon points="376,333 386,338 376,343" fill="#38bdf8"/>
 
   <rect x="390" y="304" width="290" height="68" rx="8" fill="#1e1b4b" stroke="#818cf8"/>
   <text x="406" y="326" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Перенарезка (на этапе plan)</text>
-  <text x="406" y="344" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Старая гранула отпускает текст даты,</text>
-  <text x="406" y="360" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">а новые гранулы забирают "8" и "марта"</text>
+  <text x="406" y="344" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Старая проверка отпускает текст даты,</text>
+  <text x="406" y="360" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">а новые проверки забирают "8" и "марта"</text>
 
   <line x1="686" y1="338" x2="722" y2="338" stroke="#10b981" stroke-width="2"/>
   <polygon points="718,333 728,338 718,343" fill="#10b981"/>
@@ -89,13 +89,13 @@
 
   <rect x="364" y="408" width="320" height="104" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="382" y="434" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">РЕЖИМ RELAXED</text>
-  <text x="382" y="456" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">В void zone (без риска Канону)</text>
+  <text x="382" y="456" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">В адаптивном слое (вне Canon)</text>
   <text x="382" y="474" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">конфликт разрешается явно, но</text>
   <text x="382" y="492" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">с обязательным предупреждением.</text>
 
   <rect x="700" y="408" width="312" height="104" rx="10" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
   <text x="718" y="434" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">СХЛОПЫВАНИЕ И РОЛЛБЕК</text>
-  <text x="718" y="456" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Новые гранулы → новый stable.</text>
-  <text x="718" y="474" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Вытесненная гранула («23 февраля»)</text>
+  <text x="718" y="456" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Новые проверки → Baseline.</text>
+  <text x="718" y="474" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Вытесненная проверка («23 февраля»)</text>
   <text x="718" y="492" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">уходит в архив для роллбека.</text>
 </svg>

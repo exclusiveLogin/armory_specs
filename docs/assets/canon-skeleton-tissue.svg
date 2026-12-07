@@ -13,10 +13,10 @@
   <rect width="1060" height="540" rx="14" fill="url(#bgCS)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="530" y="36" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Канон (каркас) и адаптивные фичи: как формируется несущий каркас
+    Canon и адаптивные фичи: как формируется верхний уровень инвариантов
   </text>
   <text x="530" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    baseline — опоры фича→DoD→проба (растёт при accept). Канон — несущие правила рядом; спускается сверху вниз.
+    Baseline — слой DoD в коде (растёт при accept). Canon — верхние правила; мутирует сверху вниз.
   </text>
 
   <!-- Left: Baseline init state vs Docs dump -->
@@ -25,7 +25,7 @@
     ШАГ 0: BASELINE ≠ КАНОН
   </text>
   <text x="48" y="132" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
-    Стартовые опоры + orphans (без проб)
+    Стартовый Baseline + непокрытые сценарии (uncovered)
   </text>
 
   <rect x="48" y="148" width="236" height="66" rx="7" fill="#1e293b" stroke="#64748b"/>
@@ -34,15 +34,15 @@
   <text x="62" y="203" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">чтобы не сломать существующее</text>
 
   <rect x="48" y="228" width="236" height="66" rx="7" fill="#1e293b" stroke="#475569"/>
-  <text x="62" y="250" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Почему это ещё не Скелет?</text>
-  <text x="62" y="268" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Orphan — сценарий без проб:</text>
+  <text x="62" y="250" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Почему это ещё не Canon?</text>
+  <text x="62" y="268" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Uncovered — сценарий без проб:</text>
   <text x="62" y="283" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">нет метрики «стало лучше/хуже»</text>
 
   <!-- Arrow to separate Canon mode -->
   <rect x="48" y="310" width="236" height="100" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.4"/>
   <text x="62" y="334" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ОТДЕЛЬНЫЙ РЕЖИМ КАНОНА</text>
   <text x="62" y="354" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">Рядом с baseline выделяются</text>
-  <text x="62" y="370" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">несущие правила (как DoD в</text>
+  <text x="62" y="370" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">верхние правила (как DoD в</text>
   <text x="62" y="386" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">quantum_ai_benchmark) с кодами</text>
   <text x="62" y="401" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10.5">CANON-01, CANON-02 ...</text>
 
@@ -58,13 +58,13 @@
   <!-- Right: Canon Skeleton + Adaptive Tissue -->
   <rect x="336" y="84" width="696" height="428" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="356" y="112" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">
-    АРХИТЕКТУРА: КАРКАС КАНОНА + АДАПТИВНЫЙ СЛОЙ
+    АРХИТЕКТУРА: CANON + АДАПТИВНЫЙ СЛОЙ
   </text>
 
   <!-- Inner Core: Structural Canon -->
   <rect x="356" y="130" width="400" height="364" rx="10" fill="url(#canonCore)" stroke="#818cf8" stroke-width="1.8"/>
   <text x="374" y="156" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    СКЕЛЕТ / ЛОНЖЕРОНЫ (КАНОН)
+    CANON (ВЕРХНИЙ УРОВЕНЬ)
   </text>
   <text x="374" y="175" fill="#a5b4fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
     Слоистый набор кодированных требований и root-тестов
@@ -101,7 +101,7 @@
       либо человек явно утверждает правку Канона.
   </text>
   <text x="390" y="458" fill="#a5b4fc" font-family="ui-monospace, Consolas, monospace" font-size="9.5">
-    Слой нарастает на каркасе, не наоборот.
+    Адаптивный слой опирается на Canon, не наоборот.
   </text>
 
   <!-- Outer Shell: Adaptive Feature Tissue -->
@@ -110,25 +110,25 @@
     АДАПТИВНЫЙ СЛОЙ (ФИЧИ)
   </text>
   <text x="790" y="175" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">
-    Обычные фичи вокруг (void zone)
+    Обычные фичи (адаптивный слой)
   </text>
 
   <rect x="790" y="192" width="206" height="72" rx="6" fill="#0d2e26" stroke="#34d399"/>
   <text x="802" y="212" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Свободная эволюция</text>
   <text x="802" y="229" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Тексты, UI, новые сценарии.</text>
   <text x="802" y="244" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Конфликты здесь разрешаются</text>
-  <text x="802" y="258" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">через перенарезку гранул</text>
+  <text x="802" y="258" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">через расщепление проверок</text>
 
   <rect x="790" y="276" width="206" height="72" rx="6" fill="#0d2e26" stroke="#34d399"/>
   <text x="802" y="296" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Не задевает коды CANON-*</text>
-  <text x="802" y="313" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Пока root-тесты Скелета</text>
+  <text x="802" y="313" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Пока проверки Canon</text>
   <text x="802" y="328" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">зелёные и не перекрыты,</text>
   <text x="802" y="342" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">слой фич меняется свободно</text>
 
   <!-- Crystallization box + arrow -->
   <rect x="772" y="382" width="242" height="112" rx="10" fill="#0c4a6e" stroke="#38bdf8" stroke-width="1.5"/>
   <text x="790" y="406" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
-    КРИСТАЛЛИЗАЦИЯ В КАНОН
+    ПЕРЕВОД В CANON (HITL)
   </text>
   <text x="790" y="426" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
     Когда новая фича становится
@@ -140,7 +140,7 @@
     код CANON-* и включают в
   </text>
   <text x="790" y="474" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">
-    слоистые root-тесты Скелета.
+    обязательные проверки Canon.
   </text>
 
   <!-- Arrow from Crystallization into Canon -->

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 620" width="1100" height="620">
+  <defs>
+    <linearGradient id="catBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="catGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#7a5cff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="arrCyanRev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="arrGreenRev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="arrAmberRev" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1100" height="620" rx="16" fill="url(#catBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1100" height="620" rx="16" fill="url(#catGrid)"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="30" r="5.5" fill="#a78bfa"/>
+  <text x="48" y="35" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">
+    КАНОН НАД ТРИАДОЙ · МОСТ СКОУПА · ДВУСТОРОННЯЯ НАВИГАЦИЯ
+  </text>
+  <text x="1070" y="35" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    мутация канона из кода запрещена
+  </text>
+  <line x1="24" y1="52" x2="1076" y2="52" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- ==================== UPPER LEVEL: CANON ==================== -->
+  <rect x="28" y="68" width="1044" height="148" rx="14" fill="#141026" stroke="#7a5cff" stroke-width="1.8"/>
+  <text x="48" y="96" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    ВЕРХНИЙ УРОВЕНЬ · CANON (НЕ ВХОДИТ В ТРИАДУ)
+  </text>
+  <rect x="742" y="78" width="312" height="24" rx="6" fill="#2b0f1b" stroke="#ff2d7a" stroke-opacity="0.7"/>
+  <text x="898" y="94" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">МУТАЦИЯ: ТОЛЬКО АРХИТЕКТОР ↓</text>
+
+  <!-- Canon block 1: Mission & global rules -->
+  <rect x="48" y="112" width="320" height="86" rx="8" fill="#0d0b1a" stroke="#7a5cff" stroke-opacity="0.5"/>
+  <text x="64" y="134" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">Глобальные правила и миссия</text>
+  <text x="64" y="154" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Абстрактные принципы, инварианты,</text>
+  <text x="64" y="170" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">границы продукта; допускает</text>
+  <text x="64" y="186" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10.5">технические DoD (CANON-*)</text>
+
+  <!-- Canon block 2: Scope per item -->
+  <rect x="388" y="112" width="332" height="86" rx="8" fill="#0d0b1a" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="404" y="134" fill="#67e8f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">Скоуп каждого пункта (scope)</text>
+  <text x="404" y="154" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Куда смотреть: модули и файлы кода,</text>
+  <text x="404" y="170" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">указанные моделью при discovery,</text>
+  <text x="404" y="186" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">+ ссылки на документацию</text>
+
+  <!-- Canon block 3: Direction rule -->
+  <rect x="740" y="112" width="314" height="86" rx="8" fill="#0d0b1a" stroke="#ff2d7a" stroke-opacity="0.5"/>
+  <text x="756" y="134" fill="#fda4af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">Запрет обратной мутации</text>
+  <text x="756" y="154" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Из кода можно найти затронутый</text>
+  <text x="756" y="170" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">пункт канона, но изменить канон</text>
+  <text x="756" y="186" fill="#fda4af" font-family="ui-monospace, Consolas, monospace" font-size="10.5">из кода или таски невозможно</text>
+
+  <!-- ==================== SCOPE BRIDGE: CANON <-> CODE ==================== -->
+  <!-- Downward arrow: Canon scope -> Code -->
+  <line x1="176" y1="216" x2="176" y2="286" stroke="#a78bfa" stroke-width="2.4" marker-end="url(#arrViolet)"/>
+  <rect x="44" y="232" width="122" height="36" rx="6" fill="#17122b" stroke="#7a5cff" stroke-opacity="0.65"/>
+  <text x="105" y="248" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">МОСТ СКОУПА</text>
+  <text x="105" y="262" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">канон → файлы</text>
+
+  <!-- Upward arrow: Code -> Canon (read-only lookup) -->
+  <line x1="224" y1="290" x2="224" y2="220" stroke="#00f0ff" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arrCyan)"/>
+  <rect x="236" y="232" width="194" height="36" rx="6" fill="#0b1a22" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="333" y="248" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">ОБРАТНЫЙ ОБХОД</text>
+  <text x="333" y="262" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">файл → какой канон задет (RO)</text>
+
+  <!-- Right bridge note: Coherence across Canon + Triad -->
+  <rect x="466" y="232" width="606" height="36" rx="6" fill="#0d131f" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="484" y="254" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">COHERENCE:</text>
+  <text x="572" y="254" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">единый проход валидирует, что Canon, приёмка, DoD и Probes не разъехались</text>
+
+  <!-- ==================== LOWER LEVEL: TRIAD ==================== -->
+  <rect x="28" y="290" width="1044" height="240" rx="14" fill="#0b111b" stroke="#334155" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="316" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+    РАБОЧАЯ ТРИАДА · ЕДИНЫЙ ГРАФ С ДВУСТОРОННЕЙ НАВИГАЦИЕЙ
+  </text>
+
+  <!-- Node 1: CODE / DESIGN -->
+  <rect x="48" y="334" width="286" height="148" rx="12" fill="#0d131f" stroke="#00f0ff" stroke-width="1.6"/>
+  <text x="66" y="360" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">1 · КОД И ДИЗАЙН</text>
+  <text x="66" y="382" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Модули и файлы (C4)</text>
+  <text x="66" y="404" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Точки привязки scope канона</text>
+  <text x="66" y="422" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Место запуска Probes / Tests</text>
+  <text x="66" y="440" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• История тасок по каждому файлу</text>
+  <text x="66" y="466" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">навигация: файл → таски / канон</text>
+
+  <!-- Bidirectional arrow: Code <-> Tasks -->
+  <line x1="340" y1="408" x2="402" y2="408" stroke="#ff8a00" stroke-width="2" marker-start="url(#arrAmberRev)" marker-end="url(#arrAmber)"/>
+  <text x="371" y="396" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5">файл ↔</text>
+  <text x="371" y="426" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5">таска</text>
+
+  <!-- Node 2: TASKS -->
+  <rect x="408" y="334" width="284" height="148" rx="12" fill="#0d131f" stroke="#ff8a00" stroke-width="1.6"/>
+  <text x="426" y="360" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">2 · ТАСКИ (TASKS)</text>
+  <text x="426" y="382" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Единицы изменений</text>
+  <text x="426" y="404" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Какие файлы затронула задача</text>
+  <text x="426" y="422" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Какие Features и DoD меняет</text>
+  <text x="426" y="440" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Расчёт Blast Radius до кода</text>
+  <text x="426" y="466" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">навигация: таска ↔ фичи / код</text>
+
+  <!-- Bidirectional arrow: Tasks <-> Features+DoD -->
+  <line x1="698" y1="408" x2="760" y2="408" stroke="#3ddc84" stroke-width="2" marker-start="url(#arrGreenRev)" marker-end="url(#arrGreen)"/>
+  <text x="729" y="396" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="9.5">таска ↔</text>
+  <text x="729" y="426" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="9.5">DoD</text>
+
+  <!-- Node 3: FEATURES + DoD -->
+  <rect x="766" y="334" width="286" height="148" rx="12" fill="#0d131f" stroke="#3ddc84" stroke-width="1.6"/>
+  <text x="784" y="360" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">3 · ФИЧИ И DoD</text>
+  <text x="784" y="382" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Поведение и проверки</text>
+  <text x="784" y="404" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Feature → DoD → Probe → Test</text>
+  <text x="784" y="422" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Текущий Baseline продукта</text>
+  <text x="784" y="440" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Трассировка сбоя к модулю</text>
+  <text x="784" y="466" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">навигация: DoD ↔ код / таски</text>
+
+  <!-- Bottom bidirectional arc: Code <-> Features+DoD -->
+  <path d="M 191 486 L 191 510 L 909 510 L 909 486" fill="none" stroke="#00f0ff" stroke-width="1.8" marker-start="url(#arrCyanRev)" marker-end="url(#arrCyan)"/>
+  <rect x="434" y="498" width="232" height="22" rx="5" fill="#0b111b" stroke="#00f0ff" stroke-opacity="0.5"/>
+  <text x="550" y="513" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">Код ↔ Feature / DoD (через Probe)</text>
+
+  <!-- Footer -->
+  <rect x="28" y="544" width="1044" height="58" rx="10" fill="#0d131f" stroke="#1e2a3b"/>
+  <text x="48" y="569" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5" font-weight="700">
+    Инвариант навигации: обход работает в обе стороны (Canon ↔ Код ↔ Таски ↔ Фичи/DoD), но запись в Canon — только вручную (HITL).
+  </text>
+  <text x="48" y="589" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    При изменении файла кода обратный обход сразу находит затронутые пункты Canon, прошлые таски и активные DoD в Baseline.
+  </text>
+</svg>

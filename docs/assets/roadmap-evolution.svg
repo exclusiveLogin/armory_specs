@@ -80,9 +80,9 @@
   <text x="564" y="208" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="11">
     Расчёт слоёв и прогоны
   </text>
-  <text x="564" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Диффузия и поиск перекрытий</text>
-  <text x="564" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Гейт Скелета и перенарезка</text>
-  <text x="564" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Спуск в stable/ и архив</text>
+  <text x="564" y="234" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Наложение слоёв и поиск перекрытий</text>
+  <text x="564" y="254" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Гейт Canon и расщепление проверок</text>
+  <text x="564" y="274" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Слияние в Baseline и архив history/</text>
   <text x="564" y="294" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">• Запуск в local / Docker / CI</text>
   <text x="564" y="326" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10">Фокус: автономная механика</text>
 

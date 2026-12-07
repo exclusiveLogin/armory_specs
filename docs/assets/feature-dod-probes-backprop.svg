@@ -36,7 +36,7 @@
   <!-- Header -->
   <circle cx="30" cy="30" r="5.5" fill="#00f0ff"/>
   <text x="48" y="35" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.6">
-    ЦЕПОЧКА КОНКРЕТИЗАЦИИ И BACKPROP СИГНАЛА
+    ЦЕПОЧКА КОНКРЕТИЗАЦИИ И ОБРАТНАЯ ТРАССИРОВКА СБОЯ
   </text>
   <text x="1090" y="35" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
     Feature → DoD → Probes → Tests
@@ -109,15 +109,15 @@
 
   <!-- PASS / FAIL badges -->
   <rect x="862" y="214" width="98" height="40" rx="8" fill="#0d1e15" stroke="#3ddc84" stroke-opacity="0.6"/>
-  <text x="911" y="239" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PASS ✓</text>
+  <text x="911" y="239" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PASS</text>
 
   <rect x="970" y="214" width="110" height="40" rx="8" fill="#2b0f1b" stroke="#ff2d7a" stroke-width="1.6"/>
-  <text x="1025" y="239" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FAIL ✕</text>
+  <text x="1025" y="239" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FAIL</text>
 
   <text x="864" y="274" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">rg · vitest · playwright · curl</text>
   <text x="864" y="296" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Слой: ФАКТ (источник сигнала)</text>
 
-  <!-- ==================== BACKPROP RETURN PATH ==================== -->
+  <!-- ==================== FAILURE TRACE RETURN PATH ==================== -->
   <!-- Bus path from FAIL (1025, 254 -> down to 356 -> left to 141 -> up to Card 1) -->
   <path d="M 1025 312 L 1025 362 L 141 362 L 141 317" fill="none" stroke="url(#bwdLine)" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrUpViolet)"/>
 
@@ -125,13 +125,13 @@
   <line x1="689" y1="362" x2="689" y2="318" stroke="#ff8a00" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrUp)"/>
   <line x1="415" y1="362" x2="415" y2="318" stroke="#ff8a00" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrUp)"/>
 
-  <!-- Nodes on the backprop bus -->
+  <!-- Nodes on the failure trace bus -->
   <circle cx="1025" cy="362" r="5" fill="#ff2d7a"/>
   <circle cx="689" cy="362" r="4.5" fill="#ff8a00"/>
   <circle cx="415" cy="362" r="4.5" fill="#ff8a00"/>
   <circle cx="141" cy="362" r="5" fill="#c4b5fd"/>
 
-  <!-- Small pills along backprop taps -->
+  <!-- Small pills along failure trace taps -->
   <rect x="752" y="330" width="222" height="22" rx="6" fill="#220f19" stroke="#ff2d7a" stroke-opacity="0.55"/>
   <text x="863" y="345" text-anchor="middle" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">1. упал тест (FAIL)</text>
 
@@ -144,9 +144,9 @@
   <!-- Bottom summary box -->
   <rect x="24" y="384" width="1072" height="66" rx="10" fill="#171018" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="44" y="408" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
-    ← ОБРАТНЫЙ ХОД (ПРИНЦИП BACKPROP) · СИГНАЛ ВНИМАНИЯ И КОРРЕКЦИИ
+    ← ОБРАТНАЯ ТРАССИРОВКА СБОЯ · СИГНАЛ ДЛЯ ЛОКАЛИЗАЦИИ И КОРРЕКЦИИ
   </text>
   <text x="44" y="432" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    Падение на нижнем слое (FAIL) поднимается обратно по цепочке (Tests → Probe → DoD → Feature) и направляет фокус прямо в точку правки — без перечитывания всего проекта.
+    Падение на нижнем слое (FAIL) трассируется вверх по цепочке (Test → Probe → DoD → Feature) и указывает точную точку правки без перечитывания всего проекта.
   </text>
 </svg>

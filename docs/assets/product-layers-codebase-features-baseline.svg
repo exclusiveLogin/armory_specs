@@ -13,38 +13,38 @@
 
   <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">
-    ОТ ПЛАСТИЛИНА К BASELINE
+    ОТ ORPHAN К BASELINE
   </text>
   <text x="1012" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
-    фича → DoD → проба
+    Feature → DoD → Probe
   </text>
   <line x1="20" y1="48" x2="1020" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
-  <!-- Left: plasticine -->
+  <!-- Left: Orphan -->
   <rect x="28" y="68" width="300" height="140" rx="12" fill="#1a140e" stroke="#ff8a00" stroke-opacity="0.55"/>
-  <text x="48" y="98" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">КОД БЕЗ ОПОР</text>
-  <text x="48" y="126" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Пластилин</text>
-  <text x="48" y="152" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Переписать можно.</text>
-  <text x="48" y="172" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Измерить «лучше/хуже» — почти нечем.</text>
-  <text x="48" y="192" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">= orphan, если сценарий уже есть</text>
+  <text x="48" y="98" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ORPHAN</text>
+  <text x="48" y="126" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Непроверяемое требование</text>
+  <text x="48" y="152" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Код работает, но DoD и проб нет.</text>
+  <text x="48" y="172" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Выполнение требования неизмеримо.</text>
+  <text x="48" y="192" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">Вскрывается только по сигналу.</text>
 
   <!-- Chain -->
-  <rect x="360" y="88" width="100" height="44" rx="8" fill="#12182a" stroke="#7a5cff" stroke-opacity="0.7"/>
-  <text x="410" y="115" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ФИЧА</text>
-  <line x1="460" y1="110" x2="500" y2="110" stroke="#00f0ff" stroke-width="2" marker-end="url(#chArr)"/>
-  <rect x="504" y="88" width="100" height="44" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
-  <text x="554" y="115" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DoD</text>
-  <line x1="604" y1="110" x2="644" y2="110" stroke="#00f0ff" stroke-width="2" marker-end="url(#chArr)"/>
-  <rect x="648" y="88" width="100" height="44" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.7"/>
-  <text x="698" y="115" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОБА</text>
+  <rect x="360" y="88" width="110" height="44" rx="8" fill="#12182a" stroke="#7a5cff" stroke-opacity="0.7"/>
+  <text x="415" y="115" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FEATURE</text>
+  <line x1="470" y1="110" x2="508" y2="110" stroke="#00f0ff" stroke-width="2" marker-end="url(#chArr)"/>
+  <rect x="512" y="88" width="100" height="44" rx="8" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="562" y="115" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DoD</text>
+  <line x1="612" y1="110" x2="650" y2="110" stroke="#00f0ff" stroke-width="2" marker-end="url(#chArr)"/>
+  <rect x="654" y="88" width="106" height="44" rx="8" fill="#0f1a24" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="707" y="115" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PROBE</text>
 
-  <text x="554" y="168" text-anchor="middle" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Проба — производная DoD · DoD — производная фичи</text>
-  <text x="554" y="190" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">не якорь в пустоте</text>
+  <text x="560" y="168" text-anchor="middle" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Детерминизм на Feature · Probe = сигнал</text>
+  <text x="560" y="190" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">При сомнении в DoD обязателен подъём к Feature</text>
 
   <!-- Baseline result -->
   <rect x="28" y="232" width="984" height="120" rx="12" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.65"/>
   <text x="48" y="268" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="13" font-weight="700">BASELINE</text>
-  <text x="48" y="296" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Та же кодовая база, но уже с опорными точками — измеримый продукт.</text>
-  <text x="48" y="320" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Новая задача смотрит сверху на baseline · после accept принятое входит сюда.</text>
-  <text x="48" y="340" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Armory = майндсет смотреть на код через эту цепочку.</text>
+  <text x="48" y="296" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Слой формализованных DoD, привязанный к коду через пробы и юнит-тесты (не сам код и не слепок).</text>
+  <text x="48" y="320" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Новая дельта накладывается поверх Baseline · после обязательной диффузии принятое сливается сюда.</text>
+  <text x="48" y="340" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Вытесненные проверки переносятся в history/ для отката.</text>
 </svg>

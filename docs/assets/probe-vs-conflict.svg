@@ -29,7 +29,7 @@
   <text x="44" y="96" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">DEFINITION OF DONE</text>
   <text x="44" y="122" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Критерий готовности с ID</text>
   <text x="44" y="146" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Каждое требование имеет код (ID-DoD).</text>
-  <text x="44" y="166" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Пробы и тесты закрывают эти ID — не «на глаз».</text>
+  <text x="44" y="166" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Пробы и тесты закрывают эти ID детерминированно.</text>
   <text x="44" y="186" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Частичное покрытие нормально, пока видно пробелы.</text>
   <text x="44" y="206" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="11">пример: CANON-AUTH-02 · DOD-UI-14</text>
 
@@ -50,7 +50,7 @@
   <text x="44" y="334" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">можно спокойно кодить.</text>
 
   <rect x="354" y="240" width="330" height="122" rx="10" fill="#0b111b" stroke="#ff8a00" stroke-opacity="0.5"/>
-  <text x="374" y="268" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ДИФФУЗИЯ (ЗАПРЕТ)</text>
+  <text x="374" y="268" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · НАРУШЕНИЕ ГРАНИЦ (ЗАПРЕТ)</text>
   <text x="374" y="294" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Сдвиг границ задачи или</text>
   <text x="374" y="314" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">правка жёстких тестов под</text>
   <text x="374" y="334" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">новый код — стоп.</text>

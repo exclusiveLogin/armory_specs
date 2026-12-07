@@ -8,87 +8,84 @@
 
   <rect width="1040" height="390" rx="14" fill="url(#bgRD)" stroke="#1f2937" stroke-width="1.5"/>
 
-  <text x="520" y="36" text-anchor="middle" fill="#f3f4f6" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    Эволюция слоёв: прямая и обратная диффузия
+  <text x="520" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    Сведение слоёв: implement → обязательная диффузия → Baseline
   </text>
-  <text x="520" y="58" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Как новый контракт затеняет старый на время релиза и безопасно замещает его в active stable при complete
+  <text x="520" y="56" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
+    Верхние пробы зеленеют на implement, нижние проверяются и сводятся при диффузии, затем слияние в Baseline
   </text>
 
-  <!-- Step 1: Plan / Direct diffusion -->
-  <rect x="28" y="84" width="308" height="276" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
-  <text x="48" y="112" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    1. ПОДГОТОВКА (Прямая диффузия)
+  <!-- Step 1: IMPLEMENT -->
+  <rect x="28" y="80" width="308" height="278" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="182" y="108" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    1. IMPLEMENT (на новом коде)
   </text>
-  <rect x="48" y="130" width="268" height="46" rx="6" fill="#450a0a" stroke="#f87171"/>
-  <text x="182" y="150" text-anchor="middle" fill="#fecaca" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">plan: T2_login [RED]</text>
-  <text x="182" y="166" text-anchor="middle" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Объём работы (новое требование)</text>
 
-  <rect x="48" y="192" width="268" height="46" rx="6" fill="#292524" stroke="#f59e0b" stroke-dasharray="4 3"/>
-  <text x="182" y="212" text-anchor="middle" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_login [SHADOW]</text>
-  <text x="182" y="228" text-anchor="middle" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Заменён (Blast Radius)</text>
+  <rect x="48" y="126" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="182" y="152" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">delta: T2_login [PASS]</text>
 
-  <rect x="48" y="254" width="268" height="42" rx="6" fill="#064e3b" stroke="#34d399"/>
-  <text x="182" y="279" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_cart [GREEN]</text>
+  <rect x="48" y="184" width="268" height="44" rx="8" fill="#4c0519" stroke="#f43f5e"/>
+  <text x="182" y="210" text-anchor="middle" fill="#fecdd3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Baseline: T1_login [FAIL]</text>
 
-  <text x="48" y="324" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Код не правлен. На слое stable всё зелёное;
+  <rect x="48" y="242" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="182" y="268" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Baseline: T1_cart [PASS]</text>
+
+  <text x="182" y="314" text-anchor="middle" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Верхние пробы дельты зелёные, но старая
   </text>
-  <text x="48" y="340" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    на слое plan виден объём и blast radius.
+  <text x="182" y="332" text-anchor="middle" fill="#93c5fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    нижняя проба покраснела на новом коде.
   </text>
 
   <!-- Arrow 1 -> 2 -->
-  <line x1="340" y1="222" x2="360" y2="222" stroke="#38bdf8" stroke-width="2"/>
-  <polygon points="356,217 366,222 356,227" fill="#38bdf8"/>
+  <line x1="340" y1="218" x2="362" y2="218" stroke="#818cf8" stroke-width="2"/>
+  <polygon points="358,213 368,218 358,223" fill="#818cf8"/>
 
-  <!-- Step 2: Release -->
-  <rect x="366" y="84" width="308" height="276" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="386" y="112" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    2. РЕЛИЗ (Правка кода)
+  <!-- Step 2: DIFFUSION -->
+  <rect x="366" y="80" width="308" height="278" rx="12" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.8"/>
+  <text x="520" y="108" text-anchor="middle" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    2. ДИФФУЗИЯ (сведение проб)
   </text>
-  <rect x="386" y="130" width="268" height="46" rx="6" fill="#064e3b" stroke="#34d399"/>
-  <text x="520" y="150" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">plan: T2_login [GREEN]</text>
-  <text x="520" y="166" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Реализовано в коде продукта</text>
 
-  <rect x="386" y="192" width="268" height="46" rx="6" fill="#1f2937" stroke="#64748b" stroke-dasharray="4 3"/>
-  <text x="520" y="212" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11.5">T1_login (вне активного набора)</text>
-  <text x="520" y="228" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Старый договор не мешает переходу</text>
+  <rect x="386" y="126" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="520" y="152" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">delta: T2_login [PASS]</text>
 
-  <rect x="386" y="254" width="268" height="42" rx="6" fill="#064e3b" stroke="#34d399"/>
-  <text x="520" y="279" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_cart [GREEN]</text>
+  <rect x="386" y="184" width="268" height="44" rx="8" fill="#422006" stroke="#f59e0b" stroke-dasharray="4 3"/>
+  <text x="520" y="210" text-anchor="middle" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">T1_login [SHADOWED / HITL]</text>
 
-  <text x="386" y="324" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    В контекст модели шли только падения.
+  <rect x="386" y="242" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="520" y="268" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Baseline: T1_cart [PASS]</text>
+
+  <text x="520" y="314" text-anchor="middle" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Мягкое (дельта → вместе) или жёсткое (HITL)
   </text>
-  <text x="386" y="340" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
-    Переход: весь активный набор зелёный.
+  <text x="520" y="332" text-anchor="middle" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    сведение → верх и активный низ PASS.
   </text>
 
   <!-- Arrow 2 -> 3 -->
-  <line x1="678" y1="222" x2="698" y2="222" stroke="#10b981" stroke-width="2"/>
-  <polygon points="694,217 704,222 694,227" fill="#10b981"/>
+  <line x1="678" y1="218" x2="700" y2="218" stroke="#10b981" stroke-width="2"/>
+  <polygon points="696,213 706,218 696,223" fill="#10b981"/>
 
-  <!-- Step 3: Complete / Reverse diffusion -->
-  <rect x="704" y="84" width="308" height="276" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.5"/>
-  <text x="724" y="112" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    3. COMPLETE (Обратная диффузия)
+  <!-- Step 3: BASELINE -->
+  <rect x="704" y="80" width="308" height="278" rx="12" fill="#062e24" stroke="#10b981" stroke-width="1.6"/>
+  <text x="858" y="108" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    3. BASELINE (слияние)
   </text>
-  <rect x="724" y="130" width="268" height="46" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
-  <text x="858" y="150" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T2_login [ACTIVE]</text>
-  <text x="858" y="166" text-anchor="middle" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Спущен в активную регрессию</text>
 
-  <rect x="724" y="192" width="268" height="46" rx="6" fill="#0f172a" stroke="#475569"/>
-  <text x="858" y="212" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="11.5">history(R1): T1_login [ARCHIVED]</text>
-  <text x="858" y="228" text-anchor="middle" fill="#64748b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Выведен из активного прогона в историю</text>
+  <rect x="724" y="126" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="858" y="152" text-anchor="middle" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Baseline: T2_login [ACTIVE]</text>
 
-  <rect x="724" y="254" width="268" height="42" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
-  <text x="858" y="279" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">stable: T1_cart [ACTIVE]</text>
+  <rect x="724" y="184" width="268" height="44" rx="8" fill="#1e293b" stroke="#64748b" stroke-dasharray="4 3"/>
+  <text x="858" y="210" text-anchor="middle" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">history/: T1_login [ARCHIVED]</text>
 
-  <text x="724" y="324" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Ревизия R3 становится новым stable.
+  <rect x="724" y="242" width="268" height="44" rx="8" fill="#064e3b" stroke="#34d399"/>
+  <text x="858" y="268" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">Baseline: T1_cart [ACTIVE]</text>
+
+  <text x="858" y="314" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Принятое вошло в Baseline, вытесненное
   </text>
-  <text x="724" y="340" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
-    Нет повторов. Падение теперь критично.
+  <text x="858" y="332" text-anchor="middle" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    сохранено в history/ для отката.
   </text>
 </svg>

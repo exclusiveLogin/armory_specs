@@ -47,8 +47,8 @@
 
   <rect x="378" y="186" width="284" height="72" rx="7" fill="#1e1b4b" stroke="#6366f1"/>
   <text x="392" y="206" fill="#e0e7ff" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">contracts/ (read-only на релизе)</text>
-  <text x="392" y="224" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">baseline/ · stable/ · archive/&lt;id&gt;/</text>
-  <text x="392" y="242" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Слоёные BDD-гранулы договоров</text>
+  <text x="392" y="224" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="10">baseline/ · history/ · tasks/&lt;id&gt;/</text>
+  <text x="392" y="242" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Слоёные проверки (Probes / Tests)</text>
 
   <rect x="378" y="268" width="284" height="52" rx="7" fill="#062e24" stroke="#10b981"/>
   <text x="392" y="289" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">codemode/</text>
@@ -82,12 +82,12 @@
 
   <rect x="746" y="210" width="246" height="58" rx="7" fill="#0b1f1c" stroke="#34d399"/>
   <text x="760" y="230" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">2. failures.json</text>
-  <text x="760" y="246" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Только упавшие гранулы:</text>
+  <text x="760" y="246" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Только упавшие проверки:</text>
   <text x="760" y="260" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">вход · ожидалось · фактически</text>
 
   <rect x="746" y="280" width="246" height="48" rx="7" fill="#0b1f1c" stroke="#34d399"/>
   <text x="760" y="300" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">3. Тулы codemode</text>
-  <text x="760" y="316" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Запуск вместо чтения глазами</text>
+  <text x="760" y="316" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Запуск вместо ручной проверки</text>
 
   <rect x="746" y="340" width="246" height="42" rx="6" fill="#064e3b" stroke="#10b981"/>
   <text x="869" y="365" text-anchor="middle" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">
