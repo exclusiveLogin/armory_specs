@@ -76,11 +76,15 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 │   └── archive/               # Сырые папки завершённых тасок (следующие агенты их не читают)
 ├── goals/<task-id>.md         # Сжатый HLD-итог таски после archive (замена сырых обсуждений)
 ├── history/                   # Вытесненные/затенённые пробы и DoD после диффузии
+├── playbooks/                 # Переиспользуемые рецепты под стек проекта (хранятся в Git)
+├── prompts/                   # Пользовательские слоты промптов (docs/PROMPTS.md)
 └── codemode/                  # Шаримый RSI-тулинг (<name>.<platform>.mjs)
 
 .armory/                       # ЛОКАЛЬНЫЙ RUNTIME / ДВИЖОК (в .gitignore)
-├── sessions/<sessionId>.json  # Активная сессия (ARMORY_SESSION_ID): role, taskId, phase, strict, gates
-├── state/<taskId>/failures.json # Система боли: только FAIL (probe_fail | conflict)
+├── sessions/<sessionId>.json  # Активная сессия (ARMORY_SESSION_ID): role, taskId, phase, strict (strict|relaxed), gates
+├── state/<taskId>/
+│   ├── active-set.json        # Состав активного среза: активные и затенённые пробы
+│   └── failures.json          # Система боли: только FAIL (probe_fail | conflict)
 ├── bus/<workerId>.jsonl       # Локальная шина параллельных воркеров (читается тикером на каждом такте)
 ├── rsi/                       # Локальный RSI-тулинг (промоут в armory_spec/codemode/ только явно)
 └── tick/events.jsonl          # Машинный след тиков и контрольных точек перед компактизацией
