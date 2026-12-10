@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" width="1040" height="470">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" width="1040" height="480">
   <defs>
     <linearGradient id="bgJit" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b101b"/>
@@ -6,62 +6,63 @@
     </linearGradient>
   </defs>
 
-  <rect width="1040" height="470" rx="14" fill="url(#bgJit)" stroke="#1f2937" stroke-width="1.5"/>
+  <rect width="1040" height="480" rx="14" fill="url(#bgJit)" stroke="#1f2937" stroke-width="1.5"/>
 
   <text x="520" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
-    3-уровневый JIT-контур: скиллы, тикер-хуки и &lt;armory&gt;-сигналы
+    3-уровневый JIT-контур: скиллы, event-driven хуки и &lt;armory look="..."&gt;
   </text>
   <text x="520" y="54" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="12">
-    Тонкий роутер ARMORY.md + подгрузка скиллов по фазе + жёсткая полиси fail-closed на Canon
+    Тонкий роутер ARMORY.md + тишина в штатном ходе + жёсткие гейты Canon и статусов сессий
   </text>
 
   <!-- Left: Router + 3 Skill Levels -->
-  <rect x="24" y="76" width="490" height="368" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
+  <rect x="24" y="76" width="490" height="380" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
   <text x="42" y="102" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
     JIT-ЗАГРУЗКА (ARMORY.md → 3 УРОВНЯ)
   </text>
 
-  <rect x="42" y="118" width="454" height="44" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.3"/>
-  <text x="56" y="138" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ARMORY.md (тонкий роутер, ~80 строк)</text>
-  <text x="56" y="153" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Карта ролей, команд и инвариантов. Без «воды» и простыней.</text>
+  <rect x="42" y="118" width="454" height="46" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="56" y="138" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ARMORY.md + справка &lt;armory&gt; в AGENTS.md</text>
+  <text x="56" y="154" fill="#bae6fd" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Карта ролей, единый регламент, профили balanced (дефолт) / strict / relaxed</text>
 
-  <rect x="42" y="174" width="454" height="72" rx="7" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2"/>
-  <text x="56" y="196" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 1 — Роли (границы прав)</text>
-  <text x="56" y="214" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10.5">armory-coordinator  |  armory-explorer  |  armory-dev  |  armory-architect</text>
-  <text x="56" y="232" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Триггер автозапуска только на явный запрос «armory / армори»</text>
+  <rect x="42" y="176" width="454" height="76" rx="7" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="56" y="198" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 1 — Роли («шапки» в живой сессии)</text>
+  <text x="56" y="216" fill="#c7d2fe" font-family="ui-monospace, Consolas, monospace" font-size="10.5">coordinator | explorer | dev | diffuser | architect</text>
+  <text x="56" y="234" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Триггер входа «используй армори»; штатный выход — armory-exit</text>
 
-  <rect x="42" y="256" width="454" height="72" rx="7" fill="#062e24" stroke="#10b981" stroke-width="1.2"/>
-  <text x="56" y="278" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 2 — Воркфлоу-скиллы (под фазу)</text>
-  <text x="56" y="296" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover  |  task-create  |  canon-create  |  ground  |  diffuse</text>
-  <text x="56" y="314" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Подключаются по требованию внутри текущей задачи</text>
+  <rect x="42" y="264" width="454" height="76" rx="7" fill="#062e24" stroke="#10b981" stroke-width="1.2"/>
+  <text x="56" y="286" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 2 — Воркфлоу-скиллы (под фазу)</text>
+  <text x="56" y="304" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover | task-create | canon-create | ground | diffuse</text>
+  <text x="56" y="322" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Пакетная или пошаговая работа через единые барьерные гейты</text>
 
-  <rect x="42" y="338" width="454" height="72" rx="7" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
-  <text x="56" y="360" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 3 — Утилиты / Тикеры</text>
-  <text x="56" y="378" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">armory-coherence  |  armory-pain  |  armory-rsi  |  armory-tick</text>
-  <text x="56" y="396" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Только сбои из failures.json, шина воркеров и RSI-инструменты</text>
+  <rect x="42" y="352" width="454" height="84" rx="7" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="56" y="374" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Уровень 3 — Утилиты / Тикер / Выход</text>
+  <text x="56" y="392" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10.5">coherence | pain | rsi | tick | armory-exit</text>
+  <text x="56" y="410" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Оглавление Canon (rehash), failures.json, bus, RSI и отключение сессии</text>
+  <text x="56" y="425" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">При удалении файла сессии без session end → coherence_warn</text>
 
-  <!-- Right: Ticker Hook + Policy + XML Signals -->
-  <rect x="530" y="76" width="486" height="368" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.6"/>
+  <!-- Right: Event-driven Hook + Gates + XML Signals -->
+  <rect x="530" y="76" width="486" height="380" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.6"/>
   <text x="548" y="102" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
-    ТИКЕР-ХУК (armory-hook.mjs) И ПОЛИСИ
+    ХУК (armory-hook.mjs): ТИКЕР + ЖЁСТКИЙ ГЕЙТ
   </text>
 
-  <rect x="548" y="118" width="450" height="72" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
-  <text x="562" y="138" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">События харнесов (Cursor / Claude / OpenCode)</text>
-  <text x="562" y="156" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="10">prompt-submit → before-edit → before-shell → after-edit → pre-compact → stop</text>
-  <text x="562" y="174" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Читает .armory/bus/*.jsonl на каждом такте — без фоновых демонов</text>
+  <rect x="548" y="118" width="450" height="78" rx="7" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="562" y="138" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">1. Событийный тикер (в штатном ходе — молчит)</text>
+  <text x="562" y="156" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="10">seq↑ | rootHash↑ | bus(+N) | pre-compact | stop_check</text>
+  <text x="562" y="174" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">after-edit тихо сбрасывает отчёт проб (stale=true) и рехешит Canon</text>
 
-  <rect x="548" y="200" width="450" height="72" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.2"/>
-  <text x="562" y="220" fill="#fecaca" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Fail-closed полиси (armory-policy.mjs)</text>
-  <text x="562" y="238" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• armory_spec/canon/** — только role=architect (через Edit и Shell)</text>
-  <text x="562" y="256" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• strict: блок правок вне scope задачи и до ворот readiness=hot</text>
+  <rect x="548" y="206" width="450" height="84" rx="7" fill="#450a0a" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="562" y="226" fill="#fecaca" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">2. Жёсткий гейт (armory-policy.mjs, fail-closed)</text>
+  <text x="562" y="244" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• status=blocked → стоп-кран на prompt / edit / shell с объяснением</text>
+  <text x="562" y="260" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• Canon: только architect и только без чужих busy (или --lock-sessions)</text>
+  <text x="562" y="276" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• strict: блок вне scope, до hot и правки probes; balanced: warn</text>
 
-  <rect x="548" y="282" width="450" height="142" rx="7" fill="#0b1220" stroke="#10b981" stroke-width="1.2"/>
-  <text x="562" y="303" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Машинные XML-сигналы для RL-моделей</text>
-  <text x="562" y="324" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="tick" role="dev" task="T1" edits="5"&gt;</text>
-  <text x="562" y="340" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="10">  Запусти `armory run --task T1`</text>
-  <text x="562" y="356" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;/armory&gt;</text>
-  <text x="562" y="378" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="recovery" role="dev" task="T1"&gt; ... &lt;/armory&gt;</text>
-  <text x="562" y="396" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="pain" failed="1"&gt; ... &lt;/armory&gt;</text>
-  <text x="562" y="413" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Отделяют сигналы среды/тикера от диалога и восстанавливают контекст</text>
+  <rect x="548" y="300" width="450" height="140" rx="7" fill="#0b1220" stroke="#10b981" stroke-width="1.2"/>
+  <text x="562" y="321" fill="#6ee7b7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="700">Компактные сигналы &lt;armory kind="..." look="..."&gt;</text>
+  <text x="562" y="342" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="comms" look=".armory/bus/"&gt; ... &lt;/armory&gt;</text>
+  <text x="562" y="361" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="canon" look="armory_spec/canon/rules.json"&gt;</text>
+  <text x="562" y="380" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="recovery" look="armory_spec/tasks/T1/meta.json"&gt;</text>
+  <text x="562" y="399" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="10">&lt;armory kind="blocked" by="architect:A" look=".armory/sessions/B.json"&gt;</text>
+  <text x="562" y="422" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">look сужает область поиска, а дедупликация seenCanon убирает повторный шум</text>
 </svg>
