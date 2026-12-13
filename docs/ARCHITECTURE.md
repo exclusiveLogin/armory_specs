@@ -69,10 +69,11 @@ Armory не изменяет раскладку репозитория (`src/`, 
 
 ```text
 armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
+├── config.json                # Проектный конфиг: defaultProfile, defaultGates, override (блок переключений), slamDefault
 ├── canon/rules.json           # CANON-* (glob scope и scope: "global"), правит только architect
 ├── graph/triad.json           # Файловый граф Триады: Canon ↔ Features/DoD ↔ Tasks ↔ Code
 ├── baseline/                  # Живой слой принятых Feature/DoD (coverage: full|partial|manual) и probes/
-├── tasks/                     # Активные дельты (<id>/{meta.json, dod.json, handoffs.jsonl, decisions.md, probes/})
+├── tasks/                     # Активные дельты (<id>/{meta.json, dod.json, handoffs.jsonl, decisions.md, slices/<S1>.md, probes/})
 │   └── archive/               # Сырые папки завершённых тасок (следующие агенты их не читают)
 ├── goals/<task-id>.md         # Сжатый HLD-итог таски после archive (замена сырых обсуждений)
 ├── history/                   # Вытесненные/затенённые пробы и DoD после диффузии
