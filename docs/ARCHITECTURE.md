@@ -70,13 +70,20 @@ Armory не изменяет раскладку репозитория (`src/`, 
 ```text
 armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 ├── config.json                # Проектный конфиг: defaultProfile, defaultGates, override (блок переключений), slamDefault
+├── roles.json                 # Role Merge: слияние проектных ролей в роли Armory + externalRoles + fallbackWorkflow
 ├── canon/rules.json           # CANON-* (glob scope и scope: "global"), правит только architect
-├── graph/triad.json           # Файловый граф Триады: Canon ↔ Features/DoD ↔ Tasks ↔ Code
+├── features/<F-ID>.json       # Merkle-файлы усыновлённых фич (canonRefs, dodIds, codeRefs[].fileHash, hash)
+├── graph/
+│   ├── triad.json             # Лёгкий индекс Триады (~1-2 КБ, БЕЗ массивов nodes/edges): hashes, stats, features{}, domains{}
+│   ├── nodes.jsonl            # Плоский список всех узлов графа для мгновенного поиска через rg/Grep
+│   ├── edges.jsonl            # Плоский список всех активных рёбер графа (source: triad|manual) для rg/Grep
+│   ├── sources.json           # SHA-256 хеши размеченных исходников/доков/ролей + маркер coherenceState (clean|drifted|stale)
+│   └── domains/<domain>.json  # Доменные шарды (nodes[], edges[], hash)
 ├── baseline/                  # Живой слой принятых Feature/DoD (coverage: full|partial|manual) и probes/
 ├── tasks/                     # Активные дельты (<id>/{meta.json, dod.json, handoffs.jsonl, decisions.md, slices/<S1>.md, probes/})
 │   └── archive/               # Сырые папки завершённых тасок (следующие агенты их не читают)
 ├── goals/<task-id>.md         # Сжатый HLD-итог таски после archive (замена сырых обсуждений)
-├── history/                   # Вытесненные/затенённые пробы и DoD после диффузии
+├── history/                   # Вытесненные/затенённые пробы + adopted-runs.jsonl (телеметрия L3)
 ├── playbooks/                 # Переиспользуемые рецепты под стек проекта (хранятся в Git)
 ├── prompts/                   # Пользовательские слоты промптов (docs/PROMPTS.md)
 └── codemode/                  # Шаримый RSI-тулинг (<name>.<platform>.mjs)

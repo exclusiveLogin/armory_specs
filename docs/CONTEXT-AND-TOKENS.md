@@ -43,7 +43,8 @@ Armory строго ограничивает объём контекста на 
 
 ## 3. Восстановление состояния после сжатия контекста и сжатие завершённых тасок
 
-Поскольку `Canon`, граф триады (`armory_spec/graph/triad.json`), `Baseline` (`armory_spec/baseline/`) и результаты прогонов (`.armory/state/<taskId>/failures.json`) хранятся на диске:
+Поскольку `Canon`, лёгкий индекс графа (`armory_spec/graph/triad.json`, <2 КБ) с плоским контентом для `rg` (`nodes.jsonl`, `edges.jsonl`, `features/<F-ID>.json`, `domains/<domain>.json`), `Baseline` (`armory_spec/baseline/`) и результаты прогонов (`.armory/state/<taskId>/failures.json`) хранятся на диске:
+- **Точечный поиск вместо вычитывания дерева:** модель использует `armory query --file|--id|--domain` или `rg` по `nodes.jsonl` / `edges.jsonl`, не загружая весь граф и чужие модули в контекст;
 - **При компактизации (`pre-compact`):** тикер-хук записывает контрольную точку в `.armory/tick/events.jsonl` и выводит компактный якорь `<armory kind="recovery">` (активная роль, фаза, `taskId`, `scope`, число незакрытых сбоев);
 - **В новой сессии:** достаточно `armory status` и `armory pain --task <id>` — перечитывать историю диалога не требуется;
 - **После `archive`:** завершённая задача сжимается в краткий HLD-итог **`armory_spec/goals/<taskId>.md`** (цель, принятые `DoD`, `scope`, `shadowedReport`), а сырые обсуждения уходят в `tasks/archive/` и никогда не подгружаются в следующие задачи;

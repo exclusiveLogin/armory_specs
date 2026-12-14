@@ -46,9 +46,9 @@
 
 | Уровень | Скиллы | Назначение и границы |
 |---|---|---|
-| **1. Роли** | `armory-coordinator`, `armory-explorer`, `armory-dev`, `armory-architect` | Стартовый `coordinator` активируется только по явному триггеру (`используй армори` / `armory`). `architect` — единственная роль с доступом к `armory_spec/canon/**`. Внутренняя смена «шапок» идёт по цепочке `coordinator → proposer → dev → diffuser/coordinator`, не смешиваясь с внешним аудитором репозитория. |
-| **2. Воркфлоу** | `armory-discover`, `armory-task-create`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | Пошаговые сценарии для каждой фазы: инвентаризация `voids`/`debt`, постановка `new → propose → slice → slice plan (инженерная разлиновка шагов для fresh dev и карта субагентов) → ready → slice brief`, приземление `Orphan`, двухтактная `diffuse` (автопробы + полная вычитка `DoD` с развилкой `confirm / reject`) → `archive`. |
-| **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Проверка связности (`heal`/валидация), разбор `failures.json`, работа с шиной `.armory/bus/`, регистрация тулинга и штатный выход из сессии (`session end`). |
+| **1. Роли** | `armory-coordinator`, `armory-explorer`, `armory-dev`, `armory-architect` | Стартовый `coordinator` активируется только по явному триггеру (`используй армори` / `armory`); при наличии `roles.json` (`Role Merge`) принудительно действует воркфлоу Armory с влитыми ограничениями проектных ролей (до `exit`, внешние роли не затрагиваются). `architect` — единственная роль с доступом к `armory_spec/canon/**`. |
+| **2. Воркфлоу** | `armory-discover`, `armory-task-create`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | Инвентаризация `voids`/`debt`, 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`), постановка `new → propose → slice → slice plan → ready → slice brief`, приземление `Orphan`, двухтактная `diffuse` → `archive`. |
+| **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Проверка связности (`heal`, SHA-256 `sources.json` и `--rehash-sources`), разбор `failures.json`, шина `.armory/bus/`, генерация/регистрация `RSI`-тулинга по схемам `schema/armory.mjs` и штатный выход (`session end`). |
 
 ---
 

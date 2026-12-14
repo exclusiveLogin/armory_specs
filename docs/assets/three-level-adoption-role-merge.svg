@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560">
+  <defs>
+    <linearGradient id="bgAdopt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrSky" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrAmb" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrGrn" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,1 L7,4 L0,7 Z" fill="#10b981"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="560" rx="14" fill="url(#bgAdopt)" stroke="#1f2937" stroke-width="1.5"/>
+
+  <text x="560" y="34" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, Segoe UI, sans-serif" font-size="18" font-weight="700">
+    3-уровневое усыновление проекта, Role Merge и SHA-256 маркеры когеренции
+  </text>
+  <text x="560" y="54" text-anchor="middle" fill="#9ca3af" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    L1 (Канон + Роли) → L2 (Merkle-фичи + edges.jsonl + sources.json) → L3 (Телеметрия и мета с соблюдением изоляции)
+  </text>
+
+  <!-- L1 -->
+  <rect x="24" y="76" width="340" height="296" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.6"/>
+  <text x="42" y="102" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    L1: КАНОН, HLD И ROLE MERGE
+  </text>
+  <text x="42" y="121" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Знакомство с правилами и ролями команды
+  </text>
+
+  <rect x="40" y="136" width="308" height="64" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <text x="54" y="156" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Canon &amp; HLD → rules.json</text>
+  <text x="54" y="173" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="9.5">AGENTS.md / ТЗ → CANON-* + scope + docs</text>
+  <text x="54" y="189" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Каскадный Merkle rootHash для всех правил</text>
+
+  <rect x="40" y="212" width="308" height="90" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.2"/>
+  <text x="54" y="232" fill="#e0e7ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Role Merge → armory_spec/roles.json</text>
+  <text x="54" y="250" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• Проектные роли вливаются внутрь ролей Armory</text>
+  <text x="54" y="267" fill="#c7d2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• Внешние роли (auditor, judge) нетронуты</text>
+  <text x="54" y="284" fill="#a5b4fc" font-family="ui-monospace, Consolas, monospace" font-size="9.5">sourceDocs: [{ path, sha256 }]</text>
+
+  <rect x="40" y="314" width="308" height="44" rx="8" fill="#451a03" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="54" y="333" fill="#fde68a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="700">Принудительный переключатель воркфлоу</text>
+  <text x="54" y="349" fill="#fcd34d" font-family="ui-monospace, Consolas, monospace" font-size="9.5">bootstrap/jit: workflow=armory | exit → project</text>
+
+  <!-- Arrow L1 -> L2 -->
+  <line x1="364" y1="224" x2="392" y2="224" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrAmb)"/>
+
+  <!-- L2 -->
+  <rect x="394" y="76" width="372" height="296" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.6"/>
+  <text x="412" y="102" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    L2: MERKLE-ФИЧИ, EDGES.JSONL И ХЕШИ
+  </text>
+  <text x="412" y="121" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Помодульное усыновление кода и критериев DoD
+  </text>
+
+  <rect x="410" y="136" width="340" height="72" rx="8" fill="#082f49" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="424" y="156" fill="#e0f2fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Merkle-файлы фич: features/&lt;F-ID&gt;.json</text>
+  <text x="424" y="173" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="9.5">canonRefs + dodIds + codeRefs[{file, fileHash}]</text>
+  <text x="424" y="191" fill="#7dd3fc" font-family="ui-monospace, Consolas, monospace" font-size="9.5">hash: sha256(фичи) → featuresHash в triad.json</text>
+
+  <rect x="410" y="218" width="340" height="62" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/>
+  <text x="424" y="238" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Append-only рёбра: graph/edges.jsonl</text>
+  <text x="424" y="255" fill="#cbd5e1" font-family="ui-monospace, Consolas, monospace" font-size="9.5">{"op":"link","from":"F-1","to":"F-2","kind":"..."}</text>
+  <text x="424" y="271" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Быстрый grep/мониторинг + склейка без git-конфликтов</text>
+
+  <rect x="410" y="290" width="340" height="68" rx="8" fill="#062e24" stroke="#10b981" stroke-width="1.3"/>
+  <text x="424" y="310" fill="#ecfdf5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Снимок исходников: graph/sources.json</text>
+  <text x="424" y="327" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="9.5">SHA-256 всех codeRefs, docs и role sourceDocs</text>
+  <text x="424" y="344" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="9.5">coherenceState: clean | drifted | stale</text>
+
+  <!-- Arrow L2 -> L3 -->
+  <line x1="766" y1="224" x2="794" y2="224" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrSky)"/>
+
+  <!-- L3 -->
+  <rect x="796" y="76" width="300" height="296" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.6"/>
+  <text x="814" y="102" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    L3: ТЕЛЕМЕТРИЯ И МЕТА
+  </text>
+  <text x="814" y="121" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5">
+    Журналы, чаты, отчёты, доски
+  </text>
+
+  <rect x="812" y="136" width="268" height="106" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
+  <text x="826" y="156" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">history/adopted-runs.jsonl</text>
+  <text x="826" y="175" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• .factory/journal.jsonl</text>
+  <text x="826" y="192" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• meta.json и открытые отчёты</text>
+  <text x="826" y="209" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">• Привязка к фичам: adopted_from</text>
+  <text x="826" y="226" fill="#94a3b8" font-family="ui-monospace, Consolas, monospace" font-size="9">armory adopt --level 3 [--run ...]</text>
+
+  <rect x="812" y="256" width="268" height="102" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="1.2"/>
+  <text x="826" y="276" fill="#fecaca" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700">Защита изоляции (Canon Gate)</text>
+  <text x="826" y="295" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">При CANON-AUDIT-ISOLATION:</text>
+  <text x="826" y="312" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">чужие runs/ и audit/ не читаются;</text>
+  <text x="826" y="329" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">берётся только --run или агрегат</text>
+  <text x="826" y="346" fill="#f87171" font-family="ui-monospace, Consolas, monospace" font-size="9.5">reports/index.json</text>
+
+  <!-- Bottom: Coherence & Drift Loop -->
+  <rect x="24" y="392" width="1072" height="144" rx="12" fill="#0b1220" stroke="#334155" stroke-width="1.4"/>
+  <text x="42" y="418" fill="#f8fafc" font-family="ui-monospace, Consolas, monospace" font-size="12.5" font-weight="700">
+    КОНТУР МАРКЕРОВ КОГЕРЕНЦИИ И ЗАЩИТА ОТ ДРЕЙФА (TRIAD.JSON + COHERENCE)
+  </text>
+
+  <rect x="42" y="434" width="248" height="84" rx="8" fill="#062e24" stroke="#10b981" stroke-width="1.3"/>
+  <text x="56" y="455" fill="#ecfdf5" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">1. coherenceState = clean</text>
+  <text x="56" y="474" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">SHA-256 всех исходников, доков</text>
+  <text x="56" y="490" fill="#a7f3d0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">и фич совпадают с sources.json</text>
+  <text x="56" y="506" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="9.5">triad.json + edgesHash синхронны</text>
+
+  <line x1="290" y1="476" x2="328" y2="476" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrAmb)"/>
+
+  <rect x="330" y="434" width="320" height="84" rx="8" fill="#450a0a" stroke="#ef4444" stroke-width="1.3"/>
+  <text x="344" y="455" fill="#fecaca" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">2. Правка вне цикла → drifted</text>
+  <text x="344" y="474" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Размеченный файл изменён без пересъёма:</text>
+  <text x="344" y="490" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="9.5">`armory coherence` → FAIL (driftedFiles)</text>
+  <text x="344" y="506" fill="#fca5a5" font-family="ui-monospace, Consolas, monospace" font-size="9.5">hook tick → sources_drift сигнал модели</text>
+
+  <line x1="650" y1="476" x2="688" y2="476" stroke="#10b981" stroke-width="2" marker-end="url(#arrGrn)"/>
+
+  <rect x="690" y="434" width="388" height="84" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="704" y="455" fill="#e0f2fe" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">3. Проверка фич и `--rehash-sources`</text>
+  <text x="704" y="474" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">Сверка DoD / Merkle-фич после ручных или внешних правок</text>
+  <text x="704" y="490" fill="#bae6fd" font-family="ui-monospace, Consolas, monospace" font-size="9.5">`node tools/armory.mjs coherence --rehash-sources`</text>
+  <text x="704" y="506" fill="#7dd3fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5">Обновляет fileHash в features/*.json → clean</text>
+</svg>
