@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 540" width="1240" height="540">
+  <defs>
+    <linearGradient id="fsmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="fsmGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="fsmArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="fsmArrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="fsmArrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#c9d1d9"/>
+    </marker>
+    <marker id="fsmArrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="540" rx="14" fill="url(#fsmBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="540" rx="14" fill="url(#fsmGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">FSM ЗАДАЧИ · PHASE × READINESS × PAUSED</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">tools/armory-fsm.mjs · armory task fsm</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- start -->
+  <circle cx="58" cy="150" r="14" fill="#0d131f" stroke="#8b949e"/>
+  <text x="58" y="155" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="12">∅</text>
+  <line x1="72" y1="150" x2="116" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="94" y="140" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">new</text>
+
+  <!-- COLD -->
+  <rect x="120" y="110" width="140" height="80" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.75"/>
+  <text x="190" y="136" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">propose / cold</text>
+  <text x="190" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">бэклог</text>
+  <text x="190" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">нет DoD или scope</text>
+  <line x1="260" y1="150" x2="296" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="278" y="136" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">propose</text>
+  <text x="278" y="170" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="9">DoD+scope</text>
+
+  <!-- WARM -->
+  <rect x="300" y="110" width="140" height="80" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="370" y="136" text-anchor="middle" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">propose / warm</text>
+  <text x="370" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">impact · slice</text>
+  <text x="370" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">slice plan · probes</text>
+  <line x1="440" y1="150" x2="476" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="458" y="136" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">ready</text>
+  <text x="458" y="170" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="9">гейт</text>
+
+  <!-- HOT -->
+  <rect x="480" y="110" width="140" height="80" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.75"/>
+  <text x="550" y="136" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">propose / hot</text>
+  <text x="550" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">ворота пройдены</text>
+  <text x="550" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">handoff → dev</text>
+  <line x1="620" y1="150" x2="656" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="638" y="136" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">go|run</text>
+
+  <!-- IMPLEMENT -->
+  <rect x="660" y="110" width="140" height="80" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.75"/>
+  <text x="730" y="136" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">implement</text>
+  <text x="730" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">run · pain</text>
+  <text x="730" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">слайсы → review</text>
+  <line x1="800" y1="150" x2="836" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="818" y="136" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">diffuse</text>
+
+  <!-- DIFFUSE -->
+  <rect x="840" y="110" width="140" height="80" rx="10" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.75"/>
+  <text x="910" y="136" text-anchor="middle" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">diffuse</text>
+  <text x="910" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">такт 1 · такт 2</text>
+  <text x="910" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">confirm-review</text>
+  <line x1="980" y1="150" x2="1016" y2="150" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#fsmArrow)"/>
+  <text x="998" y="136" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">archive</text>
+  <text x="998" y="170" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="9">гейт</text>
+
+  <!-- ARCHIVED -->
+  <rect x="1020" y="110" width="192" height="80" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.85"/>
+  <text x="1116" y="136" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">archived</text>
+  <text x="1116" y="158" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">baseline + goals/</text>
+  <text x="1116" y="176" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">tasks/archive/&lt;id&gt;/</text>
+
+  <!-- reject loop -->
+  <path d="M 900 190 C 900 232, 740 232, 740 194" fill="none" stroke="#f472b6" stroke-width="1.6" marker-end="url(#fsmArrowPink)"/>
+  <text x="820" y="240" text-anchor="middle" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="10">reject (слайсы → doing, роль dev)</text>
+
+  <!-- reopen loop -->
+  <path d="M 1116 110 L 1116 78 L 190 78 L 190 106" fill="none" stroke="#c9d1d9" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#fsmArrowGray)"/>
+  <rect x="520" y="67" width="240" height="20" rx="4" fill="#0b111b"/>
+  <text x="640" y="81" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">reopen → новая &lt;id&gt;.rN, parentTask=&lt;id&gt;</text>
+
+  <!-- PAUSED -->
+  <rect x="380" y="276" width="420" height="70" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.55" stroke-dasharray="5 4"/>
+  <text x="590" y="302" text-anchor="middle" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">paused = true (фаза сохраняется)</text>
+  <text x="590" y="324" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">run · diffuse · reject · archive отбиваются → сначала warm</text>
+  <path d="M 550 190 L 550 272" fill="none" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#fsmArrowOrange)"/>
+  <text x="540" y="236" text-anchor="end" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="10">pause</text>
+  <path d="M 640 272 L 640 254 L 700 254 L 700 194" fill="none" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#fsmArrow)"/>
+  <text x="648" y="268" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="10">warm (+ бриф)</text>
+
+  <!-- DROPPED -->
+  <rect x="1020" y="276" width="192" height="70" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.6" stroke-dasharray="5 4"/>
+  <text x="1116" y="302" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">archived + dropped</text>
+  <text x="1116" y="324" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">reopen тоже допустим</text>
+  <path d="M 800 311 L 1016 311" fill="none" stroke="#c9d1d9" stroke-width="1.4" marker-end="url(#fsmArrowGray)"/>
+  <text x="908" y="303" text-anchor="middle" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">drop (из любой живой фазы)</text>
+
+  <!-- guards -->
+  <rect x="28" y="370" width="1184" height="146" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="396" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ГЕЙТЫ И ОТБИВКИ</text>
+  <text x="48" y="420" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#3ddc84" font-weight="700">ready / go:</tspan> DoD &gt; 0, все DoD покрыты слайсами, пробы probeRef и full на диске, slice plan по профилю (strict / requireDevPlan).</text>
+  <text x="48" y="442" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#3ddc84" font-weight="700">archive:</tspan> только из diffuse (relaxed или --force — и из implement); &gt;0 слайсов, все done, все DoD verified, failures = 0, отчёт не stale.</text>
+  <text x="48" y="464" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#a78bfa" font-weight="700">run:</tspan> из propose только в hot; <tspan fill="#ff8a00" font-weight="700">propose</tspan> во время implement фазу не откатывает, но новые DoD возвращают readiness в warm.</text>
+  <text x="48" y="486" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#c9d1d9" font-weight="700">archived:</tspan> warm отбивается с подсказкой reopen; reopen активной задачи запрещён. Нелегальный ход = текст ошибки + нужный скилл.</text>
+  <text x="48" y="506" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">следующий ход по состоянию — строка next: в board, warm и тике хука</text>
+</svg>

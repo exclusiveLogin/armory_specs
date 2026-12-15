@@ -47,8 +47,35 @@
 | Уровень | Скиллы | Назначение и границы |
 |---|---|---|
 | **1. Роли** | `armory-coordinator`, `armory-explorer`, `armory-dev`, `armory-architect` | Стартовый `coordinator` активируется только по явному триггеру (`используй армори` / `armory`); при наличии `roles.json` (`Role Merge`) принудительно действует воркфлоу Armory с влитыми ограничениями проектных ролей (до `exit`, внешние роли не затрагиваются). `architect` — единственная роль с доступом к `armory_spec/canon/**`. |
-| **2. Воркфлоу** | `armory-discover`, `armory-task-create`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | Инвентаризация `voids`/`debt`, 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`), постановка `new → propose → slice → slice plan → ready → slice brief`, приземление `Orphan`, двухтактная `diffuse` → `archive`. |
+| **2. Воркфлоу (трассы)** | `armory-init`, `armory-discover`, `armory-task-create`, `armory-task-warm`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | `init` → ландшафт → драфты `design\|features\|tasks` → разбор; инвентаризация `voids`/`debt` и 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`); заведение `new [--from-draft]` в `cold`; прогрев `warm → propose → slice → slice plan → ready` и `reopen`; приземление `Orphan`; двухтактная `diffuse` → `archive`. |
 | **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Проверка связности (`heal`, SHA-256 `sources.json` и `--rehash-sources`), разбор `failures.json`, шина `.armory/bus/`, генерация/регистрация `RSI`-тулинга по схемам `schema/armory.mjs` и штатный выход (`session end`). |
+
+### 3.1. Трасса = регламент скилла
+
+**Трасса** — упорядоченные шаги скилла с командами CLI и артефактом на выходе. Договорённость жёсткая: каждое атомарное действие идёт через свой скилл, поэтому модель не придумывает каждый раз порядок шагов и формат схемы артефакта. Свои трассы у init и усыновления, у канона, у задач (заведение, прогрев, реализация, диффузия). Решения внутри трассы (что фича, какие DoD, где якорь) принимает модель; CLI их сериализует, а FSM задачи (`armory task fsm`) не пускает нелегальный переход.
+
+**Правила команды поверх трассы.** Шаги в `SKILL.md` размечены маркерами `<!-- step: <id> [locked] -->`. Команда кладёт md-оверрайды (`workflow`, `roles/<role>`, `traces/<skill>`) на уровни проект → домен → задача, и они **сливаются** со встроенной трассой (`mode: merge` по умолчанию): общий текст становится правилами, секции `## after|before|replace|remove: <step>` — вставками. Шаги `locked` заменить или убрать нельзя: `trace check` и `coherence` это ловят. Шаг 0 каждого скилла — `trace show <skill>`, хук дублирует краткую выжимку строкой `overrides: …` и одноразовым `overrides_updated` при правке. Из сессии оверрайды правит только architect ([OVERRIDES.md](OVERRIDES.md)).
+
+![Каскад оверрайдов и merge со встроенной трассой](assets/overrides-cascade.svg)
+
+![Полный цикл производства: трассы скиллов](assets/production-cycle-traces.svg)
+
+### 3.2. Индекс «состояние → трасса»
+
+| Состояние / ситуация | Трасса | Первая команда |
+|---|---|---|
+| Новый проект, дрейф хешей, «пересобери карту» | `armory-init` | `init` |
+| Задачи из описания человека | `armory-init` → `armory-task-create` | `draft add --slice tasks`, `new --from-draft` |
+| Файл без владельца / якоря | `armory-ground` | `ground --file ... --investigate` |
+| Новое правило Canon | `armory-canon-create` / `armory-architect` | `canon add` |
+| Задача `cold` или на паузе | `armory-task-warm` | `warm <id>` |
+| Задача `warm` → `hot` | `armory-task-warm` | `propose`, `slice`, `slice plan`, `ready` |
+| Задача `hot`, слайсы открыты | `armory-dev` | `slice status --status doing`, `run` |
+| Красные пробы, `reject` | `armory-pain` | `pain --task <id>` |
+| Все слайсы в `review` | `armory-diffuse` | `diffuse --task <id>` |
+| Задача в архиве, нужна доработка | `armory-task-warm` | `reopen <id>` |
+
+Строка `next:` в `board`, `warm` и тике хука вычисляется из того же состояния и называет трассу и первую команду.
 
 ---
 

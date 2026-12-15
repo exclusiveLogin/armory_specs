@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470">
+  <defs>
+    <linearGradient id="towBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="towGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="470" rx="14" fill="url(#towBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1200" height="470" rx="14" fill="url(#towGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ОВЕРЛЕЙ ЗАДАЧИ · РАБОЧЕЕ ПРОСТРАНСТВО ДО ARCHIVE</text>
+  <text x="1172" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">создаёт new · уносит archive</text>
+  <line x1="20" y1="48" x2="1180" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- tree -->
+  <rect x="28" y="66" width="440" height="300" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.55"/>
+  <text x="46" y="92" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory_spec/tasks/&lt;id&gt;/  · Git</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    <text x="58" y="122" fill="#f0f6fc">├─ meta.json</text>
+    <text x="250" y="122" fill="#8b949e">phase · readiness · scope</text>
+    <text x="58" y="148" fill="#f0f6fc">├─ dod.json</text>
+    <text x="250" y="148" fill="#8b949e">критерии · verified</text>
+    <text x="58" y="174" fill="#f0f6fc">├─ probes/*.mjs</text>
+    <text x="250" y="174" fill="#8b949e">exit 0 = PASS</text>
+    <text x="58" y="200" fill="#f0f6fc">├─ slices/&lt;S&gt;.md</text>
+    <text x="250" y="200" fill="#8b949e">бриф для fresh dev</text>
+    <text x="58" y="226" fill="#f0f6fc">├─ decisions.md</text>
+    <text x="250" y="226" fill="#8b949e">живые договорённости</text>
+    <text x="58" y="252" fill="#f0f6fc">└─ handoffs.jsonl</text>
+    <text x="250" y="252" fill="#8b949e">эстафета ролей</text>
+  </g>
+  <line x1="46" y1="272" x2="450" y2="272" stroke="#1e2a3b"/>
+  <text x="46" y="296" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">.armory/state/&lt;id&gt;/  · runtime, не в Git</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    <text x="58" y="322" fill="#f0f6fc">├─ failures.json</text>
+    <text x="250" y="322" fill="#8b949e">боль: только FAIL</text>
+    <text x="58" y="348" fill="#f0f6fc">└─ active-set.json</text>
+    <text x="250" y="348" fill="#8b949e">какие пробы активны</text>
+  </g>
+
+  <!-- writers -->
+  <rect x="496" y="66" width="216" height="300" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.6"/>
+  <text x="512" y="92" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">COORDINATOR / PROPOSER</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9fb0c3">
+    <text x="512" y="122">meta: new · propose · slice</text>
+    <text x="512" y="142">ready · warm · reopen</text>
+    <text x="512" y="170">dod.json: propose --dod</text>
+    <text x="512" y="198">probes/: пишет пробы</text>
+    <text x="512" y="226">slices/: slice plan · brief</text>
+    <text x="512" y="254">handoffs: handoff → dev</text>
+    <text x="512" y="282">decisions.md: решения</text>
+  </g>
+  <text x="512" y="350" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-task-create · -warm</text>
+
+  <rect x="728" y="66" width="216" height="300" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="744" y="92" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">DEV</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9fb0c3">
+    <text x="744" y="122">читает slices/&lt;S&gt;.md</text>
+    <text x="744" y="142">и decisions.md</text>
+    <text x="744" y="170">meta: slice status</text>
+    <text x="744" y="190">doing → review</text>
+    <text x="744" y="218">failures.json: run</text>
+    <text x="744" y="246">код только в scope</text>
+    <text x="744" y="274">probes/ — не правит</text>
+    <text x="744" y="294">в strict (deny)</text>
+  </g>
+  <text x="744" y="350" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-dev · armory-pain</text>
+
+  <rect x="960" y="66" width="212" height="300" rx="10" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="976" y="92" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">DIFFUSER</text>
+  <g font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" fill="#9fb0c3">
+    <text x="976" y="122">dod.json: verified</text>
+    <text x="976" y="142">(probe / review)</text>
+    <text x="976" y="170">meta: phase diffuse,</text>
+    <text x="976" y="190">слайсы review → done</text>
+    <text x="976" y="218">reject: doing + боль</text>
+    <text x="976" y="238">+ handoffs → dev</text>
+    <text x="976" y="266">archive: уносит</text>
+    <text x="976" y="286">весь оверлей</text>
+  </g>
+  <text x="976" y="350" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-diffuse</text>
+
+  <!-- archive strip -->
+  <rect x="28" y="386" width="1144" height="64" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="412" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">НА ARCHIVE</text>
+  <text x="48" y="434" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">оверлей → tasks/archive/&lt;id&gt;/ · DoD и пробы → baseline/ · затенённые пробы → history/ · сжатый итог → goals/&lt;id&gt;.md · доработка — только reopen (&lt;id&gt;.rN)</text>
+</svg>
