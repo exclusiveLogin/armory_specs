@@ -61,7 +61,7 @@
   <polygon points="636,240 625,234 625,246" fill="#fdba74"/>
   <rect x="536" y="198" width="90" height="34" rx="7" fill="#17130d" stroke="#ff8a00" stroke-opacity="0.5"/>
   <text x="581" y="213" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">черновик</text>
-  <text x="581" y="226" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5">inferred</text>
+  <text x="581" y="226" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5">не ребро</text>
 
   <!-- RIGHT PANEL: ARMORY -->
   <text x="638" y="78" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
@@ -80,7 +80,7 @@
   <!-- Step 2 Armory -->
   <rect x="660" y="206" width="482" height="68" rx="8" fill="#0d1a24" stroke="#a78bfa" stroke-opacity="0.55"/>
   <text x="678" y="230" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ПРОДУКТОВЫЙ ГРАФ ОБЕЩАНИЙ И КЕШ</text>
-  <text x="678" y="252" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Canon → Feature → DoD → проба · ADR · кеш по depends_on</text>
+  <text x="678" y="252" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Canon → Feature → DoD → проба · ADR · кеш фичи по ключу</text>
 
   <line x1="901" y1="274" x2="901" y2="296" stroke="#3ddc84" stroke-width="2"/>
   <polygon points="901,304 895,294 907,294" fill="#3ddc84"/>
@@ -88,7 +88,7 @@
   <!-- Step 3 Armory -->
   <rect x="660" y="306" width="482" height="60" rx="8" fill="#0d2219" stroke="#3ddc84" stroke-opacity="0.6"/>
   <text x="678" y="330" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">3 · ЛЕСТНИЦА ДОВЕРИЯ L0 → L1 → L2 → L3 → ЧЕЛОВЕК</text>
-  <text x="678" y="350" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Расщепление широких проб · прогон только задетой дельты</text>
+  <text x="678" y="350" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">рабочий контур — дельта; приёмка — весь Baseline</text>
 
   <!-- Step 4 Armory -->
   <rect x="660" y="382" width="482" height="76" rx="8" fill="#0b1b1d" stroke="#67e8f9" stroke-opacity="0.55"/>

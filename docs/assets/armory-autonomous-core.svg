@@ -62,13 +62,13 @@
   </text>
 
   <rect x="340" y="142" width="152" height="36" rx="7" fill="#09131c" stroke="#67e8f9" stroke-opacity="0.6"/>
-  <text x="416" y="165" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">armory task</text>
+  <text x="416" y="165" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">armory init</text>
 
   <line x1="494" y1="160" x2="514" y2="160" stroke="#67e8f9" stroke-width="2"/>
   <polygon points="522,160 513,155 513,165" fill="#67e8f9"/>
 
   <rect x="524" y="142" width="152" height="36" rx="7" fill="#09131c" stroke="#67e8f9" stroke-opacity="0.6"/>
-  <text x="600" y="165" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">armory check</text>
+  <text x="600" y="165" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">armory task</text>
 
   <line x1="678" y1="160" x2="698" y2="160" stroke="#3ddc84" stroke-width="2"/>
   <polygon points="706,160 697,155 697,165" fill="#3ddc84"/>
@@ -118,7 +118,7 @@
     ДВИЖОК ДЕТЕРМИНИЗМА И ДИФФУЗИИ
   </text>
   <text x="340" y="382" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
-    Canon → Feature → DoD → Пробы · вычисляемая strength · кеш по depends_on
+    Canon → Feature → DoD → Пробы · вычисляемая strength · кеш фичи по ключу
   </text>
   <text x="340" y="404" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
     failures.json на реализации · двухтактная диффузия · сжатие архива в goals/&lt;id&gt;.md · tamper-защита
@@ -151,7 +151,7 @@
 
   <rect x="964" y="366" width="182" height="64" rx="8" fill="#111622" stroke="#4b5563" stroke-opacity="0.6"/>
   <text x="1055" y="392" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">AST / Call-граф</text>
-  <text x="1055" y="412" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">черновики inferred-связей</text>
+  <text x="1055" y="412" text-anchor="middle" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">черновик, не ребро графа</text>
 
   <!-- Footer -->
   <rect x="36" y="472" width="1128" height="44" rx="8" fill="#0a1019" stroke="#1e2a3b" stroke-width="1"/>
