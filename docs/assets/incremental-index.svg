@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+  <defs>
+    <linearGradient id="ixBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="ixGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="ixArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="ixArrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="520" rx="14" fill="url(#ixBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="520" rx="14" fill="url(#ixGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ИНКРЕМЕНТАЛЬНЫЙ DISCOVER · ОТПЕЧАТОК → ДЕЛЬТА → ИНДЕКС</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">стоимость растёт с дельтой</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <g font-family="ui-monospace, Consolas, monospace">
+    <!-- 1 Отпечаток -->
+    <text x="40" y="76" fill="#8b949e" font-size="11" letter-spacing="1.5">1 · ОТПЕЧАТОК</text>
+    <rect x="40" y="88" width="340" height="150" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="112" fill="#67e8f9" font-size="12" font-weight="700">sha256(HEAD + тройки)</text>
+    <text x="56" y="136" fill="#c9d1d9" font-size="11">для каждого грязного и</text>
+    <text x="56" y="154" fill="#c9d1d9" font-size="11">неотслеживаемого файла:</text>
+    <text x="56" y="174" fill="#4ade80" font-size="11">(путь, size, mtimeNs)</text>
+    <text x="56" y="200" fill="#9fb0c3" font-size="10">повторная правка M-файла меняет mtime</text>
+    <text x="56" y="218" fill="#9fb0c3" font-size="10">→ попадает в дельту</text>
+
+    <text x="40" y="262" fill="#8b949e" font-size="11" letter-spacing="1.5">КОГДА СРАВНИВАЕТСЯ</text>
+    <rect x="40" y="274" width="340" height="80" rx="10" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="56" y="298" fill="#c9d1d9" font-size="11">вход любой команды Armory</text>
+    <text x="56" y="318" fill="#c9d1d9" font-size="11">тик prompt-submit (раз на ход)</text>
+    <text x="56" y="340" fill="#6b7686" font-size="10">хуки на запись только читают индекс</text>
+
+    <line x1="380" y1="160" x2="420" y2="160" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#ixArrow)"/>
+    <text x="400" y="150" text-anchor="middle" fill="#9fb0c3" font-size="10">изменился</text>
+
+    <!-- 2 Дельта -->
+    <text x="424" y="76" fill="#8b949e" font-size="11" letter-spacing="1.5">2 · ДЕЛЬТА ОТ indexedAt</text>
+    <rect x="424" y="88" width="380" height="266" rx="10" fill="#0a0f18" stroke="#1e2a3b"/>
+    <rect x="440" y="102" width="348" height="52" rx="8" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.8"/>
+    <text x="456" y="124" fill="#4ade80" font-size="12" font-weight="700">A  новый</text>
+    <text x="456" y="142" fill="#9fb0c3" font-size="10">кандидат в сироты + idom_hint</text>
+    <rect x="440" y="162" width="348" height="52" rx="8" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="456" y="184" fill="#67e8f9" font-size="12" font-weight="700">M  изменён</text>
+    <text x="456" y="202" fill="#9fb0c3" font-size="10">вход в лестницу доверия</text>
+    <rect x="440" y="222" width="348" height="52" rx="8" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.8"/>
+    <text x="456" y="244" fill="#f472b6" font-size="12" font-weight="700">D  удалён</text>
+    <text x="456" y="262" fill="#9fb0c3" font-size="10">все codeRefs → unverified + долг; часть → L1</text>
+    <rect x="440" y="282" width="348" height="52" rx="8" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.8"/>
+    <text x="456" y="304" fill="#a78bfa" font-size="12" font-weight="700">R  переименован</text>
+    <text x="456" y="322" fill="#9fb0c3" font-size="10">перенести рёбра, codeRefs, хеши</text>
+
+    <line x1="804" y1="160" x2="844" y2="160" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#ixArrow)"/>
+
+    <!-- 3 Индекс -->
+    <text x="848" y="76" fill="#8b949e" font-size="11" letter-spacing="1.5">3 · ЛОКАЛЬНЫЙ ИНДЕКС</text>
+    <rect x="848" y="88" width="352" height="130" rx="10" fill="#0a1a1c" stroke="#00f0ff" stroke-opacity="0.8"/>
+    <text x="864" y="112" fill="#00f0ff" font-size="12" font-weight="700">.armory/cache/index/</text>
+    <text x="864" y="136" fill="#c9d1d9" font-size="11">владельцы · рёбра · indexedAt</text>
+    <text x="864" y="156" fill="#9fb0c3" font-size="10">не в git: пересобирается из разметки</text>
+    <text x="864" y="174" fill="#9fb0c3" font-size="10">запись под index.lock, атомарно</text>
+    <text x="864" y="200" fill="#6b7686" font-size="10">indexedAt не предок HEAD → полная пересборка</text>
+
+    <rect x="848" y="230" width="352" height="124" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.75"/>
+    <text x="864" y="254" fill="#ff8a00" font-size="12" font-weight="700">ПОПУТНО ИЗ ДЕЛЬТЫ</text>
+    <text x="864" y="278" fill="#c9d1d9" font-size="11">PROTECTED_SETS задеты, снимка нет</text>
+    <text x="864" y="294" fill="#9fb0c3" font-size="10">→ цель tamper (вне сессии)</text>
+    <text x="864" y="318" fill="#c9d1d9" font-size="11">новый fix-коммит по архивной задаче</text>
+    <text x="864" y="334" fill="#9fb0c3" font-size="10">→ цель miss (кандидат)</text>
+  </g>
+
+  <!-- Нижняя полоса: точки вызова -->
+  <line x1="20" y1="378" x2="1220" y2="378" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="40" y="404" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ТОЧКИ ВЫЗОВА В ЦИКЛЕ ЗАДАЧИ</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="40" y="418" width="260" height="70" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="56" y="440" fill="#c9d1d9" font-weight="700">тик prompt-submit</text>
+    <text x="56" y="460" fill="#9fb0c3" font-size="10">одно уведомление:</text>
+    <text x="56" y="476" fill="#9fb0c3" font-size="10">N файлов без владельца</text>
+    <line x1="300" y1="453" x2="320" y2="453" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ixArrow)"/>
+
+    <rect x="324" y="418" width="280" height="70" rx="8" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.75"/>
+    <text x="340" y="440" fill="#ff8a00" font-weight="700">ready / armory task</text>
+    <text x="340" y="460" fill="#9fb0c3" font-size="10">чистое дерево (кроме cleanCheck.ignore)</text>
+    <text x="340" y="476" fill="#9fb0c3" font-size="10">→ readyAt = HEAD, иначе объяснение</text>
+    <line x1="604" y1="453" x2="624" y2="453" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ixArrow)"/>
+
+    <rect x="628" y="418" width="260" height="70" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="644" y="440" fill="#c9d1d9" font-weight="700">diffuse</text>
+    <text x="644" y="460" fill="#9fb0c3" font-size="10">git diff readyAt</text>
+    <text x="644" y="476" fill="#9fb0c3" font-size="10">+ неотслеживаемые</text>
+    <line x1="888" y1="453" x2="908" y2="453" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ixArrow)"/>
+
+    <rect x="912" y="418" width="288" height="70" rx="8" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.85"/>
+    <text x="928" y="440" fill="#4ade80" font-weight="700">archive замыкает</text>
+    <text x="928" y="460" fill="#9fb0c3" font-size="10">дельта → sources.json, rehash</text>
+    <text x="928" y="476" fill="#9fb0c3" font-size="10">только дельты, indexedAt = HEAD</text>
+  </g>
+  <text x="40" y="508" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">docs/INDEX.md</text>
+</svg>
