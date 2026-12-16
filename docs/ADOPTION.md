@@ -1,0 +1,120 @@
+# Трёхуровневое усыновление проекта, `Role Merge` и маркеры когеренции
+
+> Единый протокол знакомства Armory Specs с существующим или новым проектом: от HLD и ролевой команды до Merkle-фич, `JSONL`-рёбер и SHA-256 контроля дрейфа.
+
+![Трёхуровневое усыновление, Role Merge и маркеры когеренции](assets/three-level-adoption-role-merge.svg)
+
+---
+
+## 1. Зачем чёткий план знакомства (`Adoption`)
+
+Без стандарта знакомства агент при входе в незнакомый репозиторий либо пытается прочитать всё подряд (переполняя контекст), либо начинает хаотично менять код поверх чужих ролевых правил.
+
+Armory делит усыновление на **три строгих уровня (`L1 → L2 → L3`)**, где каждый уровень оставляет проверяемый и хешируемый артефакт внутри `armory_spec/`:
+
+| Уровень | Что вычитывается | Во что превращается в `armory_spec/` | Команда |
+|---|---|---|---|
+| **L1 — Канон, HLD и роли** | `AGENTS.md`, ТЗ/HLD, правила проекта, проектные роли | `canon/rules.json` + `canon/<domain>/*.md` + `roles.json` (`Role Merge`) | `armory roles merge` / `adopt --level 1` |
+| **L2 — Код, `Features + DoD` и хеши** | Исходники, тесты, спецификации фич | `features/<F-ID>.json` (Merkle) + `graph/edges.jsonl` + `graph/sources.json` (SHA-256) | `armory feature add\|link` / `adopt --level 2 --rehash` |
+| **L3 — Мета и история** | Журналы (`.factory/`), `meta.json`, чаты, доски, отчёты | `history/adopted-runs.jsonl` + рёбра `adopted_from` (с учётом изоляции) | `armory adopt --level 3` |
+
+---
+
+## 2. Уровень 1 (`L1`): Канон и `Role Merge` (принудительный воркфлоу)
+
+### Проблема конкурирующих ролей
+
+Если в проекте уже описана ролевая команда (например, `lead`, `analyst`, `developer`, `designer`, `tester` + внешние `auditor` / `judge`), есть два пути:
+- ❌ **Отдать `dev` старому воркфлоу проекта:** ломается дисциплина Armory (`propose → slice brief → run/pain → two-tact diffuse → archive`), теряются гейты и `failures.json`;
+- ✅ **`Role Merge` с принудительным переключателем воркфлоу (`armory_spec/roles.json`):** при знакомстве Armory вычитывает проектные роли, **вливает недостающие доменные ограничения внутрь собственных ролей Armory**, а внешние роли приёмки/суда оставляет нетронутыми.
+
+### Механика переключения (принудительно через промпт/хук)
+
+1. При `armory roles merge` формируется `armory_spec/roles.json`:
+   - `workflowOwner: "armory"` и `fallbackWorkflow: "project"` (`forcePromptSwitch: true`);
+   - `sourceDocs`: пути и SHA-256 хеши проектных документов ролей (например, `doc/roles.md`, `orchestrators/rules.md`);
+   - `externalRoles`: внешние независимые роли (например, `["auditor", "judge"]`), которые **не поглощаются** и сохраняют свой контур;
+   - `mergedRoles`: маппинг на внутренние роли Armory (`coordinator`, `explorer`, `proposer`, `dev`, `diffuser`, `architect`) с `absorbedProjectRoles` и `injectedRules`.
+2. **Пока сессия Armory активна:** хуки (`<armory kind="bootstrap|tick">`) и JIT-бриф (`<armory kind="jit">`) принудительно указывают: действует **именно воркфлоу Armory** + влитые правила для текущей роли, а проектный воркфлоу заморожен.
+3. **При выходе (`armory-exit`):** тег `<armory kind="exit" active="false">` снимает переопределение и явно возвращает штатный проектный воркфлоу и исходные роли.
+
+---
+
+## 3. Уровень 2 (`L2`): Merkle-фичи, `JSONL`-рёбра и SHA-256 маркеры когеренции
+
+### Почему отдельные Merkle-файлы фич + `edges.jsonl`
+
+Хранить все фичи и все связи в одном монолитном JSON-графе неудобно: при параллельной работе разных чатов растут конфликты слияния, а при росте проекта нельзя точечно прочитать одну фичу.
+
+1. **Фичи как Merkle-файлы (`armory_spec/features/<F-ID>.json`):**
+   - каждая фича лежит в отдельном файле (имя = `ID`, например `F-AUTH-OAUTH.json`);
+   - содержит `canonRefs`, `docs`, `dodIds`, `codeRefs[]` (`file`, `anchorId`, `symbol`, `fileHash`) и `dependsOn`;
+   - несёт собственный канонический SHA-256-хеш `hash` (`computeFeatureHash`), который входит в `featuresHash` в `triad.json`.
+2. **Связи в append-only JSONL (`armory_spec/graph/edges.jsonl`):**
+   - каждая связь пишется одной строкой (`{ op: "link"|"unlink", from, to, kind, at }`);
+   - поддерживаются типы: `scope`, `verifies`, `implements`, `depends_on`, `grounds`, `touches`, `adopted_from`, `belongs_to`;
+   - **почему JSONL:** мгновенный поиск через `rg` / `Grep`, минимальные merge-конфликты, прозрачный аудит-трейл для мониторинга и простая склейка с `features/*.json` в проекцию `triad.json` (`edgesHash`).
+
+### Маркеры когеренции и SHA-256 хеши исходников (`armory_spec/graph/sources.json`)
+
+После разметки фич с привязанных файлов (исходники из `codeRefs` / `baseline[].scope`, документы из `canon.docs` / `features[].docs`, документы ролей из `roles.sourceDocs`) снимаются эталонные **SHA-256 хеши** в `armory_spec/graph/sources.json`:
+
+- `sourcesRootHash` — общий Merkle-корень всех размеченных файлов;
+- `featuresRootHash`, `edgesHash`, `roleMergeHash` — слепки соответствующих слоёв;
+- **`coherenceState` (маркер когеренции):**
+  - `clean` — все размеченные файлы, Merkle-фичи и роли совпадают с эталонными хешами;
+  - `drifted` — хотя бы один размеченный файл изменился после снятия хешей (в `driftedFiles` перечислены точные пути);
+  - `stale` — индекс ещё не синхронизирован с новыми фичами/слоями.
+
+**Реакция контура на дрейф:**
+- `armory coherence` завершается с ошибкой (`status="fail"`, `sources="drifted"`) и перечисляет файлы, ушедшие от разметки;
+- тикер `prompt-submit` при обнаружении `coherenceState === 'drifted'` выдаёт `<armory>`-сигнал с просьбой перепроверить разметку;
+- после проверки/обновления фич хеши переснимаются командой `armory coherence --rehash-sources` (возвращает `clean`).
+
+---
+
+## 4. Уровень 3 (`L3`): Усыновление меты, журналов, чатов и досок
+
+На третьем уровне Armory собирает исторический контекст проекта (журналы задач, `meta.json`, решения из трекеров/досок) в `armory_spec/history/adopted-runs.jsonl`:
+- в обычном проекте читаются `.factory/journal.jsonl`, доски и мета с привязкой к фичам через рёбра `adopted_from`;
+- **соблюдение `Canon`-изоляции:** если в проекте действует правило изоляции (например, `CANON-AUDIT-ISOLATION` в бенчмарках), `L3` категорически не читает чужие прогоны и `audit/` — переносит только указанный `--run <dir>` (свой текущий прогон) либо открытый агрегат отчётов (`reports/index.json`).
+
+---
+
+## 5. Быстрый рецепт усыновления (CLI)
+
+```bash
+# L1: Канон + слияние проектных ролей (Role Merge)
+node tools/armory.mjs roles merge --doc doc/roles.md --doc orchestrators/rules.md
+
+# L2: Регистрация Merkle-фич и рёбер в edges.jsonl
+node tools/armory.mjs feature add --id F-AUTH --title "Аутентификация" --domain auth \
+  --canon CANON-AUTH --dod DOD-AUTH-1 --doc docs/AUTH.md --file src/auth/index.mjs
+node tools/armory.mjs feature link --from F-AUTH --to F-BILL --kind depends_on
+
+# L1+L2+L3: Сборка Триады, снятие SHA-256 хешей исходников и проверка когеренции
+node tools/armory.mjs adopt --level all --rehash
+node tools/armory.mjs discover
+node tools/armory.mjs coherence
+
+# После правок вне цикла (когда маркер стал drifted) — проверить разметку и переснять хеши:
+node tools/armory.mjs coherence --rehash-sources
+```
+
+---
+
+## 6. Навигация, поиск по артефактам и самогенерация `RSI`-тулзов
+
+Чтобы новая сессия или модель сразу понимала, **где что лежит и как искать без чтения всего репозитория**, работают три опоры:
+
+1. **Единый CLI-поиск (`armory query`):**
+   - по файлу кода: `node tools/armory.mjs query --file src/auth/index.mjs` (сразу возвращает владеющую Merkle-фичу, `DoD`, `Canon`, доменный шард, `fileHash` и рёбра);
+   - по узлу или домену: `node tools/armory.mjs query --id F-AUTH` или `--domain auth`;
+   - по типу связи или подстроке: `node tools/armory.mjs query --edge-kind depends_on --grep auth`.
+2. **Быстрый текстовый поиск в `JSONL` и точечное чтение:**
+   - сам `armory_spec/graph/triad.json` остаётся тонким оглавлением (без массивов `nodes[]`/`edges[]` — только хеши, `stats`, `features{}` и `domains{}`);
+   - весь контент графа вынесен в плоские **`armory_spec/graph/nodes.jsonl`** и **`armory_spec/graph/edges.jsonl`**, которые ищутся напрямую через `rg "<ID|file>" armory_spec/graph/nodes.jsonl armory_spec/graph/edges.jsonl`;
+   - детали одной фичи берутся только из `armory_spec/features/<F-ID>.json`, а домена — из `armory_spec/graph/domains/<domain>.json`.
+3. **Схемы для генерации своих тулзов (`RSI / codemode`):**
+   - все форматы описаны в `schema/armory.mjs` (`FeatureFile`, `EdgeRecord`, `SourcesIndex`, `TriadGraph`, `RoleMergeFile`), а готовые хелперы чтения лежат в `tools/armory-core.mjs`;
+   - модель может сгенерировать собственный прикладной скрипт в `.armory/rsi/<name>.mjs` (см. скилл `armory-rsi`), зарегистрировать его через `armory tool register` и при пользе перенести в `armory_spec/codemode/` (`tool promote`).

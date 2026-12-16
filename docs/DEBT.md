@@ -17,4 +17,10 @@
 
 > Термин **`undocumented`** относится исключительно к дрейфу `code > docs` (отсутствие спецификации для существующего кода). Для обозначения гибкого пространства продуктовых фич вне `Canon` используется отдельный термин **адаптивный слой** ([CANON-AND-MATRIX.md](CANON-AND-MATRIX.md)).
 
-См. также: [ARCHITECTURE.md](ARCHITECTURE.md), [WORKFLOW.md](WORKFLOW.md), [LAYERED-DIFFUSION.md](LAYERED-DIFFUSION.md).
+## Поэтапное SLAM-усыновление `Orphans` при движении по коду
+
+Участки кода, конфигов или документации без `DoD` и якорей (`Orphan`) не размечаются на всём репозитории заранее. При касании такого участка в задаче работает поэтапный **SLAM-подход**:
+- **`investigate` (короткий SLAM по месту / длинный через соседей):** если зона критична или связана с `Canon`/`@extern`, сначала ставятся якоря (`@scope`, `@feature`), фиксируется `Baseline` (`as-is` поведение через `Feature + DoD + probe`, при необходимости опираясь на соседние домены и Триаду), и только потом выполняется изменение как дельта;
+- **`wild`:** для изолированного/второстепенного кода заводится только слой задачи, старый код остаётся `orphan`, а после `archive` принятые `DoD` кристаллизуются в первый `Baseline` с пометкой `origin: "wild"` (без ложной иллюзии полного покрытия старого модуля). Подробно — [WORKFLOW.md](WORKFLOW.md) и [TRIAD-GRAPH.md](TRIAD-GRAPH.md).
+
+См. также: [ARCHITECTURE.md](ARCHITECTURE.md), [WORKFLOW.md](WORKFLOW.md), [LAYERED-DIFFUSION.md](LAYERED-DIFFUSION.md), [TRIAD-GRAPH.md](TRIAD-GRAPH.md).
