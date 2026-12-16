@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+  <defs>
+    <linearGradient id="tlBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="tlGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="tlArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="tlArrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4ade80"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="520" rx="14" fill="url(#tlBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="520" rx="14" fill="url(#tlGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ЛЕСТНИЦА ДОВЕРИЯ · ОТ ПРОБ К CANON ПО СИГНАЛАМ СОМНЕНИЯ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">diffuse · armory accept</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <g font-family="ui-monospace, Consolas, monospace">
+    <!-- ступени снизу вверх -->
+    <rect x="40" y="400" width="520" height="70" rx="10" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.85"/>
+    <text x="58" y="426" fill="#4ade80" font-size="13" font-weight="700">L0 · ПРОБЫ</text>
+    <text x="58" y="448" fill="#c9d1d9" font-size="11">верим зелёным: проба не менялась, хеши scope</text>
+    <text x="58" y="462" fill="#c9d1d9" font-size="11">совпали с кешем, strength = strong</text>
+
+    <rect x="120" y="310" width="520" height="70" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.85"/>
+    <text x="138" y="336" fill="#67e8f9" font-size="13" font-weight="700">L1 · DoD</text>
+    <text x="138" y="358" fill="#c9d1d9" font-size="11">покрывает ли проба всё ещё формулировку DoD</text>
+    <text x="138" y="372" fill="#9fb0c3" font-size="10">проба изменена · strength medium/weak · characterization · вне scope</text>
+
+    <rect x="200" y="220" width="520" height="70" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.85"/>
+    <text x="218" y="246" fill="#a78bfa" font-size="13" font-weight="700">L2 · FEATURE</text>
+    <text x="218" y="268" fill="#c9d1d9" font-size="11">прицельная вычитка verbal-критериев по досье</text>
+    <text x="218" y="282" fill="#9fb0c3" font-size="10">verbal в зоне дельты · несколько DoD фичи · origin: wild</text>
+
+    <rect x="280" y="130" width="520" height="70" rx="10" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="298" y="156" fill="#f472b6" font-size="13" font-weight="700">L3 · CANON (медленный предиктор)</text>
+    <text x="298" y="178" fill="#c9d1d9" font-size="11">вычитка правила по хункам</text>
+    <text x="298" y="192" fill="#9fb0c3" font-size="10">дельта в scope правила · правило verbal</text>
+
+    <rect x="360" y="64" width="300" height="48" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.85"/>
+    <text x="510" y="86" text-anchor="middle" fill="#ff8a00" font-size="13" font-weight="700">ЧЕЛОВЕК (HITL)</text>
+    <text x="510" y="103" text-anchor="middle" fill="#9fb0c3" font-size="10">конфликт · варианты с последствиями</text>
+
+    <path d="M 300 400 L 300 384" stroke="#ff8a00" stroke-width="1.6" marker-end="url(#tlArrow)"/>
+    <path d="M 380 310 L 380 294" stroke="#ff8a00" stroke-width="1.6" marker-end="url(#tlArrow)"/>
+    <path d="M 460 220 L 460 204" stroke="#ff8a00" stroke-width="1.6" marker-end="url(#tlArrow)"/>
+    <path d="M 510 130 L 510 116" stroke="#ff8a00" stroke-width="1.6" marker-end="url(#tlArrow)"/>
+    <text x="310" y="396" fill="#ff8a00" font-size="10">сомнение</text>
+
+    <path d="M 560 435 L 640 435" stroke="#4ade80" stroke-width="1.6" marker-end="url(#tlArrowGreen)"/>
+    <text x="650" y="430" fill="#4ade80" font-size="11" font-weight="700">нет сомнений</text>
+    <text x="650" y="446" fill="#9fb0c3" font-size="10">принято из кеша или прогоном</text>
+  </g>
+
+  <!-- Правая колонка -->
+  <g font-family="ui-monospace, Consolas, monospace">
+    <rect x="860" y="64" width="340" height="190" rx="10" fill="#0a0f18" stroke="#1e2a3b"/>
+    <text x="878" y="88" fill="#8b949e" font-size="11" letter-spacing="1.5">ВЫБОР СТУПЕНИ</text>
+    <text x="878" y="114" fill="#c9d1d9" font-size="11">сумма весов сработавших</text>
+    <text x="878" y="132" fill="#c9d1d9" font-size="11">сигналов + правила таблицы</text>
+    <text x="878" y="160" fill="#9fb0c3" font-size="10">веса: armory_spec/signals.json</text>
+    <text x="878" y="178" fill="#9fb0c3" font-size="10">старт — ручные; позже калибрует ADAS</text>
+    <text x="878" y="206" fill="#9fb0c3" font-size="10">вычитка L2–L3: текущая модель</text>
+    <text x="878" y="224" fill="#9fb0c3" font-size="10">в роли diffuser по досье</text>
+
+    <rect x="860" y="272" width="340" height="130" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.6"/>
+    <text x="878" y="296" fill="#ff8a00" font-size="11" letter-spacing="1.5">ГРАНИЦА</text>
+    <text x="878" y="322" fill="#c9d1d9" font-size="11">предикторы только поднимают</text>
+    <text x="878" y="340" fill="#c9d1d9" font-size="11">ступень</text>
+    <text x="878" y="366" fill="#9fb0c3" font-size="10">опустить ниже минимума профиля</text>
+    <text x="878" y="384" fill="#9fb0c3" font-size="10">или засчитать узел — нельзя</text>
+
+    <rect x="860" y="420" width="340" height="50" rx="10" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="878" y="442" fill="#c9d1d9" font-size="11">приёмка решается только PASS/FAIL</text>
+    <text x="878" y="460" fill="#9fb0c3" font-size="10">strength — сколько верить зелёному</text>
+  </g>
+  <text x="40" y="500" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">docs/EVOLUTION.md · раздел 7</text>
+</svg>
