@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <linearGradient id="ovBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="ovGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="ovArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="ovArrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="ovArrowOrange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="560" rx="14" fill="url(#ovBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="560" rx="14" fill="url(#ovGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ПРАВИЛА КОМАНДЫ · КАСКАД ОВЕРРАЙДОВ · MERGE СО ВСТРОЕННОЙ ТРАССОЙ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">armory trace show &lt;skill&gt;</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Колонка 1: каскад уровней -->
+  <text x="40" y="76" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">1 · КАСКАД (сверху вниз)</text>
+
+  <rect x="40" y="88" width="380" height="92" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.75"/>
+  <text x="56" y="110" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ПРОЕКТ</text>
+  <text x="404" y="110" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory_spec/overrides/</text>
+  <text x="56" y="134" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">workflow.md → roles/&lt;role&gt;.md → traces/&lt;skill&gt;.md</text>
+  <text x="56" y="156" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">+ traversal.md — оптика init / explorer</text>
+  <text x="56" y="172" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">нет файла — уровень пропускается</text>
+
+  <line x1="230" y1="182" x2="230" y2="206" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ovArrow)"/>
+
+  <rect x="40" y="210" width="380" height="72" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.75"/>
+  <text x="56" y="232" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ДОМЕН</text>
+  <text x="404" y="232" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">overrides/domains/&lt;d&gt;/</text>
+  <text x="56" y="256" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">те же типы файлов, только для домена</text>
+  <text x="56" y="272" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">trace show --domain &lt;d&gt;</text>
+
+  <line x1="230" y1="284" x2="230" y2="308" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ovArrow)"/>
+
+  <rect x="40" y="312" width="380" height="90" rx="10" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.8"/>
+  <text x="56" y="334" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ЗАДАЧА</text>
+  <text x="404" y="334" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">tasks/&lt;id&gt;/overrides/</text>
+  <text x="56" y="358" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">пока задача активна (trace show --task)</text>
+  <text x="56" y="378" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="10">mode: replace — отбрасывает слой того же</text>
+  <text x="56" y="392" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="10">типа с уровней выше</text>
+
+  <!-- стрелка в итоговую трассу -->
+  <path d="M 420 245 C 445 245 445 245 468 245" fill="none" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#ovArrow)"/>
+  <text x="444" y="236" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">merge</text>
+
+  <!-- Колонка 2: итоговая трасса -->
+  <text x="472" y="76" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">2 · ИТОГОВАЯ ТРАССА armory-dev</text>
+  <rect x="472" y="88" width="370" height="314" rx="10" fill="#0a0f18" stroke="#1e2a3b"/>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="488" y="98" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="113" fill="#c9d1d9">0 overrides</text><text x="814" y="113" text-anchor="end" fill="#ff8a00">locked</text>
+    <rect x="488" y="126" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="141" fill="#c9d1d9">1 status</text><text x="814" y="141" text-anchor="end" fill="#ff8a00">locked</text>
+    <rect x="488" y="154" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="169" fill="#c9d1d9">2 brief</text>
+    <rect x="488" y="182" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="197" fill="#c9d1d9">3 implement</text><text x="814" y="197" text-anchor="end" fill="#ff8a00">locked</text>
+    <rect x="488" y="210" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="225" fill="#c9d1d9">4 slice-doing</text>
+    <rect x="488" y="238" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="253" fill="#c9d1d9">5 probes</text><text x="814" y="253" text-anchor="end" fill="#ff8a00">locked</text>
+    <rect x="506" y="266" width="320" height="22" rx="6" fill="#1a0f1a" stroke="#f472b6"/>
+    <text x="518" y="281" fill="#f472b6">+ after: probes · метрика в Prometheus</text>
+    <rect x="488" y="294" width="338" height="22" rx="6" fill="#0d131f" stroke="#a78bfa"/>
+    <text x="500" y="309" fill="#c9d1d9">6 pain</text><text x="814" y="309" text-anchor="end" fill="#a78bfa">replace</text>
+    <rect x="506" y="322" width="320" height="22" rx="6" fill="#1a0f1a" stroke="#f472b6"/>
+    <text x="518" y="337" fill="#f472b6">+ before: review · ссылка на дашборд</text>
+    <rect x="488" y="350" width="338" height="22" rx="6" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="500" y="365" fill="#c9d1d9">7 review</text><text x="814" y="365" text-anchor="end" fill="#ff8a00">locked</text>
+  </g>
+  <text x="488" y="392" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">маркеры в SKILL.md: &lt;!-- step: probes locked --&gt;</text>
+
+  <!-- Колонка 3: доставка и гейты -->
+  <text x="886" y="76" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">3 · ДОСТАВКА И ГЕЙТЫ</text>
+  <path d="M 842 150 L 880 150" fill="none" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ovArrow)"/>
+  <path d="M 842 230 L 880 230" fill="none" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ovArrow)"/>
+
+  <rect x="884" y="88" width="316" height="96" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.6"/>
+  <text x="900" y="110" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ШАГ 0 КАЖДОГО СКИЛЛА</text>
+  <text x="900" y="134" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">trace show &lt;skill&gt; [--task] [--role]</text>
+  <text x="900" y="154" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">вставки after/before обязательны</text>
+  <text x="900" y="170" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">наравне со встроенными шагами</text>
+
+  <rect x="884" y="194" width="316" height="96" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.6"/>
+  <text x="900" y="216" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ХУК (СИСТЕМНЫЙ ПРОМПТ)</text>
+  <text x="900" y="240" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">бриф: overrides: … (~600 симв.)</text>
+  <text x="900" y="260" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">правка файлов: overrides_updated</text>
+  <text x="900" y="278" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">один раз — хеш хранится в сессии</text>
+
+  <rect x="884" y="300" width="316" height="102" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.75"/>
+  <text x="900" y="322" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ГЕЙТЫ</text>
+  <text x="900" y="346" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">locked + replace/remove = ошибка</text>
+  <text x="900" y="364" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">trace check · coherence (overrides: …)</text>
+  <text x="900" y="386" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="11">правка из сессии — только architect</text>
+
+  <!-- Полоса оптики -->
+  <line x1="20" y1="424" x2="1220" y2="424" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="40" y="450" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ОПТИКА ТРАВЕРСА · traversal.md + встроенный дефолт</text>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="40" y="466" width="150" height="56" rx="8" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.8"/>
+    <text x="115" y="490" text-anchor="middle" fill="#4ade80" font-weight="700">include</text>
+    <text x="115" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">вернуть файл</text>
+    <line x1="190" y1="494" x2="214" y2="494" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ovArrow)"/>
+    <rect x="218" y="466" width="150" height="56" rx="8" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.8"/>
+    <text x="293" y="490" text-anchor="middle" fill="#f472b6" font-weight="700">exclude</text>
+    <text x="293" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">runs/**, reports/**</text>
+    <line x1="368" y1="494" x2="392" y2="494" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ovArrow)"/>
+    <rect x="396" y="466" width="150" height="56" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="471" y="490" text-anchor="middle" fill="#c9d1d9" font-weight="700">скрытое</text>
+    <text x="471" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">.*/ · .gitignore</text>
+    <line x1="546" y1="494" x2="570" y2="494" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ovArrow)"/>
+    <rect x="574" y="466" width="170" height="56" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="659" y="490" text-anchor="middle" fill="#c9d1d9" font-weight="700">мусор сборки</text>
+    <text x="659" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">node_modules · dist · build</text>
+    <line x1="744" y1="494" x2="768" y2="494" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#ovArrow)"/>
+    <rect x="772" y="466" width="170" height="56" rx="8" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.8"/>
+    <text x="857" y="490" text-anchor="middle" fill="#ff8a00" font-weight="700">движок Armory</text>
+    <text x="857" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">tools/armory*.mjs · armory_spec/</text>
+    <line x1="942" y1="494" x2="966" y2="494" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ovArrow)"/>
+    <rect x="970" y="466" width="230" height="56" rx="8" fill="#0a1a1c" stroke="#00f0ff" stroke-opacity="0.8"/>
+    <text x="1085" y="490" text-anchor="middle" fill="#00f0ff" font-weight="700">карта</text>
+    <text x="1085" y="508" text-anchor="middle" fill="#9fb0c3" font-size="10">Триада · sources.json · discover</text>
+  </g>
+  <text x="40" y="544" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">feature add --file на файл вне оптики отбивается · текст traversal.md объясняет модели, что в проекте домен</text>
+</svg>

@@ -6,38 +6,68 @@ Armory ведёт работу по шагам с проверяемыми ге�
 
 ![Общая схема переходов Armory Specs](assets/workflow-state-flow.svg)
 
+## Полный цикл производства одним взглядом
+
+![Полный цикл производства: трассы скиллов от init до reopen](assets/production-cycle-traces.svg)
+
+**Трасса** — это регламент скилла: упорядоченные шаги, команды CLI и артефакт на выходе. Каждое атомарное действие идёт по трассе своего скилла, поэтому модель не придумывает порядок шагов и формат схемы заново. Разделение ответственности жёсткое:
+
+- **модель решает** — что фича, что задача, где сирота, куда ставить якорь, какие DoD;
+- **CLI сериализует** — пишет драфты, фичи, задачи, рёбра и хеши в канонические файлы;
+- **FSM охраняет** — все смены `phase`/`readiness` задачи проходят через одну таблицу переходов (см. «Матрица переходов и гейтов (FSM задачи)»).
+
+| Шаг | Трасса (скилл) | CLI | Артефакт |
+|---|---|---|---|
+| Каркас и сверка хешей | `armory-init` | `init [--force]`, `coherence` | `armory_spec/`, `drafts/*.jsonl` |
+| Ландшафт | `armory-init` + `armory-rsi` | `query`, `discover`, свой codemode | — (чтение) |
+| Драфты по срезам | `armory-init` | `draft add --slice design\|features\|tasks` | `drafts/{design,features,tasks}.jsonl` |
+| Разбор драфтов | `armory-ground`, `feature add`, `armory-task-create` | `ground`, `feature add\|link`, `new --from-draft` | `features/*.json`, `edges.jsonl`, `tasks/<id>/` |
+| Бэклог | `armory-task-create` | `new` | задача `propose / cold` |
+| Прогрев | `armory-task-warm` | `warm`, `propose`, `impact`, `slice`, `slice plan`, `ready` | `dod.json`, `slices/*.md`, `probes/` |
+| Реализация | `armory-dev` + `armory-pain` | `slice status`, `run`, `pain` | код в `scope`, `failures.json` |
+| Диффузия | `armory-diffuse` | `diffuse [--confirm-review]`, `reject` | `dod.json` (`verified`) |
+| Архив | `armory-diffuse` | `archive` | `baseline/`, `goals/<id>.md`, `tasks/archive/<id>/` |
+| Доработка | `armory-task-warm` | `reopen <id>` | новая итерация `<id>.rN` |
+
 ---
 
-## Этап 1. Инициализация проекта (выполняется однократно)
+## Этап 1. Инициализация и знакомство с кодом (трасса `armory-init`)
 
-![Знакомство, карта дизайна и Human-in-the-loop](assets/c4-mental-graph.svg)
+![init: каркас, ландшафт, драфты по срезам, разбор](assets/init-landscape-drafts.svg)
 
-### 1.1. Первичная инспекция (`init`)
-При первом запуске агент **не индексирует весь репозиторий целиком**. Читаются только:
-- корневой `README`, манифест зависимостей и структура верхнего уровня;
-- текущие команды сборки, линтинга и тестирования.
+### 1.1. Каркас и сверка хешей (`init`) — работа скрипта
+`init` раскладывает `armory_spec/` + `.armory/` и сверяет SHA-256 всего уже размеченного (Canon, фичи, `sources.json`). Скрипт **не классифицирует**: разошедшийся хеш не останавливает команду, а ставит файл в очередь драфтов (`.md`/дока → `drafts/features.jsonl`, код → `drafts/design.jsonl`). Повторный `init` идемпотентен: закрытый драфт с тем же хешем пропускается, тот же ключ не даёт второй строки; переобработка — `init --force`. **Prune:** открытая строка init, расхождения которой нет в свежей сверке, закрывается как `done` с причиной `prune: …`. Это бывает после rehash, когда файл выпал из `codeRefs`, удалено правило Canon или сменился конфиг. Строки модели init не трогает, новые файлы вне `codeRefs` не видит: сирот ищет модель.
 
-После этого запрашивается подтверждение человека (`HITL`):
-> **«Подготовить проект под Armory?»**
+**Оптика.** Скрипт видит только файлы из `git ls-files`, прошедшие фильтр `include → exclude → скрытые сегменты (.*/) → мусор сборки (node_modules, dist, build…) → движок Armory`. Командный `armory_spec/overrides/traversal.md` добавляет свои `exclude`/`include` и объясняет модели, что в этом проекте домен. Триада, `sources.json` и `discover` строятся только по прошедшему; `feature add --file` на файл вне оптики отбивается ([OVERRIDES.md](OVERRIDES.md)).
 
-При отказе агент завершает работу без создания `.armory/`.
+**Prune карты.** После каждой пересборки (`init`, `feature add|remove`, `canon add`, `ground`, `archive`, ручной `armory prune [--dry-run]`) механический мусор удаляется с записью в `history/prune.jsonl`: `codeRefs` на исключённые оптикой файлы, ручные рёбра с исчезнувшим концом, закрытые драфты прошлых ходов (переезжают в `history/drafts.jsonl`), runtime-состояние удалённых задач. Всё, что требует решения, становится драфтом `origin: prune`: DoD без фичи, проба без DoD, правило Canon со `scope` мимо файлов, фича без кода и доки. Ушло условие — драфт закрывается сам. Устаревшую фичу целиком снимает `feature remove --id` (с её DoD, если не указан `--keep-dod`).
 
-### 1.2. Обход проекта по модулям (`discovery`)
-После подтверждения репозиторий обходится по модулям (ориентир — уровни C4: система → контейнеры → модули → код), чтобы не перегружать контекст. Для каждого узла фиксируются:
-1. **Фактическое поведение (`as-is`)** — что код делает сейчас, включая граничные случаи.
-2. **Дрейф документации и кода (`spec drift`)** — расхождения `docs > code` и `code > docs` (`undocumented`), см. [DEBT.md](DEBT.md).
-3. **Привязка `scope` для `Canon`** — сопоставление верхних правил проекта с конкретными модулями, файлами и ссылками на документацию (мост `Canon → код`).
-4. **Отложенные планы (`hints`)** — незавершённые пункты из `TODO`, документации и трекера.
+Человек подтверждает подготовку проекта до первого `init` (`HITL`: «Подготовить проект под Armory?»); при отказе каркас не создаётся.
 
-### 1.3. Стартовый `Baseline` (`init baseline`) и `Orphan`
-По неоднозначным случаям включается `HITL` (а для правил `Canon` — решение архитектора сверху вниз):
-- какие глобальные правила закрепляются в `Canon` (`CANON-*`);
-- какое расхождение в коде считать ожидаемым поведением, а какое — дефектом.
+### 1.2. Ландшафт — работа модели
+Модель **не индексирует весь репозиторий целиком** и не ждёт, что скрипт найдёт фичи. Она читает:
+- уже размеченное: `query --grep`, `query --domain`, `query --file`, `discover` (сироты, Canon без проб, baseline без проб);
+- заявленное: `README`, `doc/`, ADR, ТЗ — ориентир уровни C4 (система → контейнеры → модули → код);
+- массовые выборки — своим codemode/regex в `.armory/tools/` (слой `RSI`), если глазами не охватить;
+- правила команды: `trace show armory-init` и текст `traversal.md` — что считать доменом и что не трогать.
 
-Далее подтверждённые требования оформляются в слой `DoD`, привязанный к коду через пробы и юнит-тесты — **`init baseline`** в `.armory/contracts/baseline/` (это живой слой требований в коде, а не замороженный слепок). Непроверяемые требования (**`Orphan`**) не вскрываются проактивно по всему репозиторию — они разбираются и покрываются `DoD`/пробами **только по сигналу**, когда работа касается этой области.
+Результат проверяется глазами в визуализаторе: `armory graph serve` ([VISUALIZER.md](VISUALIZER.md)).
 
-### 1.4. Выбор первой задачи
-По итогам инициализации агент выводит список найденного `spec drift` и отложенных планов и запрашивает выбор следующей задачи у человека.
+Фиксируется то же, что и раньше: фактическое поведение (`as-is`), дрейф доки и кода (`spec drift`, [DEBT.md](DEBT.md)), привязка `scope` для `Canon`, отложенные планы (`hints`).
+
+### 1.3. Драфты по срезам и разбор
+Каждая находка ставится одной строкой в свой срез (`draft add --slice ... --key ...`):
+
+| Срез | Что туда идёт | Чем разбирается |
+|---|---|---|
+| `design` | файл/модуль без владельца или якоря | `armory-ground` (`ground --investigate\|--wild`), `graph link` |
+| `features` | дока, ADR, раздел ТЗ с поведением | `feature add` + `feature link` (Merkle-файл фичи, рёбра в `edges.jsonl`) |
+| `tasks` | работа из доки, долгов или описания человека | `armory-task-create`: `new --from-draft` (задача в `cold`, драфт закрыт) |
+
+По неоднозначным случаям — `HITL` (для `Canon` — архитектор сверху вниз). Подтверждённые требования оформляются в слой `DoD` с пробами (`Baseline`); `Orphan` не вскрываются проактивно — только по сигналу, когда работа касается области (SLAM, ниже). Задачи из описания человека проходят тот же путь без обхода кода: `draft add --slice tasks` → `new --from-draft`.
+
+### 1.4. Снятие хешей и выбор первой задачи
+`coherence --rehash-sources` (или `adopt --level all --rehash` при первом усыновлении) фиксирует маркер `clean`. Доска (`board`) показывает бэклог в `cold` со строкой `next:` по каждой задаче; человек выбирает, какую прогреть.
 
 ---
 
@@ -82,6 +112,32 @@ Armory ведёт работу по шагам с проверяемыми ге�
 - **Опция паузы:** доведённый до `hot` артефакт (таску или проект `Canon`) можно законно отложить без отката в `cold` и без немедленного старта `implement`.
 
 Переход в `implement` разрешён только из состояния `hot`.
+
+**Вход в `cold` и прогрев (трассы `armory-task-create` → `armory-task-warm`):**
+- задача рождается в `cold` двумя путями: `new --from-draft <key>` (из `drafts/tasks.jsonl`, в мету пишется `sourceDraft`) или `new <id>` из описания человека;
+- `warm <id>` поднимает задачу из `cold` или с паузы и печатает **бриф прогрева**: решения (`decisions.md`), последние handoffs, боль проб, статус слайсов, фичи по `scope` и дрейф их хешей, Canon и baseline DoD в зоне удара, строку `next:`;
+- дальше `propose` (DoD + `global` Canon; при DoD и `scope` задача становится `warm`) → `impact` → `slice` → `slice plan` → `ready` (`hot`);
+- пауза снимается только `warm`: на паузе FSM отбивает `run`, `diffuse`, `reject`, `archive`.
+
+**Повторное открытие (`reopen`):** принятая задача из архива не «греется» — её доработка всегда новая итерация. `reopen <id>` создаёт `<id>.r2` (`.r3`, …) в `cold` с `parentTask=<id>`: `scope` и фичи скопированы, принятые DoD родителя лежат в `blastRadius`, архив и `goals/<id>.md` не тронуты. Если поведение меняется, проба `Baseline` затеняется на диффузии (`--shadow`).
+
+### Оверлей задачи (рабочее пространство дельты)
+
+![Оверлей задачи: раскладка и кто что пишет](assets/task-overlay-workspace.svg)
+
+`new` создаёт оверлей — единственное место, где живёт задача до `archive`:
+
+| Где | Что | Кто пишет |
+|---|---|---|
+| `armory_spec/tasks/<id>/meta.json` | фаза, readiness, scope, слайсы, `parentTask`, `sourceDraft` | CLI (через FSM) |
+| `armory_spec/tasks/<id>/dod.json` | критерии DoD, `verified` | `propose`, `run`, `diffuse` |
+| `armory_spec/tasks/<id>/probes/*.mjs` | пробы задачи | coordinator / proposer (`dev` в `strict` не правит) |
+| `armory_spec/tasks/<id>/slices/<S>.md` | самодостаточный бриф слайса | `slice plan` / `slice brief` |
+| `armory_spec/tasks/<id>/decisions.md` | живые договорённости | любая роль |
+| `armory_spec/tasks/<id>/handoffs.jsonl` | эстафета ролей | `handoff`, `reject` |
+| `.armory/state/<id>/failures.json` | боль проб (runtime, не в Git) | `run`, `diffuse`, `reject` |
+
+На `archive` оверлей уезжает в `tasks/archive/<id>/`, DoD — в `baseline/`, итог — в `goals/<id>.md`.
 
 ---
 
@@ -192,17 +248,28 @@ Armory ведёт работу по шагам с проверяемыми ге�
 1. **`override: false` (по умолчанию):** конфиг **перебивает встроенные дефолты хуков** (например, если в проекте задано `defaultProfile: "strict"`, хук `prompt-submit` без указания режима стартует сразу в `strict`, а не в `balanced`), **но уступает явной просьбе человека** (указанию профиля при старте, фразе «переключи режим на …» в чате или CLI `session profile --to ...`).
 2. **`override: true` (жёсткая блокировка для слабых моделей):** `defaultProfile` и `defaultGates` из `config.json` жёстко фиксируются — любая попытка переключить профиль из промпта, через `--profile`, `session profile --to ...` или поправить `armory_spec/config.json` (`before-edit` / `before-shell` / `armory config set`) из активной сессии **блокируется** (`deny` / ошибка), а если профиль текущей сессии расходится с конфигом, хук принудительно выравнивает его. Менять `config.json` при `override: true` можно только вне активной сессии (человеком или внешним CLI `node tools/armory.mjs config set --profile ... --override ...`).
 
-### Матрица переходов и гейтов
+### Матрица переходов и гейтов (FSM задачи)
 
-| Откуда | Куда | Обязательное условие | Что блокирует переход |
-|---|---|---|---|
-| `init` | `discovery` | Подтверждение `HITL` («Да») | Отказ — `.armory/` не создаётся |
-| `propose: cold` | `propose: warm` | Дельта привязана к триаде, выписаны вопросы | Прямое противоречие с `Canon` (отбивка) |
-| `propose: warm` | `propose: hot` | Все вопросы закрыты `HITL`, `DoD` однозначны *(возможна пауза в `hot`)* | Нерешённые развилки или `DoD vs DoD` |
-| `propose: hot` | `implement` | Статус `hot`; >=1 слайса, 100% покрытие `DoD` слайсами и реальные скрипты `task probes` для `coverage=full` / `probeRef` | `0` слайсов, непокрытый `DoD`, отсутствие файла пробы, `cold` / `warm` или отбивка `Canon` |
-| `implement` | `диффузия` | Пробы обоих слоёв (`task` + `baseline`) `PASS` и свежие (`!stale` после последней правки кода); все слайсы сдвинуты в `review` | Падение проб, устаревший отчёт (`stale`) или слайсы в `todo`/`doing` |
-| `диффузия` | `implement` (`reject`) | Приёмщик (`diffuser`/`coordinator`) нашёл расхождение на вычитке `DoD` (`reject`) | — (возврат `review → doing`, отбивка в `failures.json` + `.armory/bus/` и передача шапки обратно `dev`) |
-| `диффузия` | `Baseline` | Пробы Такта 1 свежие и `PASS`; >0 слайсов, каждый слайс в `done` и все `DoD` `verified`; `Coherence` и CI `PASS` | `0` слайсов, `stale`-отчёт, незакрытые слайсы, неподтверждённые `DoD`, несведённая проба, отбивка `Canon` или сбой `HITL` |
+![FSM задачи: состояния, события, гейты и ветка reopen](assets/task-fsm.svg)
+
+Состояние задачи — `phase` (`propose | implement | diffuse | archived`) × `readiness` (`cold | warm | hot`) × флаг `paused`. Все команды, меняющие состояние, проходят через одну таблицу (`tools/armory-fsm.mjs`, вывод — `armory task fsm`). Нелегальный переход CLI отбивает текстом с подсказкой нужного скилла; `meta.json` руками в обход FSM не правится. Следующий ход по каждой задаче — строка `next:` в `board`, `warm` и тике хука.
+
+| Событие | Из фазы | Результат | Гейт | Трасса |
+|---|---|---|---|---|
+| `new` | — | `propose / cold` | — | `armory-task-create` |
+| `propose` | `propose`, `implement` | фаза сохраняется; `cold → warm` при DoD + scope | отбивка `Canon` | `armory-task-warm` |
+| `warm` | `propose`, `implement`, `diffuse` | `paused=false`, readiness пересчитан (`hot` сохраняется) | — | `armory-task-warm` |
+| `ready` | `propose`, `implement` | `readiness=hot` | DoD > 0, слайсы покрывают все DoD, пробы на диске, `slice plan` по профилю | `armory-task-warm` |
+| `go` | `propose`, `implement` | `implement / hot`, роль `dev` | тот же, что `ready` | `armory-dev` |
+| `run` | `propose` (только `hot`), `implement`, `diffuse` | `propose → implement`; отчёт проб | не на паузе | `armory-dev` |
+| `diffuse` | `implement`, `diffuse` | `diffuse` | Такт 1 зелёный; не на паузе | `armory-diffuse` |
+| `reject` | `implement`, `diffuse` | `implement`, слайсы `→ doing`, роль `dev` | не на паузе | `armory-diffuse` |
+| `archive` | `diffuse` (relaxed / `--force`: и `implement`) | `archived` + `baseline/` + `goals/` | >0 слайсов, все `done`, все DoD `verified`, `failures=0`, `!stale`; не на паузе | `armory-diffuse` |
+| `pause` | `propose`, `implement`, `diffuse` | `paused=true`, сессия → `coordinator` | — | `armory-coordinator` |
+| `drop` | `propose`, `implement`, `diffuse` | `archived + dropped` | — | `armory-coordinator` |
+| `reopen` | `archived` | новая задача `<id>.rN`: `propose / cold`, `parentTask=<id>` | — | `armory-task-warm` |
+
+Содержательные условия переходов `cold → warm → hot` остаются прежними: `warm` — дельта привязана к триаде и вопросы выписаны; `hot` — вопросы закрыты `HITL`, `DoD` однозначны, нет `DoD vs DoD`.
 
 При слиянии (`archive`) в `Baseline`:
 - принятые `DoD` и пробы дельты **вливаются в `Baseline`** (`armory_spec/baseline/`);

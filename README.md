@@ -147,6 +147,20 @@ Armory структурирует представление проекта в *
 
 ![Затенение: мягкое, жёсткое (HITL) и конфликт с Canon](docs/assets/diffusion-policies.svg)
 
+### Полный цикл производства: трассы скиллов и FSM задачи
+
+![Полный цикл производства: трассы скиллов от init до reopen](docs/assets/production-cycle-traces.svg)
+
+Весь путь от первого знакомства с кодом до доработки принятой задачи разложен на **трассы** — регламенты скиллов: `armory-init` (каркас, ландшафт, драфты по срезам `design | features | tasks`, разбор) → `armory-task-create` (задача рождается в `cold`, в том числе `new --from-draft`) → `armory-task-warm` (`warm` с брифом прогрева → `propose` → `slice plan` → `ready`) → `armory-dev` → `armory-diffuse` → `archive`, а доработка архивной задачи — только новой итерацией `reopen` (`<id>.r2` с `parentTask`). Решения принимает модель, CLI их сериализует, а все смены `phase`/`readiness` охраняет одна таблица FSM ([docs/WORKFLOW.md](docs/WORKFLOW.md)).
+
+![FSM задачи](docs/assets/task-fsm.svg)
+
+### Правила команды, оптика и визуализатор
+
+Трассы можно дополнять без правки скиллов. Команда кладёт md-оверрайды (`workflow`, `roles/<role>`, `traces/<skill>`) на уровни проект → домен → задача, и они **сливаются** со встроенными шагами. Например, «dev пишет журнал решений» или «после проб отправить метрику в Prometheus». Ключевые шаги помечены `locked`: оверрайд не может их заменить или убрать. `traversal.md` задаёт оптику траверса: что входит в карту и что в проекте считается доменом. После каждой пересборки prune убирает устаревшие артефакты с журналом, а спорные случаи ставит драфтами. Граф Триады виден вживую в браузере: `armory graph serve` ([docs/OVERRIDES.md](docs/OVERRIDES.md), [docs/VISUALIZER.md](docs/VISUALIZER.md)).
+
+![Каскад оверрайдов и merge со встроенной трассой](docs/assets/overrides-cascade.svg)
+
 ### Ключевые инженерные гарантии
 
 - **Сигнал сбоя vs конфликт требований.** Упавшая проба (`FAIL`) — это диагностический сигнал (`FAIL → Probe → DoD → Feature`), а не повод ослаблять тест. **Конфликт** возникает только между требованиями (`DoD vs DoD` или `Task vs Canon`).
@@ -194,8 +208,10 @@ Armory структурирует представление проекта в *
 | [docs/TRIAD-GRAPH.md](docs/TRIAD-GRAPH.md) | Единый граф: триада под `Canon` (деревья / DAG в срезах), `scope`, двусторонняя навигация, подъём `DoD → Feature` |
 | [docs/DEBT.md](docs/DEBT.md) | Дрейф документации и кода (`spec drift`: `docs ≷ code`) и `undocumented` при инициализации |
 | [docs/CANON-AND-MATRIX.md](docs/CANON-AND-MATRIX.md) | `Canon` (нисходящая мутация архитектором), адаптивный слой, матрица сред (`local` / `Docker` / `CI`) |
-| [docs/WORKFLOW.md](docs/WORKFLOW.md) | Жизненный цикл дельты (`propose → implement → диффузия → Baseline`), пауза как опция, `Coherence` и хуки `OpenSpec` |
-| [docs/SKILLS.md](docs/SKILLS.md) | Черновик: пакет скиллов для операций над сущностями `.armory/` |
+| [docs/WORKFLOW.md](docs/WORKFLOW.md) | Полный цикл производства (трассы скиллов), init и драфты по срезам, `cold → warm → hot`, `warm` и `reopen`, оверлей задачи, FSM переходов, диффузия и `Baseline` |
+| [docs/SKILLS.md](docs/SKILLS.md) | Пакет скиллов, трасса как регламент скилла, индекс «состояние → трасса», JIT-сетка и тикер-хуки |
+| [docs/OVERRIDES.md](docs/OVERRIDES.md) | Правила команды: каскад оверрайдов, merge со встроенными трассами, `locked`-шаги, `traversal.md` (оптика), шаблоны в `templates/overrides/` |
+| [docs/VISUALIZER.md](docs/VISUALIZER.md) | Живой граф Триады в браузере (`armory graph serve`, cytoscape): фильтры, домены, карточки узлов |
 | [docs/LAYERED-DIFFUSION.md](docs/LAYERED-DIFFUSION.md) | Полный разбор цикла дельты, диффузии, мягкого/жёсткого затенения, конфликта с `Canon` и отката через `history/` |
 | [docs/CONTEXT-AND-TOKENS.md](docs/CONTEXT-AND-TOKENS.md) | Управление контекстом, восстановление после сжатия чата и `.armory/playbooks/` |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Раскладка `.armory/`, `Baseline` и `Orphan`, `Coherence` и матрица прав (`HITL` / архитектор) |
