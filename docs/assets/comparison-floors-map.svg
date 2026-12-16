@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" width="1200" height="690">
+  <defs>
+    <linearGradient id="fmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <linearGradient id="armoryGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a1f1b"/>
+      <stop offset="50%" stop-color="#0b1826"/>
+      <stop offset="100%" stop-color="#141126"/>
+    </linearGradient>
+    <pattern id="fmGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="690" rx="14" fill="url(#fmBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1200" height="690" rx="14" fill="url(#fmGrid)"/>
+
+  <!-- Header -->
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">
+    КАРТА ЭТАЖЕЙ ОТВЕТСТВЕННОСТИ · ARMORY НАД НИЖНИМИ СЛОЯМИ
+  </text>
+  <text x="1172" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    продуктовый слой vs инструменты уровня кода
+  </text>
+  <line x1="20" y1="48" x2="1180" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- TOP FLOOR: ARMORY SPECS -->
+  <text x="36" y="76" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
+    ВЕРХНИЙ ЭТАЖ · ПРОДУКТОВЫЙ СЛОЙ ДЕТЕРМИНИЗМА НАД КОДОМ (ПРЯМЫХ АНАЛОГОВ НЕТ)
+  </text>
+
+  <rect x="36" y="88" width="1128" height="202" rx="12" fill="url(#armoryGrad)" stroke="#3ddc84" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Armory title row -->
+  <text x="58" y="118" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="0.5">
+    ARMORY SPECS
+  </text>
+  <text x="232" y="118" fill="#67e8f9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">
+    Самодостаточное ядро: отвечает на вопрос «выполняется ли обещанное и можно ли верить зелёному?»
+  </text>
+  <rect x="1008" y="100" width="136" height="24" rx="6" fill="#0d261c" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <text x="1076" y="116" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">
+    СВОЙ КЛАСС
+  </text>
+
+  <!-- 3 Killer Pillars inside Armory -->
+  <rect x="58" y="138" width="346" height="132" rx="10" fill="#0a121c" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="76" y="162" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    1 · СИЛА САМИХ ПРОВЕРОК
+  </text>
+  <text x="76" y="185" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    Вычисляемая strength (strong / medium / weak)
+  </text>
+  <text x="76" y="206" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • probeTouchesScope, redGreen, промахи, мутации
+  </text>
+  <text x="76" y="226" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • unknown и unverified никогда не зелёные
+  </text>
+  <text x="76" y="252" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Лечит: пустые и ослабленные ассерты
+  </text>
+
+  <rect x="426" y="138" width="346" height="132" rx="10" fill="#0a121c" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="444" y="162" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    2 · ЗАЩИЩЁННАЯ ЭВОЛЮЦИЯ КРИТЕРИЕВ
+  </text>
+  <text x="444" y="185" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    Canon → Feature → DoD → проба (живой Baseline)
+  </text>
+  <text x="444" y="206" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Двухтактная диффузия и расщепление проб
+  </text>
+  <text x="444" y="226" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Canon сверху вниз (architect) + tamper-слой
+  </text>
+  <text x="444" y="252" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Лечит: тихую подмену требований и регрессии
+  </text>
+
+  <rect x="794" y="138" width="348" height="132" rx="10" fill="#0a121c" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="812" y="162" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    3 · ЛЕСТНИЦА ДОВЕРИЯ И ФЛОТ АГЕНТОВ
+  </text>
+  <text x="812" y="185" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">
+    L0 (пробы) → L1 → L2 → L3 (Canon) → человек
+  </text>
+  <text x="812" y="206" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • verbal-критерии (judged) + храповик формализации
+  </text>
+  <text x="812" y="226" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    • Автономный цикл: board, слайсы, шина .armory/bus/
+  </text>
+  <text x="812" y="252" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5">
+    Лечит: неформализуемое и хаос мульти-агентов
+  </text>
+
+  <!-- Connectors between lower floors and Armory -->
+  <line x1="168" y1="364" x2="168" y2="300" stroke="#fdba74" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <polygon points="168,292 163,302 173,302" fill="#fdba74"/>
+  <rect x="96" y="318" width="144" height="22" rx="11" fill="#17130d" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="168" y="333" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">опциональный вход</text>
+
+  <line x1="456" y1="364" x2="456" y2="300" stroke="#67e8f9" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <polygon points="456,292 451,302 461,302" fill="#67e8f9"/>
+  <rect x="394" y="318" width="124" height="22" rx="11" fill="#0b1a22" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="456" y="333" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">черновик, не ребро</text>
+
+  <line x1="744" y1="364" x2="744" y2="300" stroke="#3ddc84" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <polygon points="744,292 739,302 749,302" fill="#3ddc84"/>
+  <rect x="660" y="318" width="168" height="22" rx="11" fill="#0d1f18" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="744" y="333" text-anchor="middle" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="10">characterization-пробы</text>
+
+  <line x1="1032" y1="364" x2="1032" y2="300" stroke="#6b7280" stroke-width="1.4" stroke-dasharray="3,4"/>
+  <rect x="970" y="318" width="124" height="22" rx="11" fill="#131820" stroke="#4b5563" stroke-opacity="0.6"/>
+  <text x="1032" y="333" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">смежный контур</text>
+
+  <!-- LOWER FLOORS -->
+  <text x="36" y="384" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">
+    НИЖНИЕ И СМЕЖНЫЕ ЭТАЖИ · НЕ КОНКУРЕНТЫ, А АДАПТЕРЫ И ИСПОЛНИТЕЛИ
+  </text>
+
+  <!-- Card 1: Textual SDD -->
+  <rect x="36" y="396" width="264" height="210" rx="10" fill="#0d111a" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="54" y="422" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    ТЕКСТ ДО КОДА (SDD)
+  </text>
+  <text x="54" y="444" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">
+    OpenSpec · Spec Kit · Kiro · BMAD
+  </text>
+  <line x1="54" y1="456" x2="282" y2="456" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="54" y="476" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Вопрос: понял ли агент задачу?
+  </text>
+  <text x="54" y="502" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Нет живого Baseline и диффузии
+  </text>
+  <text x="54" y="522" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Нет контроля силы проверок
+  </text>
+  <text x="54" y="542" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Проза расходится с кодом
+  </text>
+  <rect x="54" y="562" width="228" height="28" rx="6" fill="#1a150c" stroke="#ff8a00" stroke-opacity="0.4"/>
+  <text x="168" y="580" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">
+    Роль: опциональный proposal → cold
+  </text>
+
+  <!-- Card 2: TDAD -->
+  <rect x="324" y="396" width="264" height="210" rx="10" fill="#0d111a" stroke="#67e8f9" stroke-opacity="0.45"/>
+  <text x="342" y="422" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    ГРАФ КОДА И ТЕСТОВ
+  </text>
+  <text x="342" y="444" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">
+    TDAD (AST + Call Graph)
+  </text>
+  <line x1="342" y1="456" x2="570" y2="456" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="342" y="476" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Вопрос: какие тесты задеты?
+  </text>
+  <text x="342" y="502" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Только срез кода, не знает DoD
+  </text>
+  <text x="342" y="522" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Доверяет тестам как есть
+  </text>
+  <text x="342" y="542" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Хрупкие эвристики имён Python
+  </text>
+  <rect x="342" y="562" width="228" height="28" rx="6" fill="#0b1a22" stroke="#67e8f9" stroke-opacity="0.4"/>
+  <text x="456" y="580" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">
+    Идея: черновик depends_on
+  </text>
+
+  <!-- Card 3: Golden Master -->
+  <rect x="612" y="396" width="264" height="210" rx="10" fill="#0d111a" stroke="#ff2d7a" stroke-opacity="0.45"/>
+  <text x="630" y="422" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    СНИМКИ И ШЛЮЗЫ КОДА
+  </text>
+  <text x="630" y="444" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">
+    Regression Guard · Firewall · RG
+  </text>
+  <line x1="630" y1="456" x2="858" y2="456" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="630" y="476" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Вопрос: изменился ли выход?
+  </text>
+  <text x="630" y="502" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Golden master: баг = обещание
+  </text>
+  <text x="630" y="522" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Не ловит ослабление ассертов
+  </text>
+  <text x="630" y="542" fill="#ff6ca2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    × Нет эволюции и verbal-критериев
+  </text>
+  <rect x="630" y="562" width="228" height="28" rx="6" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.4"/>
+  <text x="744" y="580" text-anchor="middle" fill="#fecdd3" font-family="ui-monospace, Consolas, monospace" font-size="10">
+    Роль: вид пробы (characterization)
+  </text>
+
+  <!-- Card 4: Agent Evals -->
+  <rect x="900" y="396" width="264" height="210" rx="10" fill="#0d111a" stroke="#4b5563" stroke-opacity="0.6"/>
+  <text x="918" y="422" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">
+    ОЦЕНКА САМОГО АГЕНТА
+  </text>
+  <text x="918" y="444" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">
+    Judgment Labs · Harness Evals
+  </text>
+  <line x1="918" y1="456" x2="1146" y2="456" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="918" y="476" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">
+    Вопрос: не просела ли модель?
+  </text>
+  <text x="918" y="502" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Офлайн-прогон траекторий агента
+  </text>
+  <text x="918" y="522" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Тестирует промпт и харнес
+  </text>
+  <text x="918" y="542" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11">
+    • Не ведёт кодовую базу продукта
+  </text>
+  <rect x="918" y="562" width="228" height="28" rx="6" fill="#131820" stroke="#4b5563" stroke-opacity="0.5"/>
+  <text x="1032" y="580" text-anchor="middle" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10">
+    Роль: отдельный QA харнеса
+  </text>
+
+  <!-- Footer bar -->
+  <rect x="36" y="624" width="1128" height="44" rx="8" fill="#0a1019" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="600" y="651" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    ИТОГ: нижние этажи проверяют код «как есть» · ARMORY держит продуктовые обещания, силу проверок и их эволюцию
+  </text>
+</svg>

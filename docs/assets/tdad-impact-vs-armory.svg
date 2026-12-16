@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560">
+  <defs>
+    <linearGradient id="tiBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="tiGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="560" rx="14" fill="url(#tiBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1200" height="560" rx="14" fill="url(#tiGrid)"/>
+
+  <!-- Header -->
+  <circle cx="28" cy="28" r="5" fill="#67e8f9"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.2">
+    АНАЛИЗ ИМПАКТА · СРЕЗ КОДА (TDAD) VS ПРОДУКТОВЫЙ ГРАФ (ARMORY)
+  </text>
+  <text x="1172" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">
+    arXiv:2603.17973 vs INDEX.md / EVOLUTION.md
+  </text>
+  <line x1="20" y1="48" x2="1180" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- LEFT PANEL: TDAD -->
+  <text x="36" y="78" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+    TDAD · ГРАФ «КОД → ТЕСТ» (НИЖНИЙ СРЕЗ)
+  </text>
+  <rect x="36" y="90" width="490" height="386" rx="12" fill="#0d111a" stroke="#67e8f9" stroke-opacity="0.45"/>
+
+  <!-- Step 1 TDAD -->
+  <rect x="58" y="112" width="446" height="62" rx="8" fill="#0b1620" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="76" y="136" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · AST-ПАРСИНГ PYTHON В KUZU</text>
+  <text x="76" y="158" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Узлы: File · Function · Class · Test</text>
+
+  <line x1="281" y1="174" x2="281" y2="196" stroke="#67e8f9" stroke-width="2"/>
+  <polygon points="281,204 275,194 287,194" fill="#67e8f9"/>
+
+  <!-- Step 2 TDAD -->
+  <rect x="58" y="206" width="446" height="68" rx="8" fill="#0b1620" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="76" y="230" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · СВЯЗИ CALLS / IMPORTS + ЭВРИСТИКА ИМЁН</text>
+  <text x="76" y="252" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">test_foo.py → foo.py · обратный обход от правки</text>
+
+  <line x1="281" y1="274" x2="281" y2="296" stroke="#67e8f9" stroke-width="2"/>
+  <polygon points="281,304 275,294 287,294" fill="#67e8f9"/>
+
+  <!-- Step 3 TDAD -->
+  <rect x="58" y="306" width="446" height="60" rx="8" fill="#0b1620" stroke="#67e8f9" stroke-opacity="0.5"/>
+  <text x="76" y="330" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">ВЫХОД: test_map.txt (список юнит-тестов)</text>
+  <text x="76" y="350" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Снизил регрессии P2P с 6,08% до 1,82% на SWE-bench</text>
+
+  <!-- Limits TDAD -->
+  <rect x="58" y="382" width="446" height="76" rx="8" fill="#1b1019" stroke="#ff2d7a" stroke-opacity="0.45"/>
+  <text x="76" y="405" fill="#ff6ca2" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">СЛЕПЫЕ ЗОНЫ СРЕЗА</text>
+  <text x="76" y="425" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">× Не знает про Canon, Feature, DoD и ADR</text>
+  <text x="76" y="445" fill="#fecdd3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">× Доверяет тестам как есть (нет strength и мутаций)</text>
+
+  <!-- BRIDGE ARROW: TDAD -> ARMORY -->
+  <line x1="526" y1="240" x2="626" y2="240" stroke="#fdba74" stroke-width="2" stroke-dasharray="6,4"/>
+  <polygon points="636,240 625,234 625,246" fill="#fdba74"/>
+  <rect x="536" y="198" width="90" height="34" rx="7" fill="#17130d" stroke="#ff8a00" stroke-opacity="0.5"/>
+  <text x="581" y="213" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">черновик</text>
+  <text x="581" y="226" text-anchor="middle" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="9.5">не ребро</text>
+
+  <!-- RIGHT PANEL: ARMORY -->
+  <text x="638" y="78" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">
+    ARMORY SPECS · ПРОДУКТОВЫЙ КОНТУР ИМПАКТА
+  </text>
+  <rect x="638" y="90" width="526" height="386" rx="12" fill="#0a131c" stroke="#3ddc84" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Step 1 Armory -->
+  <rect x="660" y="112" width="482" height="62" rx="8" fill="#0d1a24" stroke="#3ddc84" stroke-opacity="0.5"/>
+  <text x="678" y="136" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · ИНКРЕМЕНТАЛЬНАЯ ДЕЛЬТА (HEAD + STAT)</text>
+  <text x="678" y="158" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">A (idom_hint) · M (вход в лестницу) · D (unverified) · R (scope)</text>
+
+  <line x1="901" y1="174" x2="901" y2="196" stroke="#3ddc84" stroke-width="2"/>
+  <polygon points="901,204 895,194 907,194" fill="#3ddc84"/>
+
+  <!-- Step 2 Armory -->
+  <rect x="660" y="206" width="482" height="68" rx="8" fill="#0d1a24" stroke="#a78bfa" stroke-opacity="0.55"/>
+  <text x="678" y="230" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ПРОДУКТОВЫЙ ГРАФ ОБЕЩАНИЙ И КЕШ</text>
+  <text x="678" y="252" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Canon → Feature → DoD → проба · ADR · кеш фичи по ключу</text>
+
+  <line x1="901" y1="274" x2="901" y2="296" stroke="#3ddc84" stroke-width="2"/>
+  <polygon points="901,304 895,294 907,294" fill="#3ddc84"/>
+
+  <!-- Step 3 Armory -->
+  <rect x="660" y="306" width="482" height="60" rx="8" fill="#0d2219" stroke="#3ddc84" stroke-opacity="0.6"/>
+  <text x="678" y="330" fill="#a7f3d0" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">3 · ЛЕСТНИЦА ДОВЕРИЯ L0 → L1 → L2 → L3 → ЧЕЛОВЕК</text>
+  <text x="678" y="350" fill="#c9d4e3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">рабочий контур — дельта; приёмка — весь Baseline</text>
+
+  <!-- Step 4 Armory -->
+  <rect x="660" y="382" width="482" height="76" rx="8" fill="#0b1b1d" stroke="#67e8f9" stroke-opacity="0.55"/>
+  <text x="678" y="405" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">ПРОВЕРКА САМИХ ПРОВЕРОК (STRENGTH + МУТАЦИИ)</text>
+  <text x="678" y="425" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">+ probeTouchesScope, redGreen, история промахов</text>
+  <text x="678" y="445" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">+ Мутационный контроль в глубоком контуре · честный unknown</text>
+
+  <!-- Footer -->
+  <rect x="36" y="496" width="1128" height="44" rx="8" fill="#0a1019" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="600" y="523" text-anchor="middle" fill="#c9d4e3" font-family="ui-monospace, Consolas, monospace" font-size="11.5">
+    ВЫВОД: TDAD подсказывает, какой тест вызывает функцию · ARMORY отвечает, какое обещание задето и можно ли верить проверке
+  </text>
+</svg>
