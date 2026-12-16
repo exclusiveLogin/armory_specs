@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 480" width="1240" height="480">
+  <defs>
+    <linearGradient id="bcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="bcGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1240" height="480" rx="14" fill="url(#bcBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="480" rx="14" fill="url(#bcGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#a78bfa"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">БАЙЕС · КАЛИБРОВКА ДОВЕРИЯ К ПРОВЕРКАМ, А НЕ ЧИСЛО ВМЕСТО PASS/FAIL</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">сглаживание α = β = 1</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Левая часть: доли промахов -->
+  <text x="40" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">1 · ДОЛЯ ПРОМАХОВ ПО strength, СГЛАЖЕННАЯ (пример)</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <line x1="80" y1="340" x2="600" y2="340" stroke="#2b3a52" stroke-width="1"/>
+    <line x1="80" y1="100" x2="80" y2="340" stroke="#2b3a52" stroke-width="1"/>
+    <text x="72" y="344" text-anchor="end" fill="#6b7686" font-size="10">0%</text>
+    <text x="72" y="224" text-anchor="end" fill="#6b7686" font-size="10">25%</text>
+    <text x="72" y="104" text-anchor="end" fill="#6b7686" font-size="10">50%</text>
+    <line x1="80" y1="220" x2="600" y2="220" stroke="#1e2a3b" stroke-width="1" stroke-dasharray="4 4"/>
+
+    <!-- strong 1/40 -> (1+1)/(40+2)=4.8% -->
+    <rect x="110" y="317" width="90" height="23" fill="#4ade80" fill-opacity="0.85"/>
+    <text x="155" y="310" text-anchor="middle" fill="#4ade80">4,8%</text>
+    <text x="155" y="360" text-anchor="middle" fill="#c9d1d9">strong</text>
+    <text x="155" y="376" text-anchor="middle" fill="#6b7686" font-size="10">1 из 40</text>
+    <!-- medium 2/25 -> 3/27=11.1% -->
+    <rect x="230" y="287" width="90" height="53" fill="#67e8f9" fill-opacity="0.85"/>
+    <text x="275" y="280" text-anchor="middle" fill="#67e8f9">11,1%</text>
+    <text x="275" y="360" text-anchor="middle" fill="#c9d1d9">medium</text>
+    <text x="275" y="376" text-anchor="middle" fill="#6b7686" font-size="10">2 из 25</text>
+    <!-- weak 3/20 -> 4/22=18.2% -->
+    <rect x="350" y="253" width="90" height="87" fill="#ff8a00" fill-opacity="0.85"/>
+    <text x="395" y="246" text-anchor="middle" fill="#ff8a00">18,2%</text>
+    <text x="395" y="360" text-anchor="middle" fill="#c9d1d9">weak</text>
+    <text x="395" y="376" text-anchor="middle" fill="#6b7686" font-size="10">3 из 20</text>
+    <!-- none 4/10 -> 5/12=41.7% -->
+    <rect x="470" y="140" width="90" height="200" fill="#f472b6" fill-opacity="0.85"/>
+    <text x="515" y="133" text-anchor="middle" fill="#f472b6">41,7%</text>
+    <text x="515" y="360" text-anchor="middle" fill="#c9d1d9">none</text>
+    <text x="515" y="376" text-anchor="middle" fill="#6b7686" font-size="10">4 из 10</text>
+
+    <text x="80" y="408" fill="#c9d1d9">(промахи + 1) / (все + 2) · монотонно растёт → правила работают</text>
+    <text x="80" y="428" fill="#ff8a00">нарушение монотонности → цель strength-rule (architect)</text>
+    <text x="80" y="448" fill="#6b7686" font-size="10">малые данные: 2 из 2 → (2+1)/(2+2) = 75%, а не 100%</text>
+  </g>
+
+  <!-- Правая часть: LR -->
+  <line x1="640" y1="64" x2="640" y2="460" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="670" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">2 · ВЕС СИГНАЛА ПО ОТНОШЕНИЮ ПРАВДОПОДОБИЯ</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="670" y="96" width="530" height="132" rx="10" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.8"/>
+    <text x="686" y="120" fill="#4ade80" font-weight="700">«проба изменена в задаче»</text>
+    <text x="686" y="146" fill="#c9d1d9">у промахов: 8 из 10 = 0,8</text>
+    <text x="686" y="166" fill="#c9d1d9">у непромахов: 20 из 100 = 0,2</text>
+    <text x="686" y="192" fill="#4ade80">LR = 0,8 / 0,2 = 4 → вес растёт</text>
+    <text x="686" y="212" fill="#9fb0c3" font-size="10">w = log LR — в signals.json</text>
+
+    <rect x="670" y="244" width="530" height="112" rx="10" fill="#0d131f" stroke="#6b7686" stroke-opacity="0.8"/>
+    <text x="686" y="268" fill="#9fb0c3" font-weight="700">«файл длиннее 300 строк»</text>
+    <text x="686" y="294" fill="#c9d1d9">у промахов: 3 из 10 · у непромахов: 30 из 100</text>
+    <text x="686" y="320" fill="#9fb0c3">LR = 0,3 / 0,3 = 1 → шум, вес снижается</text>
+    <text x="686" y="340" fill="#6b7686" font-size="10">сигнал ничего не говорит о промахе</text>
+
+    <rect x="670" y="372" width="530" height="80" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.75"/>
+    <text x="686" y="396" fill="#ff8a00" font-weight="700">что НЕ меняется никогда</text>
+    <text x="686" y="418" fill="#c9d1d9">PASS/FAIL пробы и приёмка; статус узла дискретный</text>
+    <text x="686" y="438" fill="#9fb0c3" font-size="10">меняются только веса и драфты правил strength</text>
+  </g>
+</svg>

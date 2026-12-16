@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+  <defs>
+    <linearGradient id="dsBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="dsGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="dsArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="dsArrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="520" rx="14" fill="url(#dsBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="520" rx="14" fill="url(#dsGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ДОСЬЕ БЛОКА · КЕШ УРОВНЯ ФИЧ · ГРАФ ДОКУМЕНТОВ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">armory dossier --files | --task</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Досье -->
+  <text x="40" y="76" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">1 · ДОСЬЕ: ОТ ПРОБЫ ДО CANON В БЮДЖЕТЕ</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="40" y="88" width="200" height="40" rx="8" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="113" fill="#67e8f9" font-weight="700">tools/reports.mjs</text>
+    <line x1="240" y1="108" x2="268" y2="108" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#dsArrow)"/>
+
+    <rect x="272" y="88" width="300" height="230" rx="10" fill="#0a0f18" stroke="#1e2a3b"/>
+    <text x="288" y="112" fill="#f472b6" font-weight="700">CANON-R3</text><text x="556" y="112" text-anchor="end" fill="#9fb0c3" font-size="10">verbal не вычитан</text>
+    <text x="300" y="138" fill="#a78bfa" font-weight="700">└ FEAT-REPORTS</text>
+    <text x="316" y="162" fill="#c9d1d9">├ DOD-QNC-RUN</text><text x="556" y="162" text-anchor="end" fill="#ff4d6d" font-size="10">красный · strong</text>
+    <text x="332" y="184" fill="#9fb0c3" font-size="10">└ probe DOD-QNC-RUN.mjs (exit 1)</text>
+    <text x="316" y="208" fill="#c9d1d9">├ DOD-QNC-INDEX</text><text x="556" y="208" text-anchor="end" fill="#4ade80" font-size="10">из кеша · medium</text>
+    <text x="316" y="232" fill="#c9d1d9">└ verbal: «отчёт читается без бека»</text>
+    <text x="300" y="258" fill="#67e8f9">DOC:doc/adr/0009-otchety-….md</text>
+    <text x="288" y="284" fill="#6b7686" font-size="10">… ещё 3 (--budget больше)</text>
+    <text x="288" y="304" fill="#6b7686" font-size="10">ближнее полностью, дальнее свёрнуто</text>
+
+    <rect x="40" y="148" width="200" height="170" rx="10" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="56" y="172" fill="#c9d1d9" font-weight="700">появляется само</text>
+    <text x="56" y="196" fill="#9fb0c3" font-size="10">pain / красная проба</text>
+    <text x="56" y="214" fill="#9fb0c3" font-size="10">сводка diffuse</text>
+    <text x="56" y="232" fill="#9fb0c3" font-size="10">цели miss и tamper</text>
+    <text x="56" y="262" fill="#c9d1d9" font-weight="700">signals узла</text>
+    <text x="56" y="284" fill="#9fb0c3" font-size="10">drift api data ui perf</text>
+    <text x="56" y="300" fill="#9fb0c3" font-size="10">security config + проект</text>
+  </g>
+
+  <!-- Кеш -->
+  <text x="612" y="76" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">2 · КЕШ: КЛЮЧ И ИНВАЛИДАЦИЯ ПО ГРАФУ</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="612" y="88" width="588" height="86" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.7"/>
+    <text x="628" y="110" fill="#67e8f9" font-weight="700">ключ фичи = sha256(</text>
+    <text x="644" y="130" fill="#c9d1d9" font-size="10">хеши codeRefs и scope · формулировки DoD · пробы с аргументами ·</text>
+    <text x="644" y="148" fill="#c9d1d9" font-size="10">ключи depends_on (рекурсивно) · версия ядра · хеш оптики )</text>
+    <text x="628" y="166" fill="#9fb0c3" font-size="10">совпал — вердикт тот же, пробы не гоняются</text>
+
+    <rect x="640" y="198" width="140" height="46" rx="8" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.85"/>
+    <text x="710" y="226" text-anchor="middle" fill="#ff8a00" font-weight="700">файл изменён</text>
+    <line x1="780" y1="221" x2="816" y2="221" stroke="#f472b6" stroke-width="1.6" marker-end="url(#dsArrowPink)"/>
+    <rect x="820" y="198" width="140" height="46" rx="8" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="890" y="226" text-anchor="middle" fill="#f472b6" font-weight="700">FEAT-A</text>
+    <line x1="960" y1="221" x2="996" y2="221" stroke="#f472b6" stroke-width="1.6" marker-end="url(#dsArrowPink)"/>
+    <rect x="1000" y="198" width="180" height="46" rx="8" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="1090" y="218" text-anchor="middle" fill="#f472b6" font-weight="700">FEAT-B</text>
+    <text x="1090" y="234" text-anchor="middle" fill="#9fb0c3" font-size="10">depends_on A — не трогали</text>
+    <text x="640" y="268" fill="#9fb0c3" font-size="10">ключ B меняется через depends_on → пробы B гоняются → регрессия соседа поймана</text>
+
+    <rect x="612" y="286" width="290" height="70" rx="8" fill="#0a1a1c" stroke="#00f0ff" stroke-opacity="0.7"/>
+    <text x="628" y="308" fill="#00f0ff" font-weight="700">.armory/cache/verdicts.jsonl</text>
+    <text x="628" y="326" fill="#9fb0c3" font-size="10">только локально, не в git</text>
+    <text x="628" y="342" fill="#9fb0c3" font-size="10">CI — холодный прогон</text>
+    <rect x="910" y="286" width="290" height="70" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="926" y="308" fill="#c9d1d9" font-weight="700">страховка</text>
+    <text x="926" y="326" fill="#9fb0c3" font-size="10">глубокий контур без кеша;</text>
+    <text x="926" y="342" fill="#9fb0c3" font-size="10">расхождение = баг разметки → драфт</text>
+  </g>
+
+  <!-- Граф документов -->
+  <line x1="20" y1="380" x2="1220" y2="380" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="40" y="406" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">3 · ГРАФ ДОКУМЕНТОВ: УЗЛЫ DOC:, РЁБРА ВО FRONTMATTER</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="40" y="420" width="250" height="70" rx="8" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="442" fill="#67e8f9" font-weight="700">DOC:doc/adr/0011.md</text>
+    <text x="56" y="462" fill="#9fb0c3" font-size="10">docs.include = doc/**/*.md</text>
+    <text x="56" y="478" fill="#9fb0c3" font-size="10">без frontmatter — узел без рёбер</text>
+    <line x1="290" y1="440" x2="340" y2="440" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#dsArrow)"/>
+    <text x="315" y="432" text-anchor="middle" fill="#9fb0c3" font-size="10">specifies</text>
+    <rect x="344" y="420" width="200" height="40" rx="8" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.8"/>
+    <text x="360" y="445" fill="#a78bfa" font-weight="700">FEAT-0042 · CANON-R3</text>
+    <line x1="290" y1="474" x2="340" y2="474" stroke="#00f0ff" stroke-width="1.4" marker-end="url(#dsArrow)"/>
+    <text x="315" y="494" text-anchor="middle" fill="#9fb0c3" font-size="10">supersedes</text>
+    <rect x="344" y="466" width="200" height="30" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="360" y="486" fill="#c9d1d9">DOC:doc/adr/0003.md</text>
+    <text x="580" y="440" fill="#c9d1d9">битая ссылка — ошибка discover с ближайшим ID</text>
+    <text x="580" y="462" fill="#c9d1d9">код фичи изменён, документ нет — строка дрифта в diffuse</text>
+    <text x="580" y="484" fill="#c9d1d9">на archive не обновлён — цель doc-drift (не блокирует)</text>
+  </g>
+</svg>

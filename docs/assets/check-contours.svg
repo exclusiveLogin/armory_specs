@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 440" width="1240" height="440">
+  <defs>
+    <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="ccGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="ccArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="440" rx="14" fill="url(#ccBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="440" rx="14" fill="url(#ccGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">КОНТУРЫ ПРОВЕРОК · ЦЕНА РАСТЁТ СЛЕВА НАПРАВО</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">структурные · поведенческие · смысловые</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <g font-family="ui-monospace, Consolas, monospace">
+    <rect x="40" y="76" width="270" height="220" rx="10" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.85"/>
+    <text x="58" y="102" fill="#4ade80" font-size="13" font-weight="700">МГНОВЕННЫЙ</text>
+    <text x="58" y="126" fill="#c9d1d9" font-size="11">хуки на запись</text>
+    <text x="58" y="146" fill="#c9d1d9" font-size="11">читают индекс, не проверяют</text>
+    <text x="58" y="178" fill="#9fb0c3" font-size="10">цена: константа, миллисекунды</text>
+    <text x="58" y="196" fill="#9fb0c3" font-size="10">когда: каждый вызов на запись</text>
+    <text x="58" y="232" fill="#6b7686" font-size="10">владелец файла · Canon · scope</text>
+    <text x="58" y="250" fill="#6b7686" font-size="10">защищённый набор (слой эффекта)</text>
+
+    <rect x="330" y="76" width="270" height="220" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.85"/>
+    <text x="348" y="102" fill="#67e8f9" font-size="13" font-weight="700">РАБОЧИЙ</text>
+    <text x="348" y="126" fill="#c9d1d9" font-size="11">пробы затронутого</text>
+    <text x="348" y="146" fill="#c9d1d9" font-size="11">дельта через Триаду, досье</text>
+    <text x="348" y="178" fill="#9fb0c3" font-size="10">цена: растёт с дельтой</text>
+    <text x="348" y="196" fill="#9fb0c3" font-size="10">когда: armory check, run</text>
+    <text x="348" y="232" fill="#6b7686" font-size="10">кеш уровня фич отсекает</text>
+    <text x="348" y="250" fill="#6b7686" font-size="10">неизменённое</text>
+
+    <rect x="620" y="76" width="270" height="220" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.85"/>
+    <text x="638" y="102" fill="#a78bfa" font-size="13" font-weight="700">ПРИЁМОЧНЫЙ</text>
+    <text x="638" y="126" fill="#c9d1d9" font-size="11">весь Baseline + пробы задачи</text>
+    <text x="638" y="146" fill="#c9d1d9" font-size="11">лестница доверия, вычитка</text>
+    <text x="638" y="178" fill="#9fb0c3" font-size="10">цена: растёт с Baseline</text>
+    <text x="638" y="196" fill="#9fb0c3" font-size="10">когда: diffuse, accept, CI</text>
+    <text x="638" y="232" fill="#6b7686" font-size="10">CI — холодный кеш:</text>
+    <text x="638" y="250" fill="#6b7686" font-size="10">вердикт нельзя подложить</text>
+
+    <rect x="910" y="76" width="290" height="220" rx="10" fill="#0d131f" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="928" y="102" fill="#f472b6" font-size="13" font-weight="700">ГЛУБОКИЙ (опция)</text>
+    <text x="928" y="126" fill="#c9d1d9" font-size="11">мутации · полный прогон</text>
+    <text x="928" y="146" fill="#c9d1d9" font-size="11">без кеша · самопроверка</text>
+    <text x="928" y="178" fill="#9fb0c3" font-size="10">цена: растёт с репозиторием</text>
+    <text x="928" y="196" fill="#9fb0c3" font-size="10">когда: расписание, armory evolve</text>
+    <text x="928" y="232" fill="#6b7686" font-size="10">сверка кешей и индекса</text>
+    <text x="928" y="250" fill="#6b7686" font-size="10">с полной пересборкой</text>
+
+    <line x1="310" y1="186" x2="326" y2="186" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ccArrow)"/>
+    <line x1="600" y1="186" x2="616" y2="186" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ccArrow)"/>
+    <line x1="890" y1="186" x2="906" y2="186" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#ccArrow)"/>
+  </g>
+
+  <line x1="20" y1="320" x2="1220" y2="320" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="40" y="346" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ТИПЫ ПРОВЕРОК (ось kind)</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <rect x="40" y="360" width="370" height="50" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="56" y="382" fill="#c9d1d9" font-weight="700">lint · структурные</text>
+    <text x="56" y="400" fill="#9fb0c3" font-size="10">границы модулей, формат, запреты импортов</text>
+    <rect x="430" y="360" width="370" height="50" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="446" y="382" fill="#c9d1d9" font-weight="700">probe · поведенческие</text>
+    <text x="446" y="400" fill="#9fb0c3" font-size="10">0 = PASS · 1 = FAIL · иное = probe_error</text>
+    <rect x="820" y="360" width="380" height="50" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="836" y="382" fill="#c9d1d9" font-weight="700">verbal · смысловые</text>
+    <text x="836" y="400" fill="#9fb0c3" font-size="10">вычитка по досье; strength всегда weak</text>
+  </g>
+</svg>

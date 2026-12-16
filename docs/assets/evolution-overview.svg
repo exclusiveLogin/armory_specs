@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <linearGradient id="evBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="evGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="evArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="evArrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="evArrowViolet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="560" rx="14" fill="url(#evBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="560" rx="14" fill="url(#evGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ЭВОЛЮЦИЯ ARMORY · ЦИКЛ ЗАДАЧИ И ВНЕШНИЙ ЦИКЛ ADAS</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">навигатор внимания, а не надзиратель</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <!-- Внутренний цикл -->
+  <text x="40" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">1 · ОСНОВНОЙ ЦИКЛ ЗАДАЧИ (ловит регрессию задачи)</text>
+  <rect x="40" y="90" width="700" height="250" rx="12" fill="#0a0f18" stroke="#00f0ff" stroke-opacity="0.35"/>
+
+  <g font-family="ui-monospace, Consolas, monospace">
+    <rect x="62" y="120" width="120" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="122" y="146" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="700">discover</text>
+    <text x="122" y="166" text-anchor="middle" fill="#9fb0c3" font-size="10">отпечаток · дельта</text>
+
+    <rect x="200" y="120" width="120" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="260" y="146" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="700">task</text>
+    <text x="260" y="166" text-anchor="middle" fill="#9fb0c3" font-size="10">propose · ready</text>
+
+    <rect x="338" y="120" width="120" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="398" y="146" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="700">dev</text>
+    <text x="398" y="166" text-anchor="middle" fill="#9fb0c3" font-size="10">check · досье</text>
+
+    <rect x="476" y="120" width="120" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="536" y="146" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="700">diffuse</text>
+    <text x="536" y="166" text-anchor="middle" fill="#9fb0c3" font-size="10">лестница доверия</text>
+
+    <rect x="614" y="120" width="110" height="64" rx="10" fill="#0d131f" stroke="#4ade80" stroke-opacity="0.85"/>
+    <text x="669" y="146" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="700">archive</text>
+    <text x="669" y="166" text-anchor="middle" fill="#9fb0c3" font-size="10">индекс замкнут</text>
+
+    <line x1="182" y1="152" x2="196" y2="152" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#evArrow)"/>
+    <line x1="320" y1="152" x2="334" y2="152" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#evArrow)"/>
+    <line x1="458" y1="152" x2="472" y2="152" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#evArrow)"/>
+    <line x1="596" y1="152" x2="610" y2="152" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#evArrow)"/>
+    <path d="M 669 186 C 669 230 122 230 122 190" fill="none" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#evArrow)"/>
+    <text x="396" y="224" text-anchor="middle" fill="#6b7686" font-size="10">следующая задача стартует с чистой точки отсчёта (readyAt = HEAD)</text>
+
+    <rect x="62" y="250" width="196" height="72" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="74" y="272" fill="#c9d1d9" font-size="11" font-weight="700">КОСТИ (быстро)</text>
+    <text x="74" y="292" fill="#9fb0c3" font-size="10">хеши · scope · импорты</text>
+    <text x="74" y="308" fill="#9fb0c3" font-size="10">churn · fan-in</text>
+
+    <rect x="272" y="250" width="196" height="72" rx="8" fill="#0d131f" stroke="#2b3a52"/>
+    <text x="284" y="272" fill="#c9d1d9" font-size="11" font-weight="700">МЯСО (по поводу)</text>
+    <text x="284" y="292" fill="#9fb0c3" font-size="10">пробы · вычитка</text>
+    <text x="284" y="308" fill="#9fb0c3" font-size="10">мутации (глубокий контур)</text>
+
+    <rect x="482" y="250" width="242" height="72" rx="8" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.75"/>
+    <text x="494" y="272" fill="#ff8a00" font-size="11" font-weight="700">ПРИЁМКА = PASS/FAIL</text>
+    <text x="494" y="292" fill="#9fb0c3" font-size="10">strength говорит, насколько</text>
+    <text x="494" y="308" fill="#9fb0c3" font-size="10">верить зелёному</text>
+  </g>
+
+  <!-- Внешний цикл -->
+  <text x="784" y="78" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">2 · ВНЕШНИЙ ЦИКЛ ADAS (опционально)</text>
+  <rect x="784" y="90" width="416" height="250" rx="12" fill="#0f0a18" stroke="#a78bfa" stroke-opacity="0.45"/>
+
+  <g font-family="ui-monospace, Consolas, monospace">
+    <rect x="806" y="112" width="176" height="56" rx="10" fill="#120d1f" stroke="#a78bfa" stroke-opacity="0.85"/>
+    <text x="894" y="136" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="700">журнал</text>
+    <text x="894" y="154" text-anchor="middle" fill="#9fb0c3" font-size="10">signals · outcomes</text>
+
+    <rect x="1002" y="112" width="176" height="56" rx="10" fill="#120d1f" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="1090" y="136" text-anchor="middle" fill="#f472b6" font-size="12" font-weight="700">остатки</text>
+    <text x="1090" y="154" text-anchor="middle" fill="#9fb0c3" font-size="10">промахи · ложные красные</text>
+
+    <rect x="1002" y="200" width="176" height="56" rx="10" fill="#120d1f" stroke="#a78bfa" stroke-opacity="0.85"/>
+    <text x="1090" y="224" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="700">мета-агент</text>
+    <text x="1090" y="242" text-anchor="middle" fill="#9fb0c3" font-size="10">пишет предикторы кодом</text>
+
+    <rect x="806" y="200" width="176" height="56" rx="10" fill="#120d1f" stroke="#a78bfa" stroke-opacity="0.85"/>
+    <text x="894" y="224" text-anchor="middle" fill="#a78bfa" font-size="12" font-weight="700">оценка на архиве</text>
+    <text x="894" y="242" text-anchor="middle" fill="#9fb0c3" font-size="10">лучше — промоут</text>
+
+    <line x1="982" y1="140" x2="998" y2="140" stroke="#a78bfa" stroke-width="1.6" marker-end="url(#evArrowViolet)"/>
+    <line x1="1090" y1="168" x2="1090" y2="196" stroke="#a78bfa" stroke-width="1.6" marker-end="url(#evArrowViolet)"/>
+    <line x1="1002" y1="228" x2="986" y2="228" stroke="#a78bfa" stroke-width="1.6" marker-end="url(#evArrowViolet)"/>
+
+    <text x="806" y="288" fill="#c9d1d9" font-size="10">выход: веса signals.json · драфты проб и DoD (HITL)</text>
+    <text x="806" y="306" fill="#c9d1d9" font-size="10">· калибровка правил strength</text>
+    <text x="806" y="326" fill="#6b7686" font-size="10">только внимание: ничего не засчитывает</text>
+  </g>
+
+  <!-- Связи между циклами -->
+  <path d="M 740 140 C 765 140 780 140 802 140" fill="none" stroke="#f472b6" stroke-width="1.8" marker-end="url(#evArrowPink)"/>
+  <text x="771" y="130" text-anchor="middle" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="10">исходы</text>
+  <path d="M 806 240 C 770 240 760 250 744 250" fill="none" stroke="#a78bfa" stroke-width="1.8" marker-end="url(#evArrowViolet)"/>
+  <text x="773" y="268" text-anchor="middle" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="10">предикторы</text>
+
+  <!-- Инварианты -->
+  <line x1="20" y1="364" x2="1220" y2="364" stroke="#1e2a3b" stroke-width="1"/>
+  <text x="40" y="390" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.5">ИНВАРИАНТЫ</text>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11" fill="#c9d1d9">
+    <text x="40" y="416">1 всё через оверлей и пробы Baseline</text>
+    <text x="40" y="438">2 правка Canon / правил / ядра не из architect — видна, не засчитана</text>
+    <text x="40" y="460">3 unknown и unverified никогда не зелёные</text>
+    <text x="40" y="482">4 предикторы и ADAS не засчитывают результат</text>
+    <text x="40" y="504">5 оверлей не ставится поверх незакоммиченного</text>
+    <text x="640" y="416">6 тёмная зона информирует, не блокирует</text>
+    <text x="640" y="438">7 рабочие команды растут с дельтой</text>
+    <text x="640" y="460">8 как действовать — решает модель</text>
+    <text x="640" y="482">9 ядро работает без ADAS и глубокого контура</text>
+    <text x="640" y="504" fill="#ff8a00">10 немых блокировок нет: что, почему, что делать</text>
+  </g>
+  <text x="40" y="540" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">docs/EVOLUTION.md · INDEX.md · DOSSIER.md · ADAS.md · GUARANTEES.md</text>
+</svg>

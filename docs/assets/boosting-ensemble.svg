@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 440" width="1240" height="440">
+  <defs>
+    <linearGradient id="beBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="beGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="beArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="beArrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="440" rx="14" fill="url(#beBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="440" rx="14" fill="url(#beGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#a78bfa"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">БУСТИНГ · КОМИССИЯ СЛАБЫХ ПРЕДИКТОРОВ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">каждый следующий учится на остатках</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+    <text x="40" y="78" fill="#8b949e" letter-spacing="1.5">СЛАБЫЕ СИГНАЛЫ НА ОДНОМ МОДУЛЕ</text>
+
+    <rect x="40" y="92" width="300" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="116" fill="#67e8f9" font-weight="700">дрифт</text><text x="324" y="116" text-anchor="end" fill="#9fb0c3" font-size="10">w = 1,2</text>
+    <text x="56" y="138" fill="#9fb0c3" font-size="10">хеш изменился без задачи; часто зря</text>
+
+    <rect x="40" y="168" width="300" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="192" fill="#67e8f9" font-weight="700">вне scope</text><text x="324" y="192" text-anchor="end" fill="#9fb0c3" font-size="10">w = 1,0</text>
+    <text x="56" y="214" fill="#9fb0c3" font-size="10">задача тронула файл вне scope</text>
+
+    <rect x="40" y="244" width="300" height="64" rx="10" fill="#0d131f" stroke="#67e8f9" stroke-opacity="0.8"/>
+    <text x="56" y="268" fill="#67e8f9" font-weight="700">общая проба</text><text x="324" y="268" text-anchor="end" fill="#9fb0c3" font-size="10">w = 0,8</text>
+    <text x="56" y="290" fill="#9fb0c3" font-size="10">одна единица пробы держит 3 DoD</text>
+
+    <rect x="40" y="320" width="300" height="64" rx="10" fill="#120d1f" stroke="#a78bfa" stroke-opacity="0.85" stroke-dasharray="5 4"/>
+    <text x="56" y="344" fill="#a78bfa" font-weight="700">новый: пустая коллекция</text><text x="324" y="344" text-anchor="end" fill="#9fb0c3" font-size="10">от ADAS</text>
+    <text x="56" y="366" fill="#9fb0c3" font-size="10">написан по остатку T7, прошёл архив</text>
+
+    <path d="M 340 124 C 400 124 400 230 452 230" fill="none" stroke="#00f0ff" stroke-width="1.5" marker-end="url(#beArrow)"/>
+    <path d="M 340 200 C 400 200 400 230 452 230" fill="none" stroke="#00f0ff" stroke-width="1.5" marker-end="url(#beArrow)"/>
+    <path d="M 340 276 C 400 276 400 230 452 230" fill="none" stroke="#00f0ff" stroke-width="1.5" marker-end="url(#beArrow)"/>
+    <path d="M 340 352 C 400 352 400 230 452 230" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#beArrow)"/>
+
+    <rect x="456" y="180" width="240" height="100" rx="12" fill="#0a1a1c" stroke="#00f0ff" stroke-opacity="0.85"/>
+    <text x="576" y="210" text-anchor="middle" fill="#00f0ff" font-size="13" font-weight="700">Σ весов = 3,0</text>
+    <text x="576" y="234" text-anchor="middle" fill="#c9d1d9">порог L2 ≥ 2,5</text>
+    <text x="576" y="258" text-anchor="middle" fill="#9fb0c3" font-size="10">пороги — в signals.json</text>
+
+    <line x1="696" y1="230" x2="756" y2="230" stroke="#f472b6" stroke-width="1.8" marker-end="url(#beArrowPink)"/>
+
+    <rect x="760" y="170" width="440" height="120" rx="12" fill="#1a0f14" stroke="#f472b6" stroke-opacity="0.85"/>
+    <text x="780" y="198" fill="#f472b6" font-size="13" font-weight="700">лестница → L2 Feature</text>
+    <text x="780" y="224" fill="#c9d1d9">вычитка verbal-критериев соседней фичи</text>
+    <text x="780" y="246" fill="#c9d1d9">по досье находит регрессию</text>
+    <text x="780" y="272" fill="#9fb0c3" font-size="10">по отдельности ни один сигнал её не поднял бы</text>
+
+    <rect x="760" y="310" width="440" height="74" rx="10" fill="#140d08" stroke="#ff8a00" stroke-opacity="0.75"/>
+    <text x="780" y="334" fill="#ff8a00" font-weight="700">граница</text>
+    <text x="780" y="356" fill="#c9d1d9">сумма только поднимает ступень;</text>
+    <text x="780" y="374" fill="#c9d1d9">засчитать узел сигналы не могут</text>
+  </g>
+  <text x="40" y="420" fill="#6b7686" font-family="ui-monospace, Consolas, monospace" font-size="10">веса и порог на схеме — иллюстрация; реальные значения задаёт signals.json, калибрует ADAS</text>
+</svg>
