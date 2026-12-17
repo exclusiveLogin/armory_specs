@@ -15,7 +15,7 @@ Armory делит усыновление на **три строгих уровн
 | Уровень | Что вычитывается | Во что превращается в `armory_spec/` | Команда |
 |---|---|---|---|
 | **L1 — Канон, HLD и роли** | `AGENTS.md`, ТЗ/HLD, правила проекта, проектные роли | `canon/rules.json` + `canon/<domain>/*.md` + `roles.json` (`Role Merge`) | `armory roles merge` / `adopt --level 1` |
-| **L2 — Код, `Features + DoD` и хеши** | Исходники, тесты, спецификации фич | `features/<F-ID>.json` (Merkle) + `graph/edges.jsonl` + `graph/sources.json` (SHA-256) | `armory feature add\|link` / `adopt --level 2 --rehash` |
+| **L2 — Код, `Features + DoD` и хеши** | Исходники, тесты, спецификации фич | `features/<F-ID>.json` (Merkle) + `graph/edges.jsonl` + `graph/sources.jsonl` (SHA-256, индекс `sources.json`) | `armory feature add\|link` / `adopt --level 2 --rehash` |
 | **L3 — Мета и история** | Журналы (`.factory/`), `meta.json`, чаты, доски, отчёты | `history/adopted-runs.jsonl` + рёбра `adopted_from` (с учётом изоляции) | `armory adopt --level 3` |
 
 ---
@@ -71,21 +71,17 @@ L2 ведётся строго по трассе скилла `armory-init` (п�
    - поддерживаются типы: `scope`, `verifies`, `implements`, `depends_on`, `grounds`, `touches`, `adopted_from`, `belongs_to`;
    - **почему JSONL:** мгновенный поиск через `rg` / `Grep`, минимальные merge-конфликты, прозрачный аудит-трейл для мониторинга и простая склейка с `features/*.json` в проекцию `triad.json` (`edgesHash`).
 
-### Маркеры когеренции и SHA-256 хеши исходников (`armory_spec/graph/sources.json`)
+### Печать путей (`sources.jsonl`) и короткий индекс (`sources.json`)
 
-После разметки фич с привязанных файлов (исходники из `codeRefs` / `baseline[].scope`, документы из `canon.docs` / `features[].docs`, документы ролей из `roles.sourceDocs`) снимаются эталонные **SHA-256 хеши** в `armory_spec/graph/sources.json`:
+После разметки фич с привязанных файлов (исходники из `codeRefs`, документы из `features[].docs` и канона, документы ролей) снимается SHA-256. Это diff между проверками по цепочке фичи: проба, код, DoD, приёмка, задача, канон. Канон тоже фича. Новый хеш подсвечивает мутацию и не говорит, что она плохая.
 
-- `sourcesRootHash` — общий Merkle-корень всех размеченных файлов;
-- `featuresRootHash`, `edgesHash`, `roleMergeHash` — слепки соответствующих слоёв;
-- **`coherenceState` (маркер когеренции):**
-  - `clean` — все размеченные файлы, Merkle-фичи и роли совпадают с эталонными хешами;
-  - `drifted` — хотя бы один размеченный файл изменился после снятия хешей (в `driftedFiles` перечислены точные пути);
-  - `stale` — индекс ещё не синхронизирован с новыми фичами/слоями.
+- Строки текущего состояния — `armory_spec/graph/sources.jsonl`: одна строка на путь (`path`, `sha256`, `kind`, `refs`). Правка переписывает эту строку. Журнал старых хешей не ведётся.
+- Короткий индекс — `armory_spec/graph/sources.json`: `sourcesRootHash`, `featuresRootHash`, `edgesHash`, `roleMergeHash`, `coherenceState`. Списка файлов в нём нет. Корень не лежит внутри jsonl.
+- `coherenceState`: `clean` — живые байты совпали с печатью; `drifted` — хотя бы одно звено мутировало с прошлой проверки; `stale` — индекс ещё не синхронизирован с новыми фичами.
 
-**Реакция контура на дрейф:**
-- `armory coherence` завершается с ошибкой (`status="fail"`, `sources="drifted"`) и перечисляет файлы, ушедшие от разметки;
-- тикер `prompt-submit` при обнаружении `coherenceState === 'drifted'` выдаёт `<armory>`-сигнал с просьбой перепроверить разметку;
-- после проверки/обновления фич хеши переснимаются командой `armory coherence --rehash-sources` (возвращает `clean`).
+**Реакция контура.** `armory coherence` печатает `<armory kind="drift">` (фича, звено, путь) и при задаче ещё колонку git (от `readyAt`, до ready — от `HEAD`). Сам факт мутации код выхода не поднимает и печать не переписывает. Исчезнувший файл звена — выход 2. Тикер на следующем ходу вставляет ту же подсветку в контекст, без просьбы немедленно переснять хеши.
+
+Печать двигает только проверка среза: `coherence --align --task <id>` переписывает пути этой задачи, чужие фичи и Baseline не трогает. `coherence --rehash-sources` переснимает весь каталог и в выводе помечен как риск: цепочка утверждений этой командой не проверялась.
 
 ---
 
@@ -113,8 +109,11 @@ node tools/armory.mjs adopt --level all --rehash
 node tools/armory.mjs discover
 node tools/armory.mjs coherence
 
-# После правок вне цикла (когда маркер стал drifted) — проверить разметку и переснять хеши:
-node tools/armory.mjs coherence --rehash-sources
+# Подсветка мутации (печать не пишется; новый хеш — не поломка):
+node tools/armory.mjs coherence --task <id> --phase implement
+
+# Срез после сверки цепочки. Весь каталог без сверки — --rehash-sources, в выводе это риск.
+node tools/armory.mjs coherence --align --task <id>
 ```
 
 ---
