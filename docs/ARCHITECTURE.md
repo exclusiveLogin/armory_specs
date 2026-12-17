@@ -77,7 +77,8 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 │   ├── triad.json             # Лёгкий индекс Триады (~1-2 КБ, БЕЗ массивов nodes/edges): hashes, stats, features{}, domains{}
 │   ├── nodes.jsonl            # Плоский список всех узлов графа для мгновенного поиска через rg/Grep
 │   ├── edges.jsonl            # Плоский список всех активных рёбер графа (source: triad|manual) для rg/Grep
-│   ├── sources.json           # SHA-256 хеши размеченных исходников/доков/ролей + маркер coherenceState (clean|drifted|stale)
+│   ├── sources.jsonl          # Текущая печать: 1 строка = 1 путь (path, sha256, kind, refs). Правка переписывает строку
+│   ├── sources.json           # Короткий индекс печати: корни и coherenceState, без списка файлов
 │   └── domains/<domain>.json  # Доменные шарды (nodes[], edges[], hash)
 ├── baseline/                  # Живой слой принятых Feature/DoD (coverage: full|partial|manual) и probes/
 ├── tasks/                     # Активные дельты (<id>/{meta.json, dod.json, handoffs.jsonl, decisions.md, slices/<S1>.md, probes/})

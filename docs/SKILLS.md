@@ -48,7 +48,7 @@
 |---|---|---|
 | **1. Роли** | `armory-coordinator`, `armory-explorer`, `armory-dev`, `armory-architect` | Стартовый `coordinator` активируется только по явному триггеру (`используй армори` / `armory`); при наличии `roles.json` (`Role Merge`) принудительно действует воркфлоу Armory с влитыми ограничениями проектных ролей (до `exit`, внешние роли не затрагиваются). `architect` — единственная роль с доступом к `armory_spec/canon/**`. |
 | **2. Воркфлоу (трассы)** | `armory-init`, `armory-discover`, `armory-task-create`, `armory-task-warm`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | `init` → ландшафт → драфты `design\|features\|tasks` → разбор; инвентаризация `voids`/`debt` и 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`); заведение `new [--from-draft]` в `cold`; прогрев `warm → propose → slice → slice plan → ready` и `reopen`; приземление `Orphan`; двухтактная `diffuse` → `archive`. |
-| **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Проверка связности (`heal`, SHA-256 `sources.json` и `--rehash-sources`), разбор `failures.json`, шина `.armory/bus/`, генерация/регистрация `RSI`-тулинга по схемам `schema/armory.mjs` и штатный выход (`session end`). |
+| **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Подсветка мутации цепочки фичи (`coherence`, печать в `sources.jsonl`, выравнивание среза `--align`, ручной `--rehash-sources` с риском), разбор `failures.json`, шина `.armory/bus/`, генерация/регистрация `RSI`-тулинга по схемам `schema/armory.mjs` и штатный выход (`session end`). |
 
 ### 3.1. Трасса = регламент скилла
 
