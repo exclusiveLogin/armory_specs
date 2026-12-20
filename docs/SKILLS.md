@@ -47,7 +47,7 @@
 | Уровень | Скиллы | Назначение и границы |
 |---|---|---|
 | **1. Роли** | `armory-coordinator`, `armory-explorer`, `armory-dev`, `armory-architect` | Стартовый `coordinator` активируется только по явному триггеру (`используй армори` / `armory`); при наличии `roles.json` (`Role Merge`) принудительно действует воркфлоу Armory с влитыми ограничениями проектных ролей (до `exit`, внешние роли не затрагиваются). `architect` — единственная роль с доступом к `armory_spec/canon/**`. |
-| **2. Воркфлоу (трассы)** | `armory-init`, `armory-discover`, `armory-task-create`, `armory-task-warm`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | `init` → ландшафт → драфты `design\|features\|tasks` → разбор; инвентаризация `voids`/`debt` и 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`); заведение `new [--from-draft]` в `cold`; прогрев `warm → propose → slice → slice plan → ready` и `reopen`; приземление `Orphan`; двухтактная `diffuse` → `archive`. |
+| **2. Воркфлоу (трассы)** | `armory-init`, `armory-discover`, `armory-task-create`, `armory-task-warm`, `armory-canon-create`, `armory-ground`, `armory-diffuse` | `init` → ландшафт → драфты `design\|features\|tasks` → разбор; инвентаризация `voids`/`debt` и 3-уровневое усыновление (`adopt`, `roles merge`, `feature add\|link`, `query`); заведение `new [--from-draft]` в `cold`; прогрев `warm → investigate → propose → slice → slice plan → ready` и `reopen`; приземление `Orphan`; двухтактная `diffuse` → `archive`. Вложенный скоуп: `init --nested`, границы — `armory scope`. |
 | **3. Утилиты / Тикеры** | `armory-coherence`, `armory-pain`, `armory-rsi`, `armory-tick`, `armory-exit` | Подсветка мутации цепочки фичи (`coherence`, печать в `sources.jsonl`, выравнивание среза `--align`, ручной `--rehash-sources` с риском), разбор `failures.json`, шина `.armory/bus/`, генерация/регистрация `RSI`-тулинга по схемам `schema/armory.mjs` и штатный выход (`session end`). |
 
 ### 3.1. Трасса = регламент скилла
@@ -70,12 +70,12 @@
 
 | Состояние / ситуация | Трасса | Первая команда |
 |---|---|---|
-| Новый проект, дрейф хешей, «пересобери карту» | `armory-init` | `init` |
+| Новый проект, дрейф хешей, «пересобери карту» | `armory-init` | `init` / `init --nested` |
 | Задачи из описания человека | `armory-init` → `armory-task-create` | `draft add --slice tasks`, `new --from-draft` |
 | Файл без владельца / якоря | `armory-ground` | `ground --file ... --investigate` |
 | Новое правило Canon | `armory-canon-create` / `armory-architect` | `canon add` |
 | Задача `cold` или на паузе | `armory-task-warm` | `warm <id>` |
-| Задача `warm` → `hot` | `armory-task-warm` | `propose`, `slice`, `slice plan`, `ready` |
+| Задача `warm` → `hot` | `armory-task-warm` | `investigate`, `propose`, `slice`, `slice plan`, `ready` |
 | Задача `hot`, слайсы открыты | `armory-dev` | `slice status --status doing`, `run` |
 | Красные пробы, `reject` | `armory-pain` | `pain --task <id>` |
 | Все слайсы в `review` | `armory-diffuse` | `diffuse --task <id>` |

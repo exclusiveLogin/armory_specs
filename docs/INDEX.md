@@ -23,7 +23,7 @@
 **Вход:** корень git-репозитория. **Выход:** строка `fingerprint`.
 
 1. `head = git rev-parse HEAD`.
-2. `dirty = git status --porcelain -z --untracked-files=all`, разобрать в список путей. Пути `.armory/**` исключить.
+2. `dirty = git status --porcelain -z --untracked-files=all -- .`, разобрать в список путей. Снять `--show-prefix` скоупа. Пути `.armory/**` и файлы дочерних скоупов исключить.
 3. Для каждого пути из `dirty` взять `stat`: `size`, `mtimeNs`. Удалённый файл — `size = -1`, `mtimeNs = 0`.
 4. Отсортировать тройки `(путь, size, mtimeNs)` по пути.
 5. `fingerprint = sha256(head + "\n" + строки троек через "\n")`.
@@ -55,7 +55,7 @@
 
 В локальном индексе хранятся `indexedAt` (коммит, на котором индекс был согласован), отпечаток на тот момент и хеш оптики траверса.
 
-**Дельта** = `git diff --name-status -M <indexedAt> HEAD` + список из `git status --porcelain` + файлы, у которых тройка `(size, mtimeNs)` изменилась с прошлого отпечатка.
+**Дельта** = `git diff --relative --name-status -M <indexedAt> HEAD -- .` + список из `git status --porcelain -- .` + файлы, у которых тройка `(size, mtimeNs)` изменилась с прошлого отпечатка. Пути дочерних скоупов в дельту родителя не входят.
 
 ### 3.2. Обработка по типу изменения
 
@@ -132,8 +132,8 @@
 
 **Алгоритм проверки:**
 
-1. `git status --porcelain --untracked-files=all`.
-2. Исключить `.armory/**` и пути, совпавшие с глобами `cleanCheck.ignore` из `armory_spec/config.json` (по умолчанию пусто).
+1. `git status --porcelain --untracked-files=all -- .`.
+2. Снять `--show-prefix` скоупа. Исключить `.armory/**`, файлы дочерних скоупов и пути, совпавшие с глобами `cleanCheck.ignore` из `armory_spec/config.json` (по умолчанию пусто).
 3. Список пуст — `readyAt = HEAD`, задача стартует.
 4. Список не пуст — `readyAt` не фиксируется. Сообщение по контракту блокировки:
    - **что:** «`ready` задачи `<id>` не зафиксирован»;

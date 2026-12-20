@@ -73,10 +73,11 @@ mode: merge            # merge (по умолчанию) | replace
 Карта (Триада, `sources.jsonl`, `discover`) строится только по файлам, прошедшим оптику. Слои по порядку:
 
 1. `include` из `traversal.md` — вернуть файл в карту (сильнее всего остального);
-2. `exclude` из `traversal.md` — спрятать;
-3. скрытые сегменты пути (`.github/`, `.cache/`, …);
-4. мусор сборки: `node_modules`, `dist`, `build`, `coverage`, `vendor`;
-5. сам движок Armory: `tools/armory*.mjs`, `tools/armory-viz/**`, `schema/armory.mjs`, `armory_spec/**`, `ARMORY.md`, `**/armory-plugin.mjs`.
+2. дочерний скоуп — вложенный каталог со своим `armory_spec/` или `.armory/` родитель в карту не берёт;
+3. `exclude` из `traversal.md` — спрятать;
+4. скрытые сегменты пути (`.github/`, `.cache/`, …);
+5. мусор сборки: `node_modules`, `dist`, `build`, `coverage`, `vendor`;
+6. сам движок Armory: `tools/armory*.mjs`, `tools/armory-viz/**`, `schema/armory.mjs`, `armory_spec/**`, `ARMORY.md`, `**/armory-plugin.mjs`.
 
 `.gitignore` учитывается через `git ls-files --cached --others --exclude-standard`. Вне git файлы обходятся по диску. `feature add --file` на файл вне оптики отбивается с подсказкой про `include`.
 
