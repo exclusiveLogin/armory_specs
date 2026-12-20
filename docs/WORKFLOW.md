@@ -18,12 +18,12 @@ Armory ведёт работу по шагам с проверяемыми ге�
 
 | Шаг | Трасса (скилл) | CLI | Артефакт |
 |---|---|---|---|
-| Каркас и сверка хешей | `armory-init` | `init [--force]`, `coherence` | `armory_spec/`, `drafts/*.jsonl` |
+| Каркас и сверка хешей | `armory-init` | `init [--force] [--nested]`, `scope`, `coherence` | `armory_spec/`, `drafts/*.jsonl` |
 | Ландшафт | `armory-init` + `armory-rsi` | `query`, `discover`, свой codemode | — (чтение) |
 | Драфты по срезам | `armory-init` | `draft add --slice design\|features\|tasks` | `drafts/{design,features,tasks}.jsonl` |
 | Разбор драфтов | `armory-ground`, `feature add`, `armory-task-create` | `ground`, `feature add\|link`, `new --from-draft` | `features/*.json`, `edges.jsonl`, `tasks/<id>/` |
 | Бэклог | `armory-task-create` | `new` | задача `propose / cold` |
-| Прогрев | `armory-task-warm` | `warm`, `propose`, `impact`, `slice`, `slice plan`, `ready` | `dod.json`, `slices/*.md`, `probes/` |
+| Прогрев | `armory-task-warm` | `warm`, `investigate`, `propose`, `impact`, `slice`, `slice plan`, `ready` | `dod.json`, `slices/*.md`, `probes/` |
 | Реализация | `armory-dev` + `armory-pain` | `slice status`, `run`, `pain` | код в `scope`, `failures.json` |
 | Диффузия | `armory-diffuse` | `diffuse [--confirm-review]`, `reject` | `dod.json` (`verified`) |
 | Архив | `armory-diffuse` | `archive` | `baseline/`, `goals/<id>.md`, `tasks/archive/<id>/` |
@@ -36,9 +36,9 @@ Armory ведёт работу по шагам с проверяемыми ге�
 ![init: каркас, ландшафт, драфты по срезам, разбор](assets/init-landscape-drafts.svg)
 
 ### 1.1. Каркас и сверка хешей (`init`) — работа скрипта
-`init` раскладывает `armory_spec/` + `.armory/` и сверяет SHA-256 всего уже размеченного (Canon, фичи, строки `sources.jsonl`). Скрипт **не классифицирует**: разошедшийся хеш не останавливает команду, а ставит файл в очередь драфтов (`.md`/дока → `drafts/features.jsonl`, код → `drafts/design.jsonl`). Повторный `init` идемпотентен: закрытый драфт с тем же хешем пропускается, тот же ключ не даёт второй строки; переобработка — `init --force`. **Prune:** открытая строка init, расхождения которой нет в свежей сверке, закрывается как `done` с причиной `prune: …`. Это бывает после rehash, когда файл выпал из `codeRefs`, удалено правило Canon или сменился конфиг. Строки модели init не трогает, новые файлы вне `codeRefs` не видит: сирот ищет модель.
+`init` раскладывает `armory_spec/` + `.armory/` и сверяет SHA-256 всего уже размеченного (Canon, фичи, строки `sources.jsonl`). Скрипт **не классифицирует**: разошедшийся хеш не останавливает команду, а ставит файл в очередь драфтов (`.md`/дока → `drafts/features.jsonl`, код → `drafts/design.jsonl`). Повторный `init` идемпотентен: закрытый драфт с тем же хешем пропускается, тот же ключ не даёт второй строки; переобработка — `init --force`. Вложенный скоуп в подпапке монорепозитория создаёт `init --nested`; границы текущего скоупа печатает `armory scope`. **Prune:** открытая строка init, расхождения которой нет в свежей сверке, закрывается как `done` с причиной `prune: …`. Это бывает после rehash, когда файл выпал из `codeRefs`, удалено правило Canon или сменился конфиг. Строки модели init не трогает, новые файлы вне `codeRefs` не видит: сирот ищет модель.
 
-**Оптика.** Скрипт видит только файлы из `git ls-files`, прошедшие фильтр `include → exclude → скрытые сегменты (.*/) → мусор сборки (node_modules, dist, build…) → движок Armory`. Командный `armory_spec/overrides/traversal.md` добавляет свои `exclude`/`include` и объясняет модели, что в этом проекте домен. Триада, `sources.jsonl` и `discover` строятся только по прошедшему; `feature add --file` на файл вне оптики отбивается ([OVERRIDES.md](OVERRIDES.md)).
+**Оптика.** Скрипт видит только файлы из `git ls-files`, прошедшие фильтр `include → дочерний скоуп → exclude → скрытые сегменты (.*/) → мусор сборки (node_modules, dist, build…) → движок Armory`. Командный `armory_spec/overrides/traversal.md` добавляет свои `exclude`/`include` и объясняет модели, что в этом проекте домен. Триада, `sources.jsonl` и `discover` строятся только по прошедшему; `feature add --file` на файл вне оптики отбивается ([OVERRIDES.md](OVERRIDES.md)).
 
 **Prune карты.** После каждой пересборки (`init`, `feature add|remove`, `canon add`, `ground`, `archive`, ручной `armory prune [--dry-run]`) механический мусор удаляется с записью в `history/prune.jsonl`: `codeRefs` на исключённые оптикой файлы, ручные рёбра с исчезнувшим концом, закрытые драфты прошлых ходов (переезжают в `history/drafts.jsonl`), runtime-состояние удалённых задач. Всё, что требует решения, становится драфтом `origin: prune`: DoD без фичи, проба без DoD, правило Canon со `scope` мимо файлов, фича без кода и доки. Ушло условие — драфт закрывается сам. Устаревшую фичу целиком снимает `feature remove --id` (с её DoD, если не указан `--keep-dod`).
 
@@ -117,6 +117,7 @@ Armory ведёт работу по шагам с проверяемыми ге�
 - задача рождается в `cold` двумя путями: `new --from-draft <key>` (из `drafts/tasks.jsonl`, в мету пишется `sourceDraft`) или `new <id>` из описания человека;
 - `warm <id>` поднимает задачу из `cold` или с паузы и печатает **бриф прогрева**: решения (`decisions.md`), последние handoffs, боль проб, статус слайсов, фичи по `scope` и дрейф их хешей, Canon и baseline DoD в зоне удара, строку `next:`;
 - дальше `propose` (DoD + `global` Canon; при DoD и `scope` задача становится `warm`) → `impact` → `slice` → `slice plan` → `ready` (`hot`);
+- если при сборке DoD или `slice plan` остаётся неоднозначность, модель сначала ищет ответ в коде, доке и Canon. Незакрытый вопрос пишется в `investigate --question` (`openQuestions` в `meta.json`). Пока есть `resolved: false`, `ready` не пускает в `hot`. Ответ человека — `investigate --answer`; закрытые уточнения попадают в `slices/<S>.md`. На ясной задаче шаг не обязателен;
 - пауза снимается только `warm`: на паузе FSM отбивает `run`, `diffuse`, `reject`, `archive`.
 
 **Повторное открытие (`reopen`):** принятая задача из архива не «греется» — её доработка всегда новая итерация. `reopen <id>` создаёт `<id>.r2` (`.r3`, …) в `cold` с `parentTask=<id>`: `scope` и фичи скопированы, принятые DoD родителя лежат в `blastRadius`, архив и `goals/<id>.md` не тронуты. Если поведение меняется, проба `Baseline` затеняется на диффузии (`--shadow`).

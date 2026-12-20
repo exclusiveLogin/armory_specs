@@ -48,7 +48,7 @@ L2 ведётся строго по трассе скилла `armory-init` (п�
 
 ![init: каркас, ландшафт, драфты по срезам, разбор](assets/init-landscape-drafts.svg)
 
-1. **`init` — каркас и сверка хешей.** Разошедшийся хеш не ошибка, а строка в очереди драфтов: дока → `drafts/features.jsonl`, код → `drafts/design.jsonl`.
+1. **`init` — каркас и сверка хешей.** Разошедшийся хеш не ошибка, а строка в очереди драфтов: дока → `drafts/features.jsonl`, код → `drafts/design.jsonl`. Вложенный пакет монорепозитория получает свой скоуп через `init --nested`; родительский Armory этот пакет в карту не берёт.
 2. **Ландшафт глазами модели.** `query`, `discover`, README/ADR/ТЗ; массовая выборка — свой codemode/regex в `.armory/tools/`.
 3. **Драфты по срезам.** Каждая находка — одна строка: `draft add --slice design|features|tasks --key <стабильный ключ> [--file ...] [--title ...]`.
 4. **Разбор.** `design` → `ground` / `graph link`; `features` → `feature add|link`; `tasks` → `new --from-draft` (задача в `cold`, драфт закрывается).
