@@ -266,7 +266,7 @@ FSM запрещает `warm` архивной задачи и `reopen` акти
 | 6 pain | `pain --task <id>` | только сбои → назад к коду |
 | 7 review 🔒 | `slice status --slice all --status review`, `handoff --to diffuser`, `session role --to diffuser` | `done` ставит вычитка, не dev |
 
-`armory-pain` разбирает сигнал: `probe_fail` (код или проба неверны), `probe_error` (проба сломана, exit не 0 и не 1), `conflict` (дельта спорит с Baseline → `armory-diffuse`, затенение). Шаги: pain 🔒 → rerun (`run`) → cascade (`verify --failures`) → signal.
+`armory-pain` разбирает сигнал: `probe_fail` (код или проба неверны), `probe_error` (проба сломана, exit не 0 и не 1), `conflict` (дельта спорит с Baseline → `armory-diffuse`, затенение). Шаги: pain 🔒 → rerun (`run`) → cascade (провалы из каскада приёмки проекта, если он есть; в стенде QNC — `tools/verify.mjs <runDir> --failures --task <id>`) → signal.
 
 Границы dev: в `strict` правка вне scope, до `ready` и правка `probes/` или `tests/` — `deny`; в `normal` смежные файлы — `warn` один раз.
 
