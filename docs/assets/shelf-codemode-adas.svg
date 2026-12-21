@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <linearGradient id="shBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="shGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="shA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="shA-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="shA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="shA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="560" rx="14" fill="url(#shBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="560" rx="14" fill="url(#shGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ПОЛКА · ЧТО ТРАССА САМА НЕ ДЁРГАЕТ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">codemode · ADAS · карта · досье · макро</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="170" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">RSI / CODEMODE</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">свой тулинг</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tool register →</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">.armory/rsi/</text>
+  <text x="42" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tool promote →</text>
+  <text x="42" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">codemode/registry</text>
+  <text x="42" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tool check</text>
+  <rect x="274" y="80" width="200" height="170" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="288" y="102" xml:space="preserve" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ADAS · evolve</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">самокалибровка</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">evolve: веса</text>
+  <text x="288" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">signals.json</text>
+  <text x="288" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">fix &lt;sha&gt;: miss</text>
+  <text x="288" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">после minOutcomes</text>
+  <text x="288" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">PASS/FAIL не трогает</text>
+  <rect x="520" y="80" width="200" height="170" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="534" y="102" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">КАРТА ГЛАЗАМИ</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">граф Триады</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">graph serve --open</text>
+  <text x="534" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">graph export</text>
+  <text x="534" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--mermaid|--obsidian</text>
+  <text x="534" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">query --grep|--file</text>
+  <rect x="766" y="80" width="200" height="170" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="780" y="102" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ДОСЬЕ · УРОВЕНЬ</text>
+  <text x="780" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">контекст блока</text>
+  <text x="780" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">dossier --task</text>
+  <text x="780" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">| --files</text>
+  <text x="780" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">level --signals</text>
+  <text x="780" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">a,b (словарь)</text>
+  <rect x="1012" y="80" width="200" height="170" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">УСЫНОВЛЕНИЕ</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">adopt</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">adopt --level 1|2|3</text>
+  <text x="1026" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">adopt decline</text>
+  <text x="1026" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--file --reason</text>
+  <text x="1026" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ declined.jsonl</text>
+  <text x="28" y="290" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">ПОЛУАВТОМАТ · срабатывает внутри других команд</text>
+  <rect x="28" y="300" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="322" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">PRUNE</text>
+  <text x="42" y="344" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">в конце пересборки</text>
+  <text x="42" y="362" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ручной: prune</text>
+  <text x="42" y="380" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--dry-run</text>
+  <rect x="274" y="300" width="200" height="110" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="288" y="322" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ДРЕЙФ</text>
+  <text x="288" y="344" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">в тике и warm</text>
+  <text x="288" y="362" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">«мутация цепочки</text>
+  <text x="288" y="380" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">фичи (не поломка)»</text>
+  <rect x="520" y="300" width="200" height="110" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="534" y="322" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">OVERRIDES</text>
+  <text x="534" y="344" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">в брифе под роль</text>
+  <text x="534" y="362" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">и скилл</text>
+  <text x="534" y="380" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">overrides_updated</text>
+  <rect x="766" y="300" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="780" y="322" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОПТИКА</text>
+  <text x="780" y="344" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">traversal.md</text>
+  <text x="780" y="362" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">фильтр карты</text>
+  <text x="780" y="380" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">и discover</text>
+  <rect x="1012" y="300" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="1026" y="322" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИНДЕКС</text>
+  <text x="1026" y="344" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">.armory/cache/index</text>
+  <text x="1026" y="362" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">дельта для archive</text>
+  <rect x="28" y="430" width="1184" height="114" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="456" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">МАКРОКОМАНДЫ И РУЧНЫЕ РЫЧАГИ</text>
+  <text x="48" y="480" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">armory task "&lt;описание&gt;"</tspan><tspan> — new + каркас propose + warm.   </tspan><tspan fill="#00f0ff" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">check</tspan><tspan> — пробы задачи, при падении — досье.   </tspan><tspan fill="#00f0ff" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">accept</tspan><tspan> — пробы с baseline → вычитка сделана? → archive.</tspan></text>
+  <text x="48" y="502" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">coherence --rehash-sources</tspan><tspan> — пересъём печати без сверки цепочки (риск).   </tspan><tspan fill="#3ddc84" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">coherence --align --task</tspan><tspan> — выровнять после проверки среза.</tspan></text>
+  <text x="48" y="524" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#a78bfa" font-weight="700">Граница: </tspan><tspan>ядро (ready, check, archive) armory-evolve.mjs не импортирует; codemode — прикладной тулинг, ядро гейтов агент не правит.</tspan></text>
+</svg>

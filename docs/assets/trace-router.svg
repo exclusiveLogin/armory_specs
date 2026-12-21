@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720">
+  <defs>
+    <linearGradient id="rtBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="rtGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="rtA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="rtA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="rtA-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="rtA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="rtA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="720" rx="14" fill="url(#rtBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="720" rx="14" fill="url(#rtGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">КТО КАКУЮ ТРАССУ ЗОВЁТ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">состояние → трасса → первая команда</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="470" y="66" width="300" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="484" y="88" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-coordinator</text>
+  <text x="484" y="110" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">board · строка next:</text>
+  <text x="484" y="134" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">состояние задачи и карты</text>
+  <text x="484" y="152" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ трасса и первая команда</text>
+  <text x="28" y="220" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">КАРТА · explorer · architect</text>
+  <rect x="28" y="232" width="380" height="62" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="254" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-init</text>
+  <text x="42" y="276" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">init → драфты → разбор</text>
+  <rect x="28" y="306" width="380" height="62" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="328" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-discover</text>
+  <text x="42" y="350" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover · 4 категории</text>
+  <rect x="28" y="380" width="380" height="62" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="402" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-ground</text>
+  <text x="42" y="424" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ground --investigate|--wild</text>
+  <rect x="28" y="454" width="380" height="62" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="476" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-canon-create · architect</text>
+  <text x="42" y="498" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">canon add · --lock-sessions</text>
+  <rect x="28" y="528" width="380" height="62" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="550" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-coherence</text>
+  <text x="42" y="572" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">coherence --phase · --align</text>
+  <text x="430" y="220" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">ЗАДАЧА · proposer · dev · diffuser</text>
+  <rect x="430" y="232" width="380" height="62" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="444" y="254" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-task-create</text>
+  <text x="444" y="276" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">new &lt;id&gt; | --from-draft</text>
+  <rect x="430" y="306" width="380" height="62" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="444" y="328" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-task-warm</text>
+  <text x="444" y="350" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">warm → … → ready · reopen</text>
+  <rect x="430" y="380" width="380" height="62" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="444" y="402" xml:space="preserve" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-dev</text>
+  <text x="444" y="424" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">slice status · run · review</text>
+  <rect x="430" y="454" width="380" height="62" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="444" y="476" xml:space="preserve" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-pain</text>
+  <text x="444" y="498" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">pain --task · run</text>
+  <rect x="430" y="528" width="380" height="62" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="444" y="550" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-diffuse</text>
+  <text x="444" y="572" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">diffuse → archive | reject</text>
+  <text x="832" y="220" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">СЕССИЯ · ПОЛКА</text>
+  <rect x="832" y="232" width="380" height="62" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="846" y="254" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-tick</text>
+  <text x="846" y="276" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">status · inbox · recovery</text>
+  <rect x="832" y="306" width="380" height="62" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="846" y="328" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-exit</text>
+  <text x="846" y="350" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">pause → session end</text>
+  <rect x="832" y="380" width="380" height="62" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="846" y="402" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">armory-rsi · полка</text>
+  <text x="846" y="424" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tool register|promote|check</text>
+  <rect x="832" y="454" width="380" height="62" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="846" y="476" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">evolve · fix · полка</text>
+  <text x="846" y="498" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ADAS, вне ядра</text>
+  <rect x="832" y="528" width="380" height="62" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="846" y="550" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">graph serve · dossier · level</text>
+  <text x="846" y="572" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">по запросу</text>
+  <path d="M 540 176 L 540 200 L 218 200 L 218 212" fill="none" stroke="#00f0ff" stroke-width="1.6" marker-end="url(#rtA-cyan)"/>
+  <line x1="620" y1="176" x2="620" y2="212" stroke="#ff8a00" stroke-width="1.8" marker-end="url(#rtA-orange)"/>
+  <path d="M 700 176 L 700 200 L 1022 200 L 1022 212" fill="none" stroke="#8b949e" stroke-width="1.6" marker-end="url(#rtA-gray)"/>
+  <line x1="620" y1="294" x2="620" y2="302" stroke="#ff8a00" stroke-width="1.4" marker-end="url(#rtA-orange)"/>
+  <line x1="620" y1="368" x2="620" y2="376" stroke="#a78bfa" stroke-width="1.4" marker-end="url(#rtA-purple)"/>
+  <line x1="620" y1="442" x2="620" y2="450" stroke="#a78bfa" stroke-width="1.4" marker-end="url(#rtA-purple)"/>
+  <line x1="620" y1="516" x2="620" y2="524" stroke="#f472b6" stroke-width="1.4" marker-end="url(#rtA-pink)"/>
+  <path d="M 810 540 L 818 540 L 818 392 L 810 392" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#rtA-pink)"/>
+  <rect x="794" y="458" width="48" height="18" rx="4" fill="#0b111b"/>
+  <text x="818" y="470" xml:space="preserve" text-anchor="middle" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">reject</text>
+  <rect x="28" y="604" width="1184" height="100" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="630" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">КАК ЧИТАТЬ</text>
+  <text x="48" y="654" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700">Сплошная рамка — </tspan><tspan>трасса основного пути, её шаги locked не снимаются оверрайдом.   </tspan><tspan fill="#8b949e" font-weight="700">Пунктир — </tspan><tspan>полка: трасса сама её не зовёт.</tspan></text>
+  <text x="48" y="676" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#ff8a00" font-weight="700">Шаг 0 любой трассы — </tspan><tspan>trace show &lt;skill&gt;: правила команды (оверрайды) поверх встроенных шагов.</tspan></text>
+  <text x="48" y="698" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700">Общий шаг — </tspan><tspan>пересказать блокировку пятью частями; молча обходить нельзя.</tspan></text>
+</svg>

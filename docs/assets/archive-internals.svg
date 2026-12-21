@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600">
+  <defs>
+    <linearGradient id="arBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="arGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="arA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="arA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="arA-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="arA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="arA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="arA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="600" rx="14" fill="url(#arBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="600" rx="14" fill="url(#arGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ARCHIVE ИЗНУТРИ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">гейты → четыре шага → печать, prune, сессии, журнал</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <text x="28" y="70" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">ГЕЙТЫ</text>
+  <rect x="28" y="80" width="200" height="96" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">TAMPER</text>
+  <text x="42" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">нет открытой цели</text>
+  <rect x="274" y="80" width="200" height="96" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">FSM</text>
+  <text x="288" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">фаза diffuse</text>
+  <text x="288" y="142" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">не на паузе</text>
+  <rect x="520" y="80" width="200" height="96" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">БОЛЬ</text>
+  <text x="534" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">failed = 0</text>
+  <text x="534" y="142" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">отчёт не stale</text>
+  <rect x="766" y="80" width="200" height="96" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="780" y="102" xml:space="preserve" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЛАЙСЫ</text>
+  <text x="780" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">&gt; 0 слайсов</text>
+  <text x="780" y="142" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">все в done</text>
+  <rect x="1012" y="80" width="200" height="96" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">DoD</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">все verified</text>
+  <line x1="228" y1="128" x2="270" y2="128" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#arA-cyan)"/>
+  <line x1="474" y1="128" x2="516" y2="128" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#arA-cyan)"/>
+  <line x1="720" y1="128" x2="762" y2="128" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#arA-cyan)"/>
+  <line x1="966" y1="128" x2="1008" y2="128" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#arA-cyan)"/>
+  <text x="28" y="210" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">ЧЕТЫРЕ ШАГА</text>
+  <rect x="28" y="220" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="42" y="242" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · ЗАТЕНЁННЫЕ</text>
+  <text x="42" y="264" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">пробы из</text>
+  <text x="42" y="282" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">shadowedReport</text>
+  <text x="42" y="300" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ history/</text>
+  <rect x="274" y="220" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="288" y="242" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · BASELINE</text>
+  <text x="288" y="264" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">DoD и пробы</text>
+  <text x="288" y="282" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ baseline/</text>
+  <rect x="520" y="220" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="534" y="242" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · ИТОГ</text>
+  <text x="534" y="264" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">HLD задачи</text>
+  <text x="534" y="282" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ goals/&lt;id&gt;.md</text>
+  <rect x="766" y="220" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="780" y="242" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · ПАПКА</text>
+  <text x="780" y="264" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tasks/&lt;id&gt;/</text>
+  <text x="780" y="282" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ tasks/archive/</text>
+  <line x1="228" y1="275" x2="270" y2="275" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arA-gray)"/>
+  <line x1="474" y1="275" x2="516" y2="275" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arA-gray)"/>
+  <line x1="720" y1="275" x2="762" y2="275" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arA-gray)"/>
+  <rect x="1012" y="212" width="200" height="126" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="1026" y="234" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">МАКРО · accept</text>
+  <text x="1026" y="256" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">пробы + baseline</text>
+  <text x="1026" y="274" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">вычитка сделана?</text>
+  <text x="1026" y="292" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ archive</text>
+  <text x="1026" y="310" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">acceptCursor: шаг</text>
+  <text x="1026" y="328" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">не повторяется</text>
+  <path d="M 1112 176 L 1112 196 L 128 196 L 128 216" fill="none" stroke="#3ddc84" stroke-width="1.6" marker-end="url(#arA-green)"/>
+  <text x="28" y="364" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">ПОСЛЕ</text>
+  <rect x="28" y="374" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="396" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ИНДЕКС · ПЕЧАТЬ</text>
+  <text x="42" y="418" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">дельта от indexedAt</text>
+  <text x="42" y="436" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">rehash только</text>
+  <text x="42" y="454" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">файлов задачи</text>
+  <rect x="274" y="374" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="396" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ФИЧА</text>
+  <text x="288" y="418" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">к фиче — дельта</text>
+  <text x="288" y="436" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">задачи, не весь</text>
+  <text x="288" y="454" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">scope</text>
+  <rect x="520" y="374" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="534" y="396" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ГРАФ · PRUNE</text>
+  <text x="534" y="418" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">rebuildGraph</text>
+  <text x="534" y="436" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">след →</text>
+  <text x="534" y="454" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">history/prune.jsonl</text>
+  <rect x="766" y="374" width="200" height="110" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="780" y="396" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЕССИИ</text>
+  <text x="780" y="418" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">все на задаче →</text>
+  <text x="780" y="436" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">coordinator</text>
+  <text x="780" y="454" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">сообщение на шине</text>
+  <rect x="1012" y="374" width="200" height="110" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="1026" y="396" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЖУРНАЛ</text>
+  <text x="1026" y="418" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">armory.phase</text>
+  <text x="1026" y="436" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">signals · outcomes</text>
+  <text x="1026" y="454" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">(для ADAS)</text>
+  <line x1="866" y1="330" x2="128" y2="370" stroke="#8b949e" stroke-width="1.8" marker-end="url(#arA-gray)"/>
+  <line x1="228" y1="429" x2="270" y2="429" stroke="#8b949e" stroke-width="1.2" marker-end="url(#arA-gray)"/>
+  <line x1="474" y1="429" x2="516" y2="429" stroke="#8b949e" stroke-width="1.2" marker-end="url(#arA-gray)"/>
+  <line x1="720" y1="429" x2="762" y2="429" stroke="#8b949e" stroke-width="1.2" marker-end="url(#arA-gray)"/>
+  <line x1="966" y1="429" x2="1008" y2="429" stroke="#8b949e" stroke-width="1.2" marker-end="url(#arA-gray)"/>
+  <rect x="28" y="504" width="1184" height="80" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="530" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ПОСЛЕ ARCHIVE ЗАДАЧА ЗАКРЫТА</text>
+  <text x="48" y="554" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#8b949e" font-weight="700">warm её не поднимет. </tspan><tspan>Доработка — только reopen (&lt;id&gt;.rN). drop отменяет: задача уезжает в archive с dropped, сессии снимаются так же.</tspan></text>
+  <text x="48" y="576" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700">Улики: </tspan><tspan>goals/&lt;id&gt;.md — то, что прочтёт следующая итерация и бриф прогрева дочерней задачи.</tspan></text>
+</svg>

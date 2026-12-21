@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 720" width="1240" height="720">
+  <defs>
+    <linearGradient id="twBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="twGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="twA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="twA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="twA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="twA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="twA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="720" rx="14" fill="url(#twBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="720" rx="14" fill="url(#twGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ТРАССА · armory-task-warm</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">cold | пауза → warm → hot · reopen → &lt;id&gt;.rN</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0 · ПРАВИЛА</text>
+  <rect x="170" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="193" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">overrides</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trace show</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-task-warm</text>
+  <text x="42" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--task &lt;id&gt;</text>
+  <rect x="274" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · WARM</text>
+  <rect x="416" y="90" width="46" height="16" rx="8" fill="none" stroke="#ff8a00" stroke-opacity="0.8"/>
+  <text x="439" y="102" xml:space="preserve" text-anchor="middle" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">бриф прогрева</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">warm &lt;id&gt;</text>
+  <text x="288" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чистое дерево · FSM</text>
+  <text x="288" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">пауза снята</text>
+  <text x="288" y="216" xml:space="preserve" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">→ &lt;armory kind=warm&gt;</text>
+  <rect x="520" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ДРЕЙФ</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">coherence</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--task &lt;id&gt;</text>
+  <text x="534" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--phase warm</text>
+  <text x="534" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">пересказать мутации</text>
+  <text x="534" y="216" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ не ронять прогрев</text>
+  <rect x="766" y="80" width="200" height="150" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="780" y="102" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2.1 · ПУСТОТЫ</text>
+  <text x="780" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">investigate</text>
+  <text x="780" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--source --finding</text>
+  <text x="780" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--question "Q1|…"</text>
+  <text x="780" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">HITL → --answer</text>
+  <text x="780" y="216" xml:space="preserve" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">→ decisions.md · meta</text>
+  <rect x="1012" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · КОНТРАКТ</text>
+  <rect x="1154" y="90" width="46" height="16" rx="8" fill="none" stroke="#ff8a00" stroke-opacity="0.8"/>
+  <text x="1177" y="102" xml:space="preserve" text-anchor="middle" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">propose</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--scope &lt;glob&gt;</text>
+  <text x="1026" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--dod "ID|F|…|probe"</text>
+  <text x="1026" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">DoD + scope → warm</text>
+  <text x="1026" y="216" xml:space="preserve" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">→ dod.json</text>
+  <rect x="1012" y="260" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="1026" y="282" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · УДАР</text>
+  <rect x="1154" y="270" width="46" height="16" rx="8" fill="none" stroke="#ff8a00" stroke-opacity="0.8"/>
+  <text x="1177" y="282" xml:space="preserve" text-anchor="middle" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="1026" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">impact</text>
+  <text x="1026" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Canon · Baseline</text>
+  <text x="1026" y="346" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чужие задачи</text>
+  <text x="1026" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чужая фича → HITL</text>
+  <text x="1026" y="396" xml:space="preserve" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">→ blastRadius</text>
+  <rect x="766" y="260" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="780" y="282" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">5 · НАРЕЗКА</text>
+  <text x="780" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">slice</text>
+  <text x="780" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">S1|…|scope|DOD</text>
+  <text x="780" y="346" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">|parallel|seq</text>
+  <text x="780" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">dependsOn</text>
+  <rect x="520" y="260" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="534" y="282" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">6 · ПЛАН</text>
+  <text x="534" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">slice plan</text>
+  <text x="534" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--goal --anchor</text>
+  <text x="534" y="346" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--contract</text>
+  <text x="534" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--step "f|что|проверка"</text>
+  <text x="534" y="396" xml:space="preserve" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">→ slices/&lt;S&gt;.md</text>
+  <rect x="274" y="260" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="288" y="282" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">7 · ПРОБЫ</text>
+  <text x="288" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">probes</text>
+  <text x="288" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tasks/&lt;id&gt;/probes/</text>
+  <text x="288" y="346" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">*.mjs</text>
+  <text x="288" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">exit 0 = PASS</text>
+  <rect x="28" y="260" width="200" height="150" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="42" y="282" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">8 · ВОРОТА</text>
+  <rect x="170" y="270" width="46" height="16" rx="8" fill="none" stroke="#3ddc84" stroke-opacity="0.8"/>
+  <text x="193" y="282" xml:space="preserve" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">ready</text>
+  <text x="42" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">гейт ready</text>
+  <text x="42" y="346" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">(см. рисунок)</text>
+  <text x="42" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">readyAt = HEAD</text>
+  <text x="42" y="396" xml:space="preserve" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">→ hot · armory-dev</text>
+  <line x1="228" y1="155" x2="270" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="474" y1="155" x2="516" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="720" y1="155" x2="762" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="966" y1="155" x2="1008" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="1112" y1="230" x2="1112" y2="256" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="1012" y1="335" x2="970" y2="335" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="766" y1="335" x2="724" y2="335" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="520" y1="335" x2="478" y2="335" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <line x1="274" y1="335" x2="232" y2="335" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#twA-cyan)"/>
+  <text x="28" y="450" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">REOPEN · задача в архиве, нужна доработка</text>
+  <rect x="28" y="460" width="200" height="150" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="42" y="482" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">R1 · REOPEN</text>
+  <rect x="170" y="470" width="46" height="16" rx="8" fill="none" stroke="#8b949e" stroke-opacity="0.8"/>
+  <text x="193" y="482" xml:space="preserve" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="504" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">новая итерация</text>
+  <text x="42" y="528" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">reopen &lt;id&gt;</text>
+  <text x="42" y="546" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--reason "…"</text>
+  <text x="42" y="564" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--scope a,b заменяет</text>
+  <text x="42" y="596" xml:space="preserve" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ &lt;id&gt;.rN · cold</text>
+  <rect x="274" y="460" width="200" height="150" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="288" y="482" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">R2 · ИТЕРАЦИЯ</text>
+  <text x="288" y="504" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">parentTask</text>
+  <text x="288" y="528" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">фичи родителя</text>
+  <text x="288" y="546" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">принятые DoD →</text>
+  <text x="288" y="564" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">blastRadius</text>
+  <text x="288" y="582" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">архив не тронут</text>
+  <rect x="520" y="460" width="200" height="150" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="534" y="482" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">R3 · ЦЕЛЬ</text>
+  <text x="534" y="504" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">goals/&lt;id&gt;.md</text>
+  <text x="534" y="528" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">читать итог</text>
+  <text x="534" y="546" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">родителя</text>
+  <text x="534" y="564" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ шаг 3 прогрева</text>
+  <text x="534" y="596" xml:space="preserve" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">baseline затеняется --shadow</text>
+  <line x1="228" y1="535" x2="270" y2="535" stroke="#8b949e" stroke-width="1.8" marker-end="url(#twA-gray)"/>
+  <line x1="474" y1="535" x2="516" y2="535" stroke="#8b949e" stroke-width="1.8" marker-end="url(#twA-gray)"/>
+  <rect x="766" y="460" width="446" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="780" y="482" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">БРИФ ПРОГРЕВА · одним блоком</text>
+  <text x="780" y="504" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">phase · readiness · scope · фичи · parent</text>
+  <text x="780" y="522" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">decisions: хвост · handoffs: последние 3</text>
+  <text x="780" y="540" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">pain: failed / stale · слайсы: plan | NO_PLAN</text>
+  <text x="780" y="558" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">open_questions · triad: фичи и дрейф хешей</text>
+  <text x="780" y="576" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">impact: Canon и baseline DoD · next: ход</text>
+  <rect x="28" y="626" width="1184" height="78" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="652" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ПРАВИЛА ПРОГРЕВА</text>
+  <text x="48" y="676" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#ff8a00" font-weight="700">Не копировать фразу пользователя: </tspan><tspan>DoD — проверяемый контракт. План dev — в slice plan, не в стороннем plan.md.</tspan></text>
+  <text x="48" y="698" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#3ddc84" font-weight="700">FSM: </tspan><tspan>warm архивной задачи и reopen активной запрещены; пауза снимается только warm (или пакетным propose --ready).</tspan></text>
+</svg>

@@ -222,6 +222,7 @@ Armory направляет внимание модели, а не перепр�
 | [docs/DEBT.md](docs/DEBT.md) | Дрейф документации и кода (`spec drift`: `docs ≷ code`) и `undocumented` при инициализации |
 | [docs/CANON-AND-MATRIX.md](docs/CANON-AND-MATRIX.md) | `Canon` (нисходящая мутация архитектором), адаптивный слой, матрица сред (`local` / `Docker` / `CI`) |
 | [docs/WORKFLOW.md](docs/WORKFLOW.md) | Полный цикл производства (трассы скиллов), init и драфты по срезам, `cold → warm → hot`, `warm` и `reopen`, оверлей задачи, FSM переходов, диффузия и `Baseline` |
+| [docs/TRACES.md](docs/TRACES.md) | Устройство от начала до конца: три слоя, хуки за ход, маршрутизатор, все 16 трасс по шагам, гейт `ready`, `archive` изнутри, канал решения человека (HITL), полка `codemode` / ADAS |
 | [docs/SCOPES.md](docs/SCOPES.md) | Как завести вложенный скоуп, посмотреть границы и поменять `config.json`, оптику, доску и шину |
 | [docs/SKILLS.md](docs/SKILLS.md) | Пакет скиллов, трасса как регламент скилла, индекс «состояние → трасса», JIT-сетка и тикер-хуки |
 | [docs/OVERRIDES.md](docs/OVERRIDES.md) | Правила команды: каскад оверрайдов, merge со встроенными трассами, `locked`-шаги, `traversal.md` (оптика), шаблоны в `templates/overrides/` |

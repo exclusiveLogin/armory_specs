@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 546" width="1240" height="546">
+  <defs>
+    <linearGradient id="caBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="caGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="caA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="caA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="caA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="caA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="caA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="546" rx="14" fill="url(#caBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="546" rx="14" fill="url(#caGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ТРАССЫ · armory-architect · armory-canon-create</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">правка Canon, оверрайдов и закрытие tamper</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="164" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0 · ПРАВИЛА</text>
+  <rect x="170" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="193" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">overrides</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trace show</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-architect</text>
+  <rect x="274" y="80" width="200" height="164" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · СЕССИИ</text>
+  <rect x="416" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="439" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">session list</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чужие busy? → ждать</text>
+  <text x="288" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">или --lock-sessions</text>
+  <text x="288" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">(чужие → blocked)</text>
+  <text x="288" y="230" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ замок architect</text>
+  <rect x="520" y="80" width="200" height="164" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · РОЛЬ</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">session role</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--to architect</text>
+  <text x="534" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">молчащие &gt; 30 мин</text>
+  <text x="534" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">замок не держат</text>
+  <text x="534" y="230" xml:space="preserve" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">→ architect</text>
+  <rect x="766" y="80" width="200" height="164" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="780" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · СПИСОК</text>
+  <text x="780" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">canon list</text>
+  <text x="780" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">правила и scope</text>
+  <text x="780" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">domain · global</text>
+  <rect x="1012" y="80" width="200" height="164" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · ПРАВКА</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">canon add / edit</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--id --scope --doc</text>
+  <text x="1026" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--domain · --shard</text>
+  <text x="1026" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">canon/ → rootHash</text>
+  <text x="1026" y="230" xml:space="preserve" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">→ rules.json</text>
+  <rect x="1012" y="270" width="200" height="164" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="1026" y="292" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">5 · ПРОВЕРКА</text>
+  <rect x="1154" y="280" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="1177" y="292" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="1026" y="314" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">verify</text>
+  <text x="1026" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">graph init</text>
+  <text x="1026" y="356" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">coherence</text>
+  <text x="1026" y="420" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ карта сошлась</text>
+  <rect x="766" y="270" width="200" height="164" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="780" y="292" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">6 · ВОЗВРАТ</text>
+  <text x="780" y="314" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">return</text>
+  <text x="780" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">session role --to</text>
+  <text x="780" y="356" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">coordinator</text>
+  <text x="780" y="374" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--unlock-sessions</text>
+  <text x="780" y="420" xml:space="preserve" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">→ чужие снова busy</text>
+  <line x1="228" y1="162" x2="270" y2="162" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <line x1="474" y1="162" x2="516" y2="162" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <line x1="720" y1="162" x2="762" y2="162" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <line x1="966" y1="162" x2="1008" y2="162" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <line x1="1112" y1="244" x2="1112" y2="266" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <line x1="1012" y1="352" x2="970" y2="352" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#caA-cyan)"/>
+  <rect x="520" y="270" width="200" height="164" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="534" y="292" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">TAMPER</text>
+  <text x="534" y="314" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">process done</text>
+  <text x="534" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">правка набора не из</text>
+  <text x="534" y="356" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">architect → цель</text>
+  <text x="534" y="374" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ready/archive стоят</text>
+  <text x="534" y="392" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">done &lt;uuid&gt; --resolution</text>
+  <text x="534" y="420" xml:space="preserve" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">accepted|reverted|rejected</text>
+  <rect x="274" y="270" width="200" height="164" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="288" y="292" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОВЕРРАЙДЫ</text>
+  <text x="288" y="314" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">правила команды</text>
+  <text x="288" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">workflow.md</text>
+  <text x="288" y="356" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">roles/ · traces/</text>
+  <text x="288" y="374" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">traversal.md</text>
+  <text x="288" y="392" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trace check</text>
+  <text x="288" y="420" xml:space="preserve" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">locked не заменить</text>
+  <rect x="28" y="270" width="200" height="164" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="42" y="292" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">canon-create</text>
+  <text x="42" y="314" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">короткий путь</text>
+  <text x="42" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">role (locked)</text>
+  <text x="42" y="356" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ scope → add</text>
+  <text x="42" y="374" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ verify (locked)</text>
+  <rect x="28" y="456" width="1184" height="74" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="482" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">CANON — FAIL-CLOSED</text>
+  <text x="48" y="506" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#facc15" font-weight="700">Только architect </tspan><tspan>и только без чужих busy-сессий: правка, shell-запись и удаление предка Canon из других ролей — deny.</tspan></text>
+  <text x="48" y="528" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700">Защищённые наборы </tspan><tspan>(движок, скиллы, хуки, конфиг, overrides): правка не из architect → цель tamper в process/, снимается process done.</tspan></text>
+</svg>
