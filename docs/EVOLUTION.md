@@ -340,7 +340,7 @@ process.exit(0);
 | `zombie` | кандидат мёртвого кода | человек | ничего |
 | `doc-drift` | расхождение документа и кода | `architect` или `dev` | ничего |
 
-- **Подхват:** роль на старте трассы читает открытые цели своего `role` и предлагает заняться ими. Явно — `armory process take <uuid>`; закрытие — `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`.
+- **Подхват:** роль на старте трассы читает открытые цели своего `role` и предлагает заняться ими. Закрытие — `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`.
 - **Права:** закрыть цель может только её роль; закрытие пишется в журнал.
 
 ## 11. Порог входа и скорость

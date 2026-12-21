@@ -263,9 +263,9 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 Процессная цель — задача про процесс Armory, а не про продукт. В Триаду продукта не входит и `DoD` сама не даёт. Каталог коммитится: цель может взять другой человек или модель в команде.
 
 - **Почему не `armory_spec/goals/`:** там HLD-итоги архивных задач, и политика обрабатывает этот каталог особо. Два смысла и две политики в одном каталоге — источник ошибок.
-- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `claimed` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence`, `createdAt`, `claimedBy`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
+- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence`, `createdAt`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
 - **Виды:** `tamper`, `miss`, `adas-draft`, `strength-rule`, `zombie`, `doc-drift`. Таблица «откуда, кто исполняет, что блокирует» — [EVOLUTION.md](EVOLUTION.md), раздел 10.1. Блокирует продуктовую задачу только `tamper`.
-- **Команды:** `armory process take <uuid>`; `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`. Закрыть цель может только её роль; закрытие пишется в журнал.
+- **Команда:** `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`. Закрыть цель может только её роль; закрытие пишется в журнал. Закрепления цели за сессией нет: цель принадлежит роли.
 
 ### 9.7. Профили и защита
 
