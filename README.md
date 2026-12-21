@@ -321,3 +321,4 @@ Armory направляет внимание модели, а не перепр�
 | [docs/GUARANTEES.md](docs/GUARANTEES.md) | Контракт гарантий: что ловится, модель противника, цена по контурам, телеметрия, сценарии приёмки ядра |
 | [docs/COMPARISON.md](docs/COMPARISON.md) | Сравнение с OpenSpec, Spec Kit, BMAD и Golden Master |
 | [docs/PROMPTS.md](docs/PROMPTS.md) | Слоты промптов `.armory/prompts/` |
+| [docs/adr/0001-ekstrakciya-v-npm-paket.md](docs/adr/0001-ekstrakciya-v-npm-paket.md) | Решение об экстракции в npm-пакет: гибридная поставка, слои до `init`, разрез схемы |
