@@ -108,3 +108,30 @@ armory inbox --role dev
 - открытый вопрос `investigate` не пускает в `hot`, пока нет ответа;
 - правка `armory_spec/canon/**` разрешена только роли `architect`;
 - без активной сессии воркфлоу Armory выключен: `armory status`.
+
+## 8. Сессии
+
+Сессия — это клиент Armory в одном скоупе: файл `.armory/sessions/<id>.json` с ролью, задачей, профилем и статусом. Харнесс (IDE, CLI-агент, терминал) только приносит id. Воркфлоу действует, пока файл сессии есть.
+
+**Откуда берётся id.** Хук берёт id из payload события (`session_id`, затем `conversation_id`). CLI и хук без payload идут по цепочке: `--session <id>` → `ARMORY_SESSION_ID` → id терминала оркестратора → id чата харнесса → `default`. Если харнесс отдаёт один и тот же id и в payload хука, и в env терминала, CLI видит сессию хука без `--session`. Субагент со своим id ведёт свою сессию. Клиент без id попадает в общую `default`.
+
+**Жизненный цикл:**
+
+```bash
+armory session start --role coordinator --profile strict   # или триггер в чате
+armory session role --to dev --task T1                       # смена роли
+armory session stop                                          # stopped: гейты те же, что у busy
+armory session resume                                        # снова busy
+armory session end                                           # файл сессии удалён, Armory выключен
+```
+
+- `busy` — идёт работа; `stopped` — штатная остановка, права не шире, чем у `busy`.
+- `blocked` — стоп-кран сверху: `msg --block`, `session block --target <id>`, вход в `architect` с `--lock-sessions`. Заблокированная сессия не снимает блок сама: `unblock`, `block` и `resume --force` ей отвечают отказом. Снимает другая сессия или человек: `session unblock --target <id>` или `--all`.
+- Выход ничего не пишет в скоуп: `session end` не ставит каркас `armory_spec/`.
+
+**Несколько сессий в одном скоупе:**
+
+- `architect` и правка Canon ждут, пока чужие `busy`-сессии не остановятся или не будут заблокированы.
+- `msg --target <id>` видит только адресат; `msg --to <роль>` — все сессии этой роли.
+- `archive` и `drop` снимают задачу со всех сессий, которые на ней стоят. Чужая сессия получает сообщение с причиной и становится `coordinator`.
+- Сессия живёт в своём скоупе: сессия родителя не действует в дочернем, у дочернего свои сессии и свой `config.json`.
