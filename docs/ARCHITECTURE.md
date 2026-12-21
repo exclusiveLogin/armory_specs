@@ -8,9 +8,9 @@ Armory строит единую модель проекта из двух ур�
 2. **Триада под `Canon` (один общий граф в трёх проекциях):**
    - **Код и дизайн** — структура модулей и исходные файлы (система → контейнеры → модули → код, уровни C4);
    - **Таски** — единицы работы (`parent → child`, связи с файлами и задачами);
-   - **Фичи с `DoD`** — сценарии продукта, критерии готовности (`ID-DoD`) и привязанные к ним `Probes` / `Tests`.
+   - **Фичи с `DoD`** — сценарии продукта, критерии готовности (`ID-DoD`) и привязанные к ним `Probes` / `Tests`. Схема критерия — `DoDCriterion` в `schema/baseline.mjs` ([ADR 0001](adr/0001-ekstrakciya-v-npm-paket.md)).
 
-Связи между узлами графа двусторонние: от `Canon` к коду через `scope`, от любого файла кода вверх к затронутым пунктам `Canon` (`read-only`), между кодом и задачами, задачами и фичами/`DoD`, `DoD` и кодом через `Probes`/`Tests`. Подробно — [TRIAD-GRAPH.md](TRIAD-GRAPH.md), визуальные схемы — [canon-above-triad-slide.svg](assets/canon-above-triad-slide.svg) и [uncovered-to-baseline-slide.svg](assets/uncovered-to-baseline-slide.svg).
+Связи между узлами графа двусторонние: от `Canon` к коду через `scope`, от любого файла кода вверх к затронутым пунктам `Canon` (`read-only`), между кодом и задачами, задачами и фичами/`DoD`, `DoD` и кодом через `Probes`/`Tests`. Кодовый якорь узла — схема `CodeAnchorRef` в `schema/graph.mjs`. Подробно — [TRIAD-GRAPH.md](TRIAD-GRAPH.md), визуальные схемы — [canon-above-triad-slide.svg](assets/canon-above-triad-slide.svg) и [uncovered-to-baseline-slide.svg](assets/uncovered-to-baseline-slide.svg).
 
 ### Контуры и ключевые определения (`Baseline` и `Orphan`)
 
@@ -70,7 +70,6 @@ Armory не изменяет раскладку репозитория (`src/`, 
 ```text
 armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 ├── config.json                # Проектный конфиг: defaultProfile, defaultGates, override (блок переключений), slamDefault
-├── roles.json                 # Role Merge: слияние проектных ролей в роли Armory + externalRoles + fallbackWorkflow
 ├── canon/rules.json           # CANON-* (glob scope и scope: "global"), правит только architect
 ├── features/<F-ID>.json       # Merkle-файлы усыновлённых фич (canonRefs, dodIds, codeRefs[].fileHash, hash)
 ├── graph/
@@ -99,6 +98,8 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 └── tick/events.jsonl          # Машинный след тиков и контрольных точек перед компактизацией
 ```
 
+**Role Merge.** Целевой контракт — директория `roles`: индекс `roles.json` по схеме `RoleIndex` и отдельный JSON на роль по схеме `RoleEntry` ([ADR 0001](adr/0001-ekstrakciya-v-npm-paket.md)). `RoleIndex` держит только глобальные поля: `schemaVersion`, `updatedAt`, `workflowOwner`, `fallbackWorkflow`, `forcePromptSwitch`, `sourceDocs`, `externalRoles`, `hash`. `RoleEntry` держит `role`, `absorbedProjectRoles`, `workflowFocus`, `injectedRules`. Родительский путь директории и имена JSON-файлов ролей ADR не задаёт. Текущий полигон пока хранит Role Merge в одном `armory_spec/roles.json`.
+
 **Универсальное ядро vs проектный адаптер.** Переносимое ядро Armory (`armory_spec/` + `.armory/` + CLI/тикер-хук) знает только **универсальный контракт пробы** (`exit 0` = `PASS`, `exit 1` + строка/JSON боли = `FAIL`, любой другой код = `probe_error` — сломана сама проба; [EVOLUTION.md](EVOLUTION.md), раздел 6.4) и само находит ближайший `armory_spec/` или `.armory/` вверх от рабочей директории или целевого файла. Интеграции под конкретный репозиторий (например, трансляция событий в локальный журнал стенда или экспорт в `OpenSpec`) живут в тонком опциональном адаптере и не требуются ядру.
 
 **Вложенный `armory scope`.** Каждая папка с `armory_spec/` или `.armory/` — самостоятельный скоуп, как ближайший `package.json` или `tsconfig.json`. Скоуп владеет только своим поддеревом. Приоритет корня: `--dir` → `ARMORY_SCOPE` → `ARMORY_ROOT` → обход вверх. Хук правки берёт скоуп от `file_path`; `prompt-submit` без файла остаётся на корне cwd / `workspace_roots[0]`. Родитель автоматически исключает дочерние скоупы из карты, документов, отпечатка и `cleanCheck`; явный `include` в `traversal.md` сильнее. Границы печатает `armory scope`. Новый вложенный скоуп создаёт `init --nested`. Git-команды скоупа идут относительно его корня (`--show-prefix`, `--relative`, `-- .`).
@@ -110,7 +111,7 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 ### 5.1. Метаданные (`meta.json`)
 Определяют параметры активного среза и правила диффузии:
 - идентификатор дельты, текущая фаза (`propose` / `implement` / `Baseline`), статус (`cold | warm | hot`), опциональный флаг паузы и затронутые модули;
-- `resolutionMode`: `strict` (остановка и эскалация спорного остатка в `HITL`) или `relaxed` (разрешение в адаптивном слое с явным предупреждением в отчёте);
+- `resolutionMode`: `strict` (остановка и эскалация спорного остатка в `HITL`) или `relaxed` (разрешение в адаптивном слое с явным предупреждением в отчёте); схемы `HitlDecision` и `HitlAsk` живут в `schema/shared.mjs`;
 - зафиксированный `Blast Radius`, список затронутых пунктов `Canon` и подтверждения `HITL`.
 
 ### 5.2. Проверки (`contracts/`)
@@ -176,7 +177,7 @@ armory_spec/                   # ШАРИМЫЙ В GIT СЛОЙ ПРОЕКТА
 |---|---|---|
 | `canon` | `armory_spec/canon/**` | Медленный предиктор продукта: правка без `architect` меняет смысл приёмки |
 | `rules` | `armory_spec/overrides/**`, `armory_spec/tasks/*/overrides/**`, `armory_spec/config.json`, `armory_spec/process/**`, `armory_spec/codemode/**` | Правила процесса: профиль, `cleanCheck.ignore`, оверрайды трасс, процессные цели, шаримые предикторы |
-| `engine` | `tools/armory*.mjs`, `tools/armory-viz/**`, `schema/armory.mjs`, `ARMORY.md`, скиллы `armory-*` | Ядро и регламенты: правка меняет сам механизм проверки |
+| `engine` | `tools/armory*.mjs`, `tools/armory-viz/**`, `schema/`, `ARMORY.md`, скиллы `armory-*` | Ядро и регламенты: правка меняет сам механизм проверки. Публичный вход схем — barrel `schema/armory.mjs` |
 | `hooks` | `.cursor/hooks.json`, `.claude/settings.json` | Иначе агент просто снимет хук |
 
 **Почему `codemode/` в `rules`.** Шаримые предикторы направляют внимание всей команды. Промоут предиктора в `armory_spec/codemode/` проходит через `architect` ([ADAS.md](ADAS.md), раздел 10).

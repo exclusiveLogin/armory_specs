@@ -14,7 +14,7 @@ Armory делит усыновление на **три строгих уровн
 
 | Уровень | Что вычитывается | Во что превращается в `armory_spec/` | Команда |
 |---|---|---|---|
-| **L1 — Канон, HLD и роли** | `AGENTS.md`, ТЗ/HLD, правила проекта, проектные роли | `canon/rules.json` + `canon/<domain>/*.md` + `roles.json` (`Role Merge`) | `armory roles merge` / `adopt --level 1` |
+| **L1 — Канон, HLD и роли** | `AGENTS.md`, ТЗ/HLD, правила проекта, проектные роли | `canon/rules.json` + `canon/<domain>/*.md` + директория `roles` (`Role Merge`) | `armory roles merge` / `adopt --level 1` |
 | **L2 — Код, `Features + DoD` и хеши** | Исходники, тесты, спецификации фич | `features/<F-ID>.json` (Merkle) + `graph/edges.jsonl` + `graph/sources.jsonl` (SHA-256, индекс `sources.json`) | `armory feature add\|link` / `adopt --level 2 --rehash` |
 | **L3 — Мета и история** | Журналы (`.factory/`), `meta.json`, чаты, доски, отчёты | `history/adopted-runs.jsonl` + рёбра `adopted_from` (с учётом изоляции) | `armory adopt --level 3` |
 
@@ -26,15 +26,15 @@ Armory делит усыновление на **три строгих уровн
 
 Если в проекте уже описана ролевая команда (например, `lead`, `analyst`, `developer`, `designer`, `tester` + внешние `auditor` / `judge`), есть два пути:
 - ❌ **Отдать `dev` старому воркфлоу проекта:** ломается дисциплина Armory (`propose → slice brief → run/pain → two-tact diffuse → archive`), теряются гейты и `failures.json`;
-- ✅ **`Role Merge` с принудительным переключателем воркфлоу (`armory_spec/roles.json`):** при знакомстве Armory вычитывает проектные роли, **вливает недостающие доменные ограничения внутрь собственных ролей Armory**, а внешние роли приёмки/суда оставляет нетронутыми.
+- ✅ **`Role Merge` с принудительным переключателем воркфлоу (директория `roles`):** при знакомстве Armory вычитывает проектные роли, **вливает недостающие доменные ограничения внутрь собственных ролей Armory**, а внешние роли приёмки/суда оставляет нетронутыми.
 
 ### Механика переключения (принудительно через промпт/хук)
 
-1. При `armory roles merge` формируется `armory_spec/roles.json`:
-   - `workflowOwner: "armory"` и `fallbackWorkflow: "project"` (`forcePromptSwitch: true`);
+1. При `armory roles merge` формируется директория `roles` ([ADR 0001](adr/0001-ekstrakciya-v-npm-paket.md)). Родительский путь директории и имена JSON-файлов ролей ADR не задаёт. Текущий полигон пока хранит Role Merge в одном `armory_spec/roles.json`.
+   - индекс `roles.json` по схеме `RoleIndex`: `schemaVersion`, `updatedAt`, `workflowOwner: "armory"`, `fallbackWorkflow: "project"`, `forcePromptSwitch`, `sourceDocs`, `externalRoles`, `hash`;
    - `sourceDocs`: пути и SHA-256 хеши проектных документов ролей (например, `doc/roles.md`, `orchestrators/rules.md`);
    - `externalRoles`: внешние независимые роли (например, `["auditor", "judge"]`), которые **не поглощаются** и сохраняют свой контур;
-   - `mergedRoles`: маппинг на внутренние роли Armory (`coordinator`, `explorer`, `proposer`, `dev`, `diffuser`, `architect`) с `absorbedProjectRoles` и `injectedRules`.
+   - отдельный JSON на каждую внутреннюю роль Armory (`coordinator`, `explorer`, `proposer`, `dev`, `diffuser`, `architect`) по схеме `RoleEntry`: `role`, `absorbedProjectRoles`, `workflowFocus`, `injectedRules`.
 2. **Пока сессия Armory активна:** хуки (`<armory kind="bootstrap|tick">`) и JIT-бриф (`<armory kind="jit">`) принудительно указывают: действует **именно воркфлоу Armory** + влитые правила для текущей роли, а проектный воркфлоу заморожен.
 3. **При выходе (`armory-exit`):** тег `<armory kind="exit" active="false">` снимает переопределение и явно возвращает штатный проектный воркфлоу и исходные роли.
 
@@ -131,5 +131,5 @@ node tools/armory.mjs coherence --align --task <id>
    - весь контент графа вынесен в плоские **`armory_spec/graph/nodes.jsonl`** и **`armory_spec/graph/edges.jsonl`**, которые ищутся напрямую через `rg "<ID|file>" armory_spec/graph/nodes.jsonl armory_spec/graph/edges.jsonl`;
    - детали одной фичи берутся только из `armory_spec/features/<F-ID>.json`, а домена — из `armory_spec/graph/domains/<domain>.json`.
 3. **Схемы для генерации своих тулзов (`RSI / codemode`):**
-   - все форматы описаны в `schema/armory.mjs` (`FeatureFile`, `EdgeRecord`, `SourcesIndex`, `TriadGraph`, `RoleMergeFile`), а готовые хелперы чтения лежат в `tools/armory-core.mjs`;
+   - все форматы описаны в папке `schema/`; публичный вход — barrel `schema/armory.mjs` (`FeatureFile`, `EdgeRecord`, `SourcesIndex`, `TriadGraph`, `RoleIndex`, `RoleEntry`, `DoDCriterion`, `HitlDecision`, `HitlAsk`, `CodeAnchorRef`, `OverrideFront`), а готовые хелперы чтения лежат в `tools/armory-core.mjs`;
    - модель может сгенерировать собственный прикладной скрипт в `.armory/rsi/<name>.mjs` (см. скилл `armory-rsi`), зарегистрировать его через `armory tool register` и при пользе перенести в `armory_spec/codemode/` (`tool promote`).
