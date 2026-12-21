@@ -329,7 +329,7 @@ process.exit(0);
 
 - **Где:** `armory_spec/process/<uuid>.json`, коммитится. Цель может взять другой человек или модель в команде.
 - **Почему не `goals/`:** `armory_spec/goals/<task-id>.md` занят HLD-итогами архивных задач.
-- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `claimed` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence` (файлы, хеши, коммиты, хунки), `createdAt`, `claimedBy`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
+- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence` (файлы, хеши, коммиты, хунки), `createdAt`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
 
 | `kind` | Откуда | Кто исполняет | Блокирует |
 |---|---|---|---|
