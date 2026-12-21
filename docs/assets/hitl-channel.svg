@@ -32,17 +32,17 @@
 
   <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
   <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">КАНАЛ РЕШЕНИЯ ЧЕЛОВЕКА · HITL</text>
-  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">Армори спрашивает — человек отвечает «да»; кто записал — то и в source</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">Армори спрашивает — человек отвечает цифрой; кто записал — то и в source</text>
   <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
 
   <rect x="28" y="70" width="230" height="150" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
   <text x="42" y="92" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОПЕРАТОР</text>
   <text x="42" y="114" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">ответ на вопрос Армори</text>
-  <text x="42" y="138" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">да · да 2 · нет</text>
-  <text x="42" y="156" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">обычным сообщением</text>
-  <text x="42" y="174" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">или строка с начала:</text>
-  <text x="42" y="192" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory: разрешаю push …</text>
-  <text x="42" y="210" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory: принимаю сверку …</text>
+  <text x="42" y="138" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">1 да · 2 нет · 3 подробнее</text>
+  <text x="42" y="156" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">блиц: 1 1 · или да / нет</text>
+  <text x="42" y="174" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">обычным сообщением</text>
+  <text x="42" y="192" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">или строка с начала:</text>
+  <text x="42" y="210" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory: разрешаю push …</text>
   <rect x="28" y="250" width="230" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
   <text x="42" y="272" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">АГЕНТ</text>
   <text x="42" y="294" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">флаги CLI</text>
@@ -104,7 +104,7 @@
   <text x="42" y="474" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">.armory/sessions/*.json агент не правит — ни инструментом, ни shell</text>
   <rect x="640" y="430" width="572" height="80" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
   <text x="654" y="452" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ГРАНИЦА КАНАЛА</text>
-  <text x="654" y="474" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">кнопка формы мимо хука → «да» только текстом</text>
+  <text x="654" y="474" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">кнопка формы мимо хука → ответ только текстом</text>
   <text x="654" y="492" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">субагент отвечает в свою сессию; след — в журнале</text>
   <rect x="28" y="526" width="1184" height="58" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
   <text x="48" y="552" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ЗАЧЕМ ДВА ИСТОЧНИКА</text>
