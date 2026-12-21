@@ -329,7 +329,7 @@ process.exit(0);
 
 - **Где:** `armory_spec/process/<uuid>.json`, коммитится. Цель может взять другой человек или модель в команде.
 - **Почему не `goals/`:** `armory_spec/goals/<task-id>.md` занят HLD-итогами архивных задач.
-- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `claimed` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence` (файлы, хеши, коммиты, хунки), `createdAt`, `claimedBy`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
+- **Схема `ProcessGoal`:** `id` (uuid), `kind`, `status` (`open` / `done` / `rejected`), `role`, `sourceTask` (может быть пустым), `evidence` (файлы, хеши, коммиты, хунки), `createdAt`, `resolution` (`accepted` / `reverted` / `rejected` + `note`).
 
 | `kind` | Откуда | Кто исполняет | Блокирует |
 |---|---|---|---|
@@ -340,7 +340,7 @@ process.exit(0);
 | `zombie` | кандидат мёртвого кода | человек | ничего |
 | `doc-drift` | расхождение документа и кода | `architect` или `dev` | ничего |
 
-- **Подхват:** роль на старте трассы читает открытые цели своего `role` и предлагает заняться ими. Явно — `armory process take <uuid>`; закрытие — `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`.
+- **Подхват:** роль на старте трассы читает открытые цели своего `role` и предлагает заняться ими. Закрытие — `armory process done <uuid> --resolution <accepted|reverted|rejected> --note "..."`.
 - **Права:** закрыть цель может только её роль; закрытие пишется в журнал.
 
 ## 11. Порог входа и скорость
