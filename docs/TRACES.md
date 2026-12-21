@@ -157,7 +157,7 @@
 | Шаг | Команды |
 |---|---|
 | overrides 🔒, check 🔒 | `coherence [--task <id>] [--phase warm|implement|diffuse]` |
-| heal | `coherence --align --task <id>` после проверки среза; `canon rehash` |
+| heal | `coherence --align --task <id>` после проверки среза; печать фичи вне задачи — `coherence --align --feature <F-ID>` после строки оператора ([§14](#14-канал-решения-человека-hitl)); `canon rehash` |
 | tools | `tool check` (codemode) |
 | rebuild | `graph init` |
 | drift | пересказать мутации цепочки фичи: дрейф — сигнал, не приговор |
@@ -340,10 +340,19 @@ FSM запрещает `warm` архивной задачи и `reopen` акти
 
 | `source` | Как записано | Что даёт |
 |---|---|---|
-| `operator` | строка в сообщении человека: `armory: разрешаю push <ветка>[, <ветка>…]` (с начала строки; `армори` и `allow` тоже) | разрешение для гейта |
+| `operator` | строка в сообщении человека, с начала строки (`армори`, `allow`, `accept seal` тоже): `armory: разрешаю push <ветка>[, <ветка>…]` или `armory: принимаю печать <F-ID>[, <F-ID>…]` | разрешение для гейта |
 | `agent` | `investigate --answer`, `diffuse --shadow --hitl-approve`, `ground --wild --hitl-approve` | след решения |
 
-Каждое решение `{ at, kind, decision, target, note, source }` пишется в три места: сессию (`hitlDecisions`, живёт до `session end`), мету задачи (`meta.hitlDecisions`, если задача есть) и журнал (`.factory`, событие `armory.hitl`). Виды: `gate_implement`, `dod_conflict`, `shadow_approve`, `canon_escalation`, `question_answer`, `slam_wild`, `push`.
+Каждое решение `{ at, kind, decision, target, note, source, evidence? }` пишется в три места: сессию (`hitlDecisions`, живёт до `session end`), мету задачи (`meta.hitlDecisions`, если задача есть) и журнал (`.factory`, событие `armory.hitl`). Виды: `gate_implement`, `dod_conflict`, `shadow_approve`, `canon_escalation`, `question_answer`, `slam_wild`, `push`, `seal_accept`.
+
+**Печать фичи вне задачи.** Новый sha256 у файла фичи — подсветка мутации, а не поломка. Принять её — утверждение «фича всё ещё про то же требование». Это решает человек:
+
+1. Агент показывает по фиче, что сдвинулось (`<armory kind="drift">`, `git diff` путей), и просит строку оператора.
+2. Оператор пишет `armory: принимаю печать <F-ID>`. Хук пишет `seal_accept` с уликой `evidence` — sha256 сдвинутых путей фичи в этот момент.
+3. Агент выполняет `coherence --align --feature <F-ID>`. Выравниваются ровно хеши из улики. Путь, сдвинутый после решения, отбивает команду целиком — нужна новая строка.
+4. Пропавшее звено (файл удалён) печатью не лечится: `feature unref` или `feature remove`.
+
+Глобальный `coherence --rehash-sources` остаётся ручным рычагом с риском: он переснимает всё без сверки цепочки.
 
 **Гейт `git push`** (любой профиль сессии): ветки названы явно, и каждая есть среди разрешений `source = operator` этой сессии. Иначе `deny` с подсказкой строки. Не покрываются и всегда требуют отдельного решения: голый `git push`, `--all`, `--mirror`, `--tags`, удаление (`--delete`, `:ветка`), `--force`, `-f`, `+refspec`, подстановка `$(…)`.
 
@@ -388,5 +397,6 @@ FSM запрещает `warm` архивной задачи и `reopen` акти
 | D39 `git push` | гейт зависел от профиля; решение человека некуда записать | канал оператора ([§14](#14-канал-решения-человека-hitl)), гейт в любом профиле, решения в `hitlDecisions` сессии и задачи и в журнале |
 | Подделка решения | файл сессии можно было править | `.armory/sessions/` — `deny` для правки и shell |
 | HITL-след | ответы и одобрения не попадали в мету | `question_answer`, `shadow_approve`, `slam_wild` пишутся в `meta.hitlDecisions` и журнал |
+| Дрейф печати вне задачи | выровнять можно было только глобальным `--rehash-sources` по просьбе человека; строка дрейфа висела в каждом тике | `armory: принимаю печать <F-ID>` + `coherence --align --feature <F-ID>`: только принятые оператором хеши ([§14](#14-канал-решения-человека-hitl)) |
 
-Проверки: `node tools/armory-selftest.mjs` (26 шагов), `node tools/armory-hello-trials.mjs` (14 испытаний) на стенде QNC.
+Проверки: `node tools/armory-selftest.mjs` (27 шагов), `node tools/armory-hello-trials.mjs` (14 испытаний) на стенде QNC.
