@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600">
+  <defs>
+    <linearGradient id="sgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="sgGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="sgA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="sgA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="sgA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="sgA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="sgA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="sgA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="600" rx="14" fill="url(#sgBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="600" rx="14" fill="url(#sgGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">СЕССИЯ: СОСТОЯНИЯ И ГЕЙТЫ</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">.armory/sessions/&lt;id&gt;.json · пишут только хуки и CLI</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="90" width="200" height="120" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="42" y="112" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СТАРТ</text>
+  <text x="42" y="134" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">триггер в чате</text>
+  <text x="42" y="152" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">session start</text>
+  <text x="42" y="170" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--role --profile</text>
+  <text x="42" y="196" xml:space="preserve" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">→ busy</text>
+  <rect x="300" y="90" width="220" height="120" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="314" y="112" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">BUSY</text>
+  <text x="314" y="134" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">идёт работа</text>
+  <text x="314" y="158" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">гейты по профилю</text>
+  <text x="314" y="176" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">держит замок architect</text>
+  <rect x="600" y="90" width="220" height="120" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="614" y="112" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">STOPPED</text>
+  <text x="614" y="134" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">штатная остановка</text>
+  <text x="614" y="158" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">гейты те же</text>
+  <text x="614" y="176" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">замок не держит</text>
+  <rect x="300" y="290" width="220" height="140" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="314" y="312" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">BLOCKED</text>
+  <text x="314" y="334" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">стоп-кран сверху</text>
+  <text x="314" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">msg --block</text>
+  <text x="314" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">session block --target</text>
+  <text x="314" y="394" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--lock-sessions</text>
+  <text x="314" y="412" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">tamper (strict)</text>
+  <rect x="600" y="290" width="220" height="140" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="614" y="312" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">END</text>
+  <text x="614" y="334" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">файла нет</text>
+  <text x="614" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">session end</text>
+  <text x="614" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">триггер выхода</text>
+  <text x="614" y="394" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">fast-хук: allow</text>
+  <text x="614" y="416" xml:space="preserve" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ обычный агент</text>
+  <line x1="228" y1="150" x2="296" y2="150" stroke="#facc15" stroke-width="1.8" marker-end="url(#sgA-yellow)"/>
+  <line x1="520" y1="130" x2="596" y2="130" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#sgA-cyan)"/>
+  <line x1="600" y1="170" x2="524" y2="170" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#sgA-green)"/>
+  <rect x="542" y="110" width="36" height="18" rx="4" fill="#0b111b"/>
+  <text x="560" y="122" xml:space="preserve" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">stop</text>
+  <rect x="536" y="180" width="48" height="18" rx="4" fill="#0b111b"/>
+  <text x="560" y="192" xml:space="preserve" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">resume</text>
+  <line x1="380" y1="210" x2="380" y2="286" stroke="#f472b6" stroke-width="1.8" marker-end="url(#sgA-pink)"/>
+  <line x1="440" y1="290" x2="440" y2="214" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#sgA-green)"/>
+  <rect x="359" y="244" width="42" height="18" rx="4" fill="#0b111b"/>
+  <text x="380" y="256" xml:space="preserve" text-anchor="middle" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">block</text>
+  <rect x="470" y="244" width="54" height="18" rx="4" fill="#0b111b"/>
+  <text x="476" y="256" xml:space="preserve" text-anchor="start" fill="#6ee7b7" font-family="ui-monospace, Consolas, monospace" font-size="10">unblock</text>
+  <path d="M 520 210 L 560 250 L 600 330" fill="none" stroke="#8b949e" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#sgA-gray)"/>
+  <rect x="880" y="70" width="332" height="100" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="894" y="92" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">BLOCKED ЧИТАЕТ, НО НЕ ПИШЕТ</text>
+  <text x="894" y="114" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">status · session status · inbox · board</text>
+  <text x="894" y="132" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">блок снимает другая сессия или человек</text>
+  <rect x="880" y="182" width="332" height="100" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="894" y="204" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЗАМОК ARCHITECT</text>
+  <text x="894" y="226" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чужие busy держат замок</text>
+  <text x="894" y="244" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">молчащие &gt; 30 мин — нет (тики, mtime)</text>
+  <rect x="880" y="294" width="332" height="100" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="894" y="316" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СОБЫТИЕ БЕЗ ID</text>
+  <text x="894" y="338" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">живые сессии в скоупе →</text>
+  <text x="894" y="356" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">strict coordinator в памяти, без файла</text>
+  <rect x="880" y="406" width="332" height="100" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="894" y="428" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ADDRESS · ОТПУСК</text>
+  <text x="894" y="450" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">msg --target &lt;id&gt; видит только адресат</text>
+  <text x="894" y="468" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">archive / drop → сессии в coordinator</text>
+  <rect x="28" y="290" width="200" height="140" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="42" y="312" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СИРОТА</text>
+  <text x="42" y="334" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">файл удалён руками</text>
+  <text x="42" y="352" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">→ coherence_warn</text>
+  <text x="42" y="370" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">воркфлоу не вести</text>
+  <rect x="28" y="520" width="1184" height="64" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="546" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ИЗОЛЯЦИЯ СКОУПОВ</text>
+  <text x="48" y="570" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700">Сессия живёт в своём скоупе: </tspan><tspan>strict родителя дочерний скоуп не защищает — нужна своя сессия или defaultProfile: strict с override.</tspan></text>
+</svg>

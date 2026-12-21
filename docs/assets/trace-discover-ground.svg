@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 540" width="1240" height="540">
+  <defs>
+    <linearGradient id="dgBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="dgGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="dgA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="dgA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="dgA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="dgA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="540" rx="14" fill="url(#dgBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="540" rx="14" fill="url(#dgGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ТРАССЫ · armory-discover → armory-ground</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">инвентаризация долгов → приземление сирот</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <text x="28" y="70" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">DISCOVER · explorer</text>
+  <rect x="28" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0 · ПРАВИЛА</text>
+  <rect x="170" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="193" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">overrides</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trace show</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-discover</text>
+  <text x="42" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">сироты — только</text>
+  <text x="42" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">в оптике</text>
+  <rect x="274" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · DISCOVER</text>
+  <rect x="416" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="439" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">инвентаризация</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover</text>
+  <text x="288" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover --file X</text>
+  <text x="288" y="184" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--investigate (SLAM)</text>
+  <text x="288" y="216" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ отчёт</text>
+  <rect x="520" y="80" width="446" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · КАТЕГОРИИ</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">что нашлось</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">voids_orphan_files — код без владельца и @scope</text>
+  <text x="534" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">debt_canon_without_probe — Canon со scope без пробы</text>
+  <text x="534" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">debt_baseline_dod_without_probe — DoD без пробы</text>
+  <text x="534" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">debt_tasks — пауза или задача без DoD</text>
+  <rect x="1012" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · МАРШРУТ</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">route</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">крупное →</text>
+  <text x="1026" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-task-create</text>
+  <text x="1026" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">сирота →</text>
+  <text x="1026" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-ground</text>
+  <line x1="228" y1="155" x2="270" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="474" y1="155" x2="516" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="966" y1="155" x2="1008" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <path d="M 1112 230 L 1112 246 L 128 246 L 128 268" fill="none" stroke="#ff8a00" stroke-width="1.6" marker-end="url(#dgA-orange)"/>
+  <text x="28" y="262" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1">GROUND · explorer</text>
+  <rect x="28" y="272" width="200" height="150" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="42" y="294" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0.1 · ПЕРЕСКАЗ</text>
+  <text x="42" y="316" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">retell</text>
+  <text x="42" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">блокировку —</text>
+  <text x="42" y="358" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">пятью частями</text>
+  <text x="42" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">молча не обходить</text>
+  <rect x="274" y="272" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="294" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · РАЗВЕДКА</text>
+  <rect x="416" y="282" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="439" y="294" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="288" y="316" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">investigate</text>
+  <text x="288" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">discover --file X</text>
+  <text x="288" y="358" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--investigate</text>
+  <text x="288" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">импорты, Canon,</text>
+  <text x="288" y="394" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">@extern</text>
+  <rect x="520" y="272" width="200" height="68" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="534" y="294" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · В ЗАДАЧУ</text>
+  <text x="534" y="316" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ground --task &lt;id&gt; --file</text>
+  <rect x="520" y="354" width="200" height="68" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="534" y="376" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · В BASELINE</text>
+  <text x="534" y="398" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--investigate | --wild</text>
+  <rect x="766" y="272" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="780" y="294" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · ЯКОРЬ</text>
+  <text x="780" y="316" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">anchor</text>
+  <text x="780" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">// @scope &lt;Domain&gt;</text>
+  <text x="780" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">// @feature &lt;F-ID&gt;</text>
+  <text x="780" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">// @dod — только</text>
+  <text x="780" y="394" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">на проверках</text>
+  <rect x="1012" y="272" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="1026" y="294" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">5 · ПЕРЕСБОРКА</text>
+  <rect x="1154" y="282" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="1177" y="294" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="1026" y="316" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">graph init</text>
+  <text x="1026" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">шарды доменов</text>
+  <text x="1026" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">prune в конце</text>
+  <text x="1026" y="408" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ graph/domains/*</text>
+  <line x1="228" y1="347" x2="270" y2="347" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="474" y1="306" x2="516" y2="306" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="474" y1="388" x2="516" y2="388" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="720" y1="306" x2="762" y2="330" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="720" y1="388" x2="762" y2="364" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <line x1="966" y1="347" x2="1008" y2="347" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dgA-cyan)"/>
+  <rect x="28" y="442" width="1184" height="82" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="468" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">SLAM: ИССЛЕДОВАНИЕ ИЛИ «ДИКОЕ» УСЫНОВЛЕНИЕ</text>
+  <text x="48" y="492" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#3ddc84" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">--investigate: </tspan><tspan>намерение найдено в доке, ADR, git log → origin: investigated. Рекомендуется, а рядом с Canon/@extern в strict — обязательно.</tspan></text>
+  <text x="48" y="514" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700" font-family="ui-monospace, Consolas, monospace" font-size="11">--wild: </tspan><tspan>origin: wild. В зоне Canon/@extern при strict — только с --hitl-approve --reason (решение пишется в hitlDecisions и журнал).</tspan></text>
+</svg>

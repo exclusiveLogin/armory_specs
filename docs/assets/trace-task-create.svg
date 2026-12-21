@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 520" width="1240" height="520">
+  <defs>
+    <linearGradient id="tcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="tcGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="tcA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="tcA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="tcA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="tcA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="520" rx="14" fill="url(#tcBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="520" rx="14" fill="url(#tcGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ТРАССА · armory-task-create</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">задача рождается в cold · оверлей задачи</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="110" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · ИЗ ДРАФТА</text>
+  <text x="42" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">new --from-draft T-ID</text>
+  <text x="42" y="142" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">sourceDraft в meta</text>
+  <text x="42" y="160" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">драфт → done</text>
+  <rect x="28" y="206" width="200" height="110" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="42" y="228" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ИЗ ОПИСАНИЯ</text>
+  <text x="42" y="250" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">new &lt;id&gt; --title</text>
+  <text x="42" y="268" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--scope [--feature]</text>
+  <rect x="274" y="120" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="142" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">NEW</text>
+  <text x="288" y="164" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">оверлей задачи</text>
+  <text x="288" y="188" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">phase=propose</text>
+  <text x="288" y="206" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">readiness=cold</text>
+  <text x="288" y="224" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">next: warm &lt;id&gt;</text>
+  <text x="288" y="256" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">→ tasks/&lt;id&gt;/</text>
+  <line x1="228" y1="135" x2="270" y2="170" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#tcA-cyan)"/>
+  <line x1="228" y1="261" x2="270" y2="220" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#tcA-cyan)"/>
+  <rect x="520" y="80" width="692" height="236" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОВЕРЛЕЙ · всё о задаче живёт здесь до archive</text>
+  <text x="534" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">meta.json        фаза, scope, слайсы, hitlDecisions   CLI</text>
+  <text x="534" y="146" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">dod.json         критерии DoD, verified               propose · run · diffuse</text>
+  <text x="534" y="168" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">probes/*.mjs     пробы задачи                         coordinator · proposer</text>
+  <text x="534" y="190" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">slices/&lt;S&gt;.md    бриф слайса для dev                  slice plan · brief</text>
+  <text x="534" y="212" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">decisions.md     живые договорённости                 любая роль</text>
+  <text x="534" y="234" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">handoffs.jsonl   эстафета ролей                       handoff · reject</text>
+  <text x="534" y="256" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">failures.json    боль проб (.armory/state/)           run · diffuse · reject</text>
+  <text x="534" y="278" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">overrides/**     правила команды задачи               architect</text>
+  <line x1="474" y1="195" x2="516" y2="195" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#tcA-cyan)"/>
+  <rect x="28" y="340" width="692" height="80" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="42" y="362" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПАКЕТНЫЙ ПУТЬ СРАЗУ В HOT · те же ворота ready</text>
+  <text x="42" y="384" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">new &lt;id&gt; --title … --scope … --dod "…" --slice "…" --impact --ready [--go]</text>
+  <rect x="746" y="340" width="466" height="80" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="760" y="362" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">МАКРО · armory task</text>
+  <text x="760" y="384" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">new + каркас propose + warm</text>
+  <rect x="28" y="436" width="1184" height="68" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="462" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ЗАВЕДЕНИЕ И ПРОГРЕВ — РАЗНЫЕ ТРАССЫ</text>
+  <text x="48" y="486" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700">cold — бэклог. </tspan><tspan>Взять в работу — armory-task-warm. Пакетный путь только для ясной задачи: открытые вопросы ведут через cold → warm.</tspan></text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600">
+  <defs>
+    <linearGradient id="hcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="hcGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="hcA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="hcA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="hcA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="hcA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+    <marker id="hcA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="hcA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="600" rx="14" fill="url(#hcBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="600" rx="14" fill="url(#hcGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">КАНАЛ РЕШЕНИЯ ЧЕЛОВЕКА · HITL</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">Армори спрашивает — человек отвечает цифрой; кто записал — то и в source</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="70" width="230" height="150" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="42" y="92" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ОПЕРАТОР</text>
+  <text x="42" y="114" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">ответ на вопрос Армори</text>
+  <text x="42" y="138" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">1 да · 2 нет · 3 подробнее</text>
+  <text x="42" y="156" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">блиц: 1 1 · или да / нет</text>
+  <text x="42" y="174" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">обычным сообщением</text>
+  <text x="42" y="192" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">или строка с начала:</text>
+  <text x="42" y="210" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory: разрешаю push …</text>
+  <rect x="28" y="250" width="230" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="42" y="272" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">АГЕНТ</text>
+  <text x="42" y="294" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">флаги CLI</text>
+  <text x="42" y="318" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">investigate --answer</text>
+  <text x="42" y="336" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">diffuse --shadow</text>
+  <text x="42" y="354" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--hitl-approve</text>
+  <text x="42" y="372" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">ground --wild</text>
+  <text x="42" y="390" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--hitl-approve</text>
+  <rect x="310" y="70" width="230" height="150" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="324" y="92" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">prompt-submit</text>
+  <text x="324" y="114" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">хук читает промпт</text>
+  <text x="324" y="138" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">kind: push | seal_accept</text>
+  <text x="324" y="156" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">улика — из вопроса</text>
+  <text x="324" y="174" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">вопрос — одно сообщение</text>
+  <text x="324" y="206" xml:space="preserve" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">source = operator</text>
+  <rect x="310" y="250" width="230" height="150" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="324" y="272" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">CLI</text>
+  <text x="324" y="294" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">recordHitlDecision</text>
+  <text x="324" y="318" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">kind: question_answer</text>
+  <text x="324" y="336" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">| shadow_approve</text>
+  <text x="324" y="354" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">| slam_wild</text>
+  <text x="324" y="386" xml:space="preserve" fill="#fdba74" font-family="ui-monospace, Consolas, monospace" font-size="10">source = agent</text>
+  <line x1="258" y1="145" x2="306" y2="145" stroke="#facc15" stroke-width="1.8" marker-end="url(#hcA-yellow)"/>
+  <line x1="258" y1="325" x2="306" y2="325" stroke="#ff8a00" stroke-width="1.8" marker-end="url(#hcA-orange)"/>
+  <rect x="596" y="80" width="260" height="92" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="610" y="102" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">СЕССИЯ</text>
+  <text x="610" y="124" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">hitlDecisions</text>
+  <text x="610" y="142" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">до session end</text>
+  <rect x="596" y="188" width="260" height="92" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="610" y="210" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">МЕТА ЗАДАЧИ</text>
+  <text x="610" y="232" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">meta.hitlDecisions</text>
+  <text x="610" y="250" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">если задача есть</text>
+  <rect x="596" y="296" width="260" height="92" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="610" y="318" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ЖУРНАЛ</text>
+  <text x="610" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">.factory: armory.hitl</text>
+  <text x="610" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">kind · target · source</text>
+  <line x1="540" y1="130" x2="592" y2="126" stroke="#facc15" stroke-width="1.8" marker-end="url(#hcA-yellow)"/>
+  <line x1="540" y1="160" x2="592" y2="226" stroke="#facc15" stroke-width="1.8" marker-end="url(#hcA-yellow)"/>
+  <line x1="540" y1="190" x2="592" y2="326" stroke="#facc15" stroke-width="1.8" marker-end="url(#hcA-yellow)"/>
+  <line x1="540" y1="300" x2="592" y2="236" stroke="#ff8a00" stroke-width="1.8" marker-end="url(#hcA-orange)"/>
+  <line x1="540" y1="340" x2="592" y2="336" stroke="#ff8a00" stroke-width="1.8" marker-end="url(#hcA-orange)"/>
+  <rect x="912" y="70" width="300" height="170" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="926" y="92" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ГЕЙТЫ ПО РЕШЕНИЮ ОПЕРАТОРА</text>
+  <text x="926" y="114" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">git push (before-shell):</text>
+  <text x="926" y="132" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">нет решения → вопрос</text>
+  <text x="926" y="150" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">coherence --align --feature:</text>
+  <text x="926" y="168" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">нет решения → вопрос,</text>
+  <text x="926" y="186" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">хеши = улике ответа</text>
+  <line x1="856" y1="126" x2="908" y2="140" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#hcA-green)"/>
+  <rect x="912" y="256" width="300" height="150" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="926" y="278" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">PUSH НЕ ПОКРЫВАЕТ</text>
+  <text x="926" y="300" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">голый git push</text>
+  <text x="926" y="318" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--all · --mirror · --tags</text>
+  <text x="926" y="336" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">удаление · :ветка</text>
+  <text x="926" y="354" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--force · -f · +refspec</text>
+  <text x="926" y="372" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">$(…) — подстановка</text>
+  <rect x="28" y="430" width="590" height="80" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="42" y="452" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ПОДДЕЛКА ЗАКРЫТА</text>
+  <text x="42" y="474" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">.armory/sessions/*.json агент не правит — ни инструментом, ни shell</text>
+  <rect x="640" y="430" width="572" height="80" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7" stroke-dasharray="6 4"/>
+  <text x="654" y="452" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ГРАНИЦА КАНАЛА</text>
+  <text x="654" y="474" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">кнопка формы мимо хука → ответ только текстом</text>
+  <text x="654" y="492" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">субагент отвечает в свою сессию; след — в журнале</text>
+  <rect x="28" y="526" width="1184" height="58" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="552" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ЗАЧЕМ ДВА ИСТОЧНИКА</text>
+  <text x="48" y="576" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#ff8a00" font-weight="700">agent — </tspan><tspan>след решения в мете и журнале.   </tspan><tspan fill="#facc15" font-weight="700">operator — </tspan><tspan>разрешение: агент не может написать сообщение человека за него.</tspan></text>
+</svg>

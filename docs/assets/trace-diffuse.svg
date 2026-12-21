@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 540" width="1240" height="540">
+  <defs>
+    <linearGradient id="dfBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="dfGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="dfA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="dfA-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f472b6"/>
+    </marker>
+    <marker id="dfA-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ff8a00"/>
+    </marker>
+    <marker id="dfA-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3ddc84"/>
+    </marker>
+    <marker id="dfA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="dfA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="540" rx="14" fill="url(#dfBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="540" rx="14" fill="url(#dfGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ТРАССА · armory-diffuse</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">двухтактная приёмка → archive | reject</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0 · ПРАВИЛА</text>
+  <rect x="170" y="90" width="46" height="16" rx="8" fill="none" stroke="#00f0ff" stroke-opacity="0.8"/>
+  <text x="193" y="102" xml:space="preserve" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">overrides</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trace show</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">armory-diffuse</text>
+  <rect x="274" y="80" width="200" height="150" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">0.1 · ПЕРЕСКАЗ</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">retell</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">блокировка →</text>
+  <text x="288" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">пять частей</text>
+  <rect x="520" y="80" width="200" height="150" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · РОЛЬ</text>
+  <rect x="662" y="90" width="46" height="16" rx="8" fill="none" stroke="#f472b6" stroke-opacity="0.8"/>
+  <text x="685" y="102" xml:space="preserve" text-anchor="middle" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">diffuser</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">session role</text>
+  <text x="534" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--to diffuser</text>
+  <rect x="766" y="80" width="200" height="150" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="780" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1.1 · ДРЕЙФ</text>
+  <text x="780" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">coherence</text>
+  <text x="780" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--phase diffuse</text>
+  <text x="780" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">сверка с пробой</text>
+  <text x="780" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--align после</text>
+  <rect x="1012" y="80" width="200" height="150" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · ДИФФУЗИЯ</text>
+  <rect x="1154" y="90" width="46" height="16" rx="8" fill="none" stroke="#f472b6" stroke-opacity="0.8"/>
+  <text x="1177" y="102" xml:space="preserve" text-anchor="middle" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">diffuse --task</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">такт 1 → такт 2</text>
+  <text x="1026" y="216" xml:space="preserve" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">→ &lt;armory kind=run|pain&gt;</text>
+  <line x1="228" y1="155" x2="270" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dfA-cyan)"/>
+  <line x1="474" y1="155" x2="516" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dfA-cyan)"/>
+  <line x1="720" y1="155" x2="762" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dfA-cyan)"/>
+  <line x1="966" y1="155" x2="1008" y2="155" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dfA-cyan)"/>
+  <rect x="1012" y="260" width="200" height="160" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="1026" y="282" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ТАКТ 1 · ПРОБЫ</text>
+  <text x="1026" y="304" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">задача + baseline/</text>
+  <text x="1026" y="322" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">кеш по хешу:</text>
+  <text x="1026" y="340" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">cached="F-…"</text>
+  <text x="1026" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">full + PASS →</text>
+  <text x="1026" y="376" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">verified (probe)</text>
+  <text x="1026" y="394" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">failed → pain</text>
+  <rect x="766" y="260" width="200" height="160" rx="10" fill="#0d131f" stroke="#ff8a00" stroke-opacity="0.7"/>
+  <text x="780" y="282" xml:space="preserve" fill="#ff8a00" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">ТАКТ 2 · ВЫЧИТКА</text>
+  <text x="780" y="304" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">все DoD</text>
+  <text x="780" y="322" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">partial | manual</text>
+  <text x="780" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Canon global</text>
+  <text x="780" y="358" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">+ touched</text>
+  <text x="780" y="376" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">reviewScope</text>
+  <rect x="520" y="260" width="200" height="76" rx="10" fill="#0d1a14" stroke="#3ddc84" stroke-opacity="0.7"/>
+  <text x="534" y="282" xml:space="preserve" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3a · СОШЛОСЬ</text>
+  <rect x="662" y="270" width="46" height="16" rx="8" fill="none" stroke="#3ddc84" stroke-opacity="0.8"/>
+  <text x="685" y="282" xml:space="preserve" text-anchor="middle" fill="#3ddc84" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="534" y="304" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--confirm-review</text>
+  <rect x="520" y="344" width="200" height="76" rx="10" fill="#1a0f17" stroke="#f472b6" stroke-opacity="0.7"/>
+  <text x="534" y="366" xml:space="preserve" fill="#f472b6" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3b · РАСХОЖДЕНИЕ</text>
+  <text x="534" y="388" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">reject --dod --reason</text>
+  <rect x="274" y="260" width="200" height="160" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="288" y="282" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · ЗАТЕНЕНИЕ</text>
+  <text x="288" y="304" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--shadow BASE:NEW</text>
+  <text x="288" y="322" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">--reason</text>
+  <text x="288" y="340" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">разные фичи → HITL</text>
+  <text x="288" y="358" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">--hitl-approve</text>
+  <text x="288" y="376" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">→ hitlDecisions</text>
+  <rect x="28" y="260" width="200" height="160" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="42" y="282" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">5 · ARCHIVE</text>
+  <rect x="170" y="270" width="46" height="16" rx="8" fill="none" stroke="#8b949e" stroke-opacity="0.8"/>
+  <text x="193" y="282" xml:space="preserve" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="9">locked</text>
+  <text x="42" y="304" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">archive --task</text>
+  <text x="42" y="328" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">гейты и 4 шага</text>
+  <text x="42" y="346" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">(см. рисунок)</text>
+  <text x="42" y="364" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">6 · reopen →</text>
+  <text x="42" y="382" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">новая итерация</text>
+  <line x1="1112" y1="230" x2="1112" y2="256" stroke="#f472b6" stroke-width="1.8" marker-end="url(#dfA-pink)"/>
+  <line x1="1012" y1="340" x2="970" y2="340" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#dfA-cyan)"/>
+  <line x1="766" y1="320" x2="724" y2="298" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#dfA-green)"/>
+  <line x1="766" y1="360" x2="724" y2="382" stroke="#f472b6" stroke-width="1.8" marker-end="url(#dfA-pink)"/>
+  <line x1="520" y1="298" x2="478" y2="320" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#dfA-green)"/>
+  <line x1="274" y1="340" x2="232" y2="340" stroke="#3ddc84" stroke-width="1.8" marker-end="url(#dfA-green)"/>
+  <path d="M 620 420 L 620 446 L 806 446" fill="none" stroke="#f472b6" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#dfA-pink)"/>
+  <rect x="814" y="438" width="312" height="18" rx="4" fill="#0b111b"/>
+  <text x="820" y="450" xml:space="preserve" text-anchor="start" fill="#f9a8d4" font-family="ui-monospace, Consolas, monospace" font-size="10">reject: слайс review → doing · задача → armory-dev</text>
+  <rect x="28" y="462" width="1184" height="62" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="488" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">ПРИЁМЩИК НЕ ЧИНИТ</text>
+  <text x="48" y="512" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700">Расхождение — </tspan><tspan>не прощать и не править из роли приёмщика: reject пишет боль и отдаёт задачу dev. Подсветка дрейфа — не приговор.</tspan></text>
+</svg>

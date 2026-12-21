@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560">
+  <defs>
+    <linearGradient id="hkBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07090e"/>
+      <stop offset="100%" stop-color="#0c1018"/>
+    </linearGradient>
+    <pattern id="hkGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f0ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <marker id="hkA-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00f0ff"/>
+    </marker>
+    <marker id="hkA-yellow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15"/>
+    </marker>
+    <marker id="hkA-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#a78bfa"/>
+    </marker>
+    <marker id="hkA-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8b949e"/>
+    </marker>
+  </defs>
+
+  <rect width="1240" height="560" rx="14" fill="url(#hkBg)" stroke="#1e2a3b" stroke-width="1.5"/>
+  <rect width="1240" height="560" rx="14" fill="url(#hkGrid)"/>
+
+  <circle cx="28" cy="28" r="5" fill="#00f0ff"/>
+  <text x="44" y="32" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ХУКИ ЗА ОДИН ХОД</text>
+  <text x="1212" y="32" text-anchor="end" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11">событие харнеса → решение ядра → тег &lt;armory&gt;</text>
+  <line x1="20" y1="48" x2="1220" y2="48" stroke="#1e2a3b" stroke-width="1"/>
+
+  <rect x="28" y="80" width="200" height="250" rx="10" fill="#17150b" stroke="#facc15" stroke-opacity="0.7"/>
+  <text x="42" y="102" xml:space="preserve" fill="#facc15" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">1 · prompt-submit</text>
+  <text x="42" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">сообщение человека</text>
+  <text x="42" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">нет сессии и триггера</text>
+  <text x="42" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">→ тишина</text>
+  <text x="42" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">триггер → coordinator</text>
+  <text x="42" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">выход → session end</text>
+  <text x="42" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">blocked → стоп-кран</text>
+  <text x="42" y="238" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">строка оператора → HITL</text>
+  <text x="42" y="256" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">событие → tick | comms</text>
+  <text x="42" y="316" xml:space="preserve" fill="#fde68a" font-family="ui-monospace, Consolas, monospace" font-size="10">штатный ход — молчит</text>
+  <rect x="274" y="80" width="200" height="250" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="288" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">2 · before-edit</text>
+  <text x="288" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.8" font-weight="700">Write · StrReplace · MCP</text>
+  <text x="288" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">fast-хук: нет сессии</text>
+  <text x="288" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">и путь не защищён → allow</text>
+  <text x="288" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">без id + живые сессии</text>
+  <text x="288" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">→ strict coordinator</text>
+  <text x="288" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Canon → только architect</text>
+  <text x="288" y="238" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">роль × профиль × scope</text>
+  <text x="288" y="256" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">sessions/*.json → deny</text>
+  <text x="288" y="316" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">deny · warn (1 раз) · allow</text>
+  <rect x="520" y="80" width="200" height="250" rx="10" fill="#0d131f" stroke="#00f0ff" stroke-opacity="0.7"/>
+  <text x="534" y="102" xml:space="preserve" fill="#00f0ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">3 · before-shell</text>
+  <text x="534" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">Shell · Bash</text>
+  <text x="534" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">blocked: только status,</text>
+  <text x="534" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">session status, inbox, board</text>
+  <text x="534" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">цели записи → как edit</text>
+  <text x="534" y="202" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">rm предка Canon → deny</text>
+  <text x="534" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">git push → решение</text>
+  <text x="534" y="238" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">оператора по ветке</text>
+  <text x="534" y="256" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">обёртки bash -c, eval</text>
+  <text x="534" y="316" xml:space="preserve" fill="#67e8f9" font-family="ui-monospace, Consolas, monospace" font-size="10">deny с контрактом</text>
+  <rect x="766" y="80" width="200" height="250" rx="10" fill="#0d131f" stroke="#a78bfa" stroke-opacity="0.7"/>
+  <text x="780" y="102" xml:space="preserve" fill="#a78bfa" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">4 · after-edit</text>
+  <text x="780" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">после правки</text>
+  <text x="780" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">код → пробы stale</text>
+  <text x="780" y="166" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Canon → rootHash</text>
+  <text x="780" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">снимок наборов:</text>
+  <text x="780" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">не architect → tamper</text>
+  <text x="780" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">editsSinceLastRun++</text>
+  <text x="780" y="238" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">дубль Claude под Cursor</text>
+  <text x="780" y="256" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">→ тихий выход</text>
+  <text x="780" y="316" xml:space="preserve" fill="#c4b5fd" font-family="ui-monospace, Consolas, monospace" font-size="10">в контекст не пишет</text>
+  <rect x="1012" y="80" width="200" height="250" rx="10" fill="#0d131f" stroke="#8b949e" stroke-opacity="0.7"/>
+  <text x="1026" y="102" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">5 · pre-compact · stop</text>
+  <text x="1026" y="124" xml:space="preserve" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">сжатие и конец хода</text>
+  <text x="1026" y="148" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">pre-compact:</text>
+  <text x="1026" y="166" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">якорь recovery, seq=0</text>
+  <text x="1026" y="184" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">stop: хвосты</text>
+  <text x="1026" y="202" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">правки без run, слайсы</text>
+  <text x="1026" y="220" xml:space="preserve" fill="#9fb0c3" font-family="ui-monospace, Consolas, monospace" font-size="10.5">чисто → stopped</text>
+  <text x="1026" y="238" xml:space="preserve" fill="#8b949e" font-family="ui-monospace, Consolas, monospace" font-size="10">замок architect свободен</text>
+  <text x="1026" y="316" xml:space="preserve" fill="#c9d1d9" font-family="ui-monospace, Consolas, monospace" font-size="10">recovery · stop_check</text>
+  <line x1="228" y1="205" x2="270" y2="205" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#hkA-cyan)"/>
+  <line x1="474" y1="205" x2="516" y2="205" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#hkA-cyan)"/>
+  <line x1="720" y1="205" x2="762" y2="205" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#hkA-cyan)"/>
+  <line x1="966" y1="205" x2="1008" y2="205" stroke="#00f0ff" stroke-width="1.8" marker-end="url(#hkA-cyan)"/>
+  <rect x="28" y="360" width="1184" height="176" rx="10" fill="#0b111b" stroke="#1e2a3b"/>
+  <text x="48" y="386" xml:space="preserve" fill="#e6edf3" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">КОНТРАКТ ОТКАЗА И БЮДЖЕТ</text>
+  <text x="48" y="410" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700">Каждый deny и warn: </tspan><tspan>что остановлено · почему (факты) · зачем правило · инструкция · как продолжить.</tspan></text>
+  <text x="48" y="432" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#00f0ff" font-weight="700">Тег </tspan><tspan>&lt;armory kind="…" look="…"&gt;: kind — тип сигнала, look — файл, куда смотреть. Модель пересказывает отказ человеку.</tspan></text>
+  <text x="48" y="454" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#f472b6" font-weight="700">Fail-closed: </tspan><tspan>текст в обратных кавычках или $(…) считается отдельной командой — ложный отказ лучше пропуска.</tspan></text>
+  <text x="48" y="476" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#3ddc84" font-weight="700">Хуки только читают: </tspan><tspan>пересчёт карты и проб — в CLI. Без сессии хук отвечает allow и не создаёт .armory/.</tspan></text>
+  <text x="48" y="498" fill="#9fb0c3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12"><tspan fill="#facc15" font-weight="700">id сессии: </tspan><tspan>payload.session_id → conversation_id → ARMORY_SESSION_ID → id оркестратора → id чата → default.</tspan></text>
+</svg>
